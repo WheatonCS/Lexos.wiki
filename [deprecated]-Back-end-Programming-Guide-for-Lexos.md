@@ -1,4 +1,3 @@
-# Back-end Programming Guide for Lexos
 
 
 ## <a name='overview'></a> Overview
