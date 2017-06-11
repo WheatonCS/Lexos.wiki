@@ -87,7 +87,7 @@ This will make keeping track of what you are doing much more easier.
 
 ### Keep your function flat
 
-A good rule of thumb is that you cannot have more than 12 space indenting (no more than 3 indenting structure)
+A good rule of thumb is that you cannot have more than **12 space indenting (no more than 3 indenting structure)**.
 
 When you have more and more indentations python became less and less readable, 
 and it will be harder and harder to keep your line under 79 chars.
