@@ -76,6 +76,47 @@ def enable_files(ids):
     pass
 ```
 
+## Keep Your Function Thin
+
+Typically dividing your functions into smaller function will help you to modulize your application.
+
+### Keep your function short
+
+A good rule of thumb is do not make your function longer than **30 lines**.
+This will make keeping track of what you are doing much more easier. 
+
+### Keep your function flat
+
+A good rule of thumb is that you cannot have more than 12 space indenting (no more than 3 indenting structure)
+
+When you have more and more indentations python became less and less readable, 
+and it will be harder and harder to keep your line under 79 chars.
+
+YES :-1::
+```python
+class ExampleClass:
+    
+    # create private helper function when your logic is too complicated
+    function __do_something_for_elem__(element):  # first indenting structure
+        if element.property is True: # second indenting structure
+            do_lots_of_things()   # third indenting structure
+
+    function do_something_for_list(input_list):  # first indenting structure
+         for element in input_list:  # second indenting structure
+             __do_something_for_elem__(element)  # third indenting structure
+```
+
+NO :+1::
+```python
+class ExampleClass:
+
+    function do_something_for_list(input_list):  # first indenting structure
+         for element in input_list:  # second indenting structure
+             if element.property is True: # third indenting structure
+                 do_lots_of_things()  # forth indenting structure, NOOOOOO!
+
+```
+
 ## Use Keyword Parameter
 
 Typically using keyword parameter will make your code easy to understand:
