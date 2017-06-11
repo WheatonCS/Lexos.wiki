@@ -1,5 +1,3 @@
-# Task List for Lexos 3.0
-
 ## General
 - [ ] Make sure all error messages are now triggered in the error-modal.
 - [ ] Check terminology and tooltip texts.
