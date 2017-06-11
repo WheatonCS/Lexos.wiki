@@ -1,4 +1,3 @@
-# Linux Manual Installation Guide
 #### (Last Performed When Using Ubuntu v14.x)
 
 ## Overview:
