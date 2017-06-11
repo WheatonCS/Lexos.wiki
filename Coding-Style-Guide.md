@@ -5,8 +5,8 @@ _**This standard needs to be satisfied in order for your code to be merged into 
 
 PEP8 needs to be strictly followed, since it is the most comprehensive and widely accepted style for python community.
 
-The original document of PEP8: https://www.python.org/dev/peps/pep-0008/.
-A little more readable document: https://pep8.org/
+- The original document of PEP8: https://www.python.org/dev/peps/pep-0008/.
+- A little more readable document: https://pep8.org/
 
 Here is some of the highlights from PEP8:
 
@@ -75,6 +75,22 @@ def sort(l):
 def enable_files(ids):
     pass
 ```
+
+### HTML naming standard
+
+- The `id` attribute should use lowercase with underscore. 
+- The `class` attribute should use lowercase case with hyphen. 
+
+YES :+1::
+```HTML
+<p id="example_id" class="example-class">
+```
+
+NO :-1::
+```HTML
+<p id="exampleid" class="exampleClass">
+```
+
 
 ## Keep Your Function Thin
 
