@@ -1,6 +1,3 @@
-# Lexos-Bootstrap Developer's Guide
-Updated: July 22 2016
-
 ## Table of Contents
 * [Introduction](#introduction)
 * [General Principles](#general-principles)
