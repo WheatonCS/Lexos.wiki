@@ -28,6 +28,8 @@ Here is some of the highlights from PEP8:
 
 ## Variable Naming
 
+_**This standard needs to be satisfied in order for your code to be merged into `master` branch**_ 
+
 ### Avoid single-letter naming when you can:
 
 YES :+1::
@@ -100,3 +102,104 @@ NO :-1::
 ```python
 sin_of_x = sin(value=x)
 ```
+
+## Make Sure PyCharm is Happy with Your Code
+
+when you are done with your code, pycharm should give you **no error or warnings**.
+
+NO :-1::
+```python
+if some_variable is True:
+    other_variable = Flase
+
+print(other_variable)  # pycharm will give you an error here
+```
+
+YES :+1::
+```python
+if some_variable is True:
+    other_variable = Flase
+else:
+    other_variable = True
+
+print(other_variable)  # pycharm is happy
+```
+
+## Avoid Mutating your variable
+
+Hard as this is to believe, in most case you really do not need to mutate your variable.
+
+### list comprehension helps you a great deal.
+
+This example is a real example from `lexos` project:
+YES :+1::
+```python
+def zip_and_shift_to_positive(x_coords, y_coords):
+    """
+    current function zips two list: xs and ys to xy_coord_list
+    and then shifts the whole graph to make all the coord positive
+    """
+    # zip list
+    xy_coord_list = zip(x_coords, y_coords)
+
+    # shifts the list
+    x_shift = min(x_coords)
+    y_shift = min(y_coords)
+    positive_coord_list = [[x - x_shift, y - y_shift] for x, y in coord_list]
+    
+    return positive_coord_list
+```
+
+NO :-1::
+```python 
+def zip_and_shift_to_positive(x_coords, y_coords):
+    x_shift = min(x_coords)
+    y_shift = min(y_coords)
+    
+    # should use list comprehension
+    positive_coord_list = []
+    for index in range(len(x_coords)):
+        # very dangerous, since list is pass by refrence, 
+        # editing list in function can easily render unwanted result
+        x_coords[i] -= x_shift 
+        y_coords[i] -= y_shift
+
+        positive_coord_list.append([x_coords[i], y_coords[i]])  # append is much slower than list comprehension
+    
+    return positive_coord_list
+```
+
+### When you want to mutate your variable, you can probably give it a new variable name
+
+YES :+1::
+```python
+my_sorted_list = sorted(my_list)
+```
+
+NO :-1::
+```python
+my_list = sorted(my_list)
+```
+
+when you give your variable a new name, you are giving the variable a more accurate description, therefore makes the code more clear.
+
+### NEVER mutate the type of a variable
+
+Python gives you the freedom to mutate the type of a variable (dynamically typed), but majority of programmer still thinks static typing provides better security to the program.
+
+Also, if you mutate the type of the variable, it is probably not the same thing as before. Therefore you should give the variable a new name.
+
+YES :+1::
+```python
+json_dict = {'hello': 'lala', 'tata': 'haha'}
+json_str = json.dump(json_dict)
+```
+
+NO :-1::
+``` python
+json_dict = {'hello': 'lala', 'tata': 'haha'}
+json_dict = json.dump(json_dict)
+```
+
+As you can see, when you do a `json.dump` on the dict, it becomes a string. 
+Therefore a more accurate description of the variable is not `json_dict` but `json_str`
