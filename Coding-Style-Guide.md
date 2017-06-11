@@ -83,12 +83,12 @@ def enable_files(ids):
 
 YES :+1::
 ```HTML
-<p id="example_id" class="example-class">
+<p id="example_id" class="example-class"/>
 ```
 
 NO :-1::
 ```HTML
-<p id="exampleid" class="exampleClass">
+<p id="exampleid" class="exampleClass"/>
 ```
 
 
