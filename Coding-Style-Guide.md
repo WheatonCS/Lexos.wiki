@@ -151,15 +151,15 @@ when you are done with your code, pycharm should give you **no error or warnings
 NO :-1::
 ```python
 if some_variable is True:
-    other_variable = Flase
+    other_variable = False
 
-print(other_variable)  # pycharm will give you an error here
+print(other_variable)  # pycharm will give you an warning here
 ```
 
 YES :+1::
 ```python
 if some_variable is True:
-    other_variable = Flase
+    other_variable = False
 else:
     other_variable = True
 
