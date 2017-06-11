@@ -1,6 +1,3 @@
-# In the Margins Content Guide
-
-
 ## <a name='overview'></a> Overview
 * [Overview](#overview)
 * [What is This?](#this)
