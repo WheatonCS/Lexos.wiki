@@ -1,4 +1,3 @@
-# Auto-installer Development Notes
 
 ## Transferred from Issue #427
 Theoretically changing the version number in \install\windows\config.ps1 will work.
