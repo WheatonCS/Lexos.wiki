@@ -1,5 +1,3 @@
-# UI Development Priorities
-
 ## Top Priorities - [Assigned to StevenW]
 - [X] Complete grid layout.
 - [X] Tooltips on SVG elements.
