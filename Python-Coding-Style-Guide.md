@@ -240,7 +240,6 @@ Hard as this is to believe, in most case you really do not need to mutate your v
 
 ### list comprehension helps you a great deal.
 
-This example is a real example from `lexos` project:
 YES :+1::
 ```python
 def zip_and_shift_to_positive(x_coords, y_coords):
