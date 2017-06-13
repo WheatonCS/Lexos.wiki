@@ -165,7 +165,7 @@ A good rule of thumb is that you cannot have more than **12 space** indenting (n
 When you have more and more indentations python became less and less readable, 
 and it will be harder and harder to keep your line under 79 chars.
 
-YES :-1::
+YES :+1::
 ```python
 class ExampleClass:
     
@@ -179,7 +179,7 @@ class ExampleClass:
              __do_something_for_elem__(element)  # third indenting structure
 ```
 
-NO :+1::
+NO :-1::
 ```python
 class ExampleClass:
 
