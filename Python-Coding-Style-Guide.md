@@ -146,8 +146,6 @@ or
 
 ## Keep Your Function Thin
 
-_**This standard needs to be satisfied in order for your code to be merged into `master` branch**_ 
-
 Typically dividing your functions into smaller function will help you to modulize your application.
 
 ### Keep your function short
