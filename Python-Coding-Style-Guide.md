@@ -91,8 +91,61 @@ NO :-1::
 <p id="exampleid" class="exampleClass"/>
 ```
 
+## Documentation
+
+### Follow standard for [PyDocStyle](https://github.com/PyCQA/pydocstyle)
+_**This standard needs to be satisfied in order for your code to be merged into `master` branch**_ 
+(this standard is checked by `flake8` with `flake8_docstrings` plugin)
+
+### Do not leave code in comments
+
+- Code in comments are confusing for reader, because they cannot distinguish comment from unused code
+- For old code, we have version control (`git`) we can always find the old code, leave the old code in comment is redundant
+- For experiment code, you can open an issue. If we decide your idea is really good but not for now, we can always open a new page in wiki
+
+### Comment syntax
+
+Comment syntax follows the default Pycharm comment syntax.
+
+YES :+1::
+```python
+def __init__(self, word_list, file_name):
+    """Calculate all the information of the given file.
+
+    :param word_list: a dictionary map word to word count representing the
+                        word count of particular file
+    :param file_name: the file name of that file
+    """
+```
+
+NO :-1::
+```python
+def __init__(self, word_list, file_name):
+    """Calculate all the information of the given file.
+
+    :param word_list: a dictionary map word to word count representing the
+                        word count of particular file
+    :param file_name: the file name of that file
+    """
+```
+
+The formal syntax of the doc string should be as follow:
+```python
+"""One line summary, end with period, next line need to be empty.
+
+Multiline description (optional).
+:para para_name1: para description 1 (optional).
+:para para_name2: para description 2 (optional).
+:return: description of the variable returned (optional).
+```
+or
+```python
+"""One line doc string, end with period."""
+```
 
 ## Keep Your Function Thin
+
+_**This standard needs to be satisfied in order for your code to be merged into `master` branch**_ 
 
 Typically dividing your functions into smaller function will help you to modulize your application.
 
