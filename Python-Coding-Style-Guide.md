@@ -131,7 +131,7 @@ def __init__(self, word_list, file_name):
 
 The formal syntax of the doc string should be as follow:
 ```python
-"""One line summary, end with period, next line need to be empty.
+"""One line summary, end with period; the next line needs to be empty.
 
 Multiline description (optional).
 :para para_name1: para description 1 (optional).
