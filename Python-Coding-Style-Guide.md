@@ -121,11 +121,16 @@ def __init__(self, word_list, file_name):
 NO :-1::
 ```python
 def __init__(self, word_list, file_name):
-    """Calculate all the information of the given file.
+    """
+    Calculate all the information of the given file.
 
-    :param word_list: a dictionary map word to word count representing the
+    Args:
+        word_list: a dictionary map word to word count representing the
                         word count of particular file
-    :param file_name: the file name of that file
+        file_name: the file name of that file
+    
+    Returns:
+        None
     """
 ```
 
