@@ -98,11 +98,11 @@ The following is the tutorial to do basic git operation on Pycharm
 
 You can start a commit by clicking this `up` button on the top right of Pycharm IDE, or use `Ctrl + k`.
 
-![](./git-pycharm/commit-start.PNG)
+![](https://raw.githubusercontent.com/wiki/WheatonCS/Lexos/Developer-Guide/git-pycharm/commit-start.PNG)
 
 Then Pycharm will give you this window:
 
-![](./git-pycharm/commit-process.PNG)
+![](https://raw.githubusercontent.com/wiki/WheatonCS/Lexos/Developer-Guide/git-pycharm/commit-process.PNG)
 
 Here is something to watch out for when you commit:
 - Check the `optimize import` and `perform code analysis` on the right.
@@ -113,9 +113,9 @@ Here is something to watch out for when you commit:
 
 After you finish with your commit:
 - if you have internet access, you can commit and push by mouse over the commit button on the bottom left:
-![](./git-pycharm/commit-push-button.PNG)
+![](https://raw.githubusercontent.com/wiki/WheatonCS/Lexos/Developer-Guide/git-pycharm/commit-push-button.PNG)
 - if you only want to commit, you can click the commit button on the bottom left:
-![](./git-pycharm/commit-button.PNG)
+![](https://raw.githubusercontent.com/wiki/WheatonCS/Lexos/Developer-Guide/git-pycharm/commit-button.PNG)
 
 ## Push
 
@@ -123,7 +123,7 @@ push operation requires internet access.
 
 In pycharm you can open the `push` window via `Ctrl+Shift+k`
 
-![](./git-pycharm/push-window.PNG)
+![](https://raw.githubusercontent.com/wiki/WheatonCS/Lexos/Developer-Guide/git-pycharm/push-window.PNG)
 
 You can see all the commit message on the left,
 and all the changed file on the right.
@@ -144,7 +144,7 @@ To merge the code from `master` to your branch, you need to:
 2. Click the `origin/master` branch under `Remote Branches`, _**Not `master` under `Local Branch`**_.
 3. Click Merge.
 
-![](./git-pycharm/merge-master.PNG)
+![](https://raw.githubusercontent.com/wiki/WheatonCS/Lexos/Developer-Guide/git-pycharm/merge-master.PNG)
 
 On some case you will get manual merge, see the next section.
 
@@ -153,11 +153,11 @@ On some case you will get manual merge, see the next section.
 Sometimes when you push (pull) or merge,
 you will encounter `merge conflict`, which requires you to manual merge:
 
-![](./git-pycharm/m-merge-start.PNG)
+![](https://raw.githubusercontent.com/wiki/WheatonCS/Lexos/Developer-Guide/git-pycharm/m-merge-start.PNG)
 
 Then click the `Merge...` button:
 
-![](./git-pycharm/m-merge-procedure.PNG)
+![](https://raw.githubusercontent.com/wiki/WheatonCS/Lexos/Developer-Guide/git-pycharm/m-merge-procedure.PNG)
 
 - The brown line symbolize conflicts.
 - On the right is your file.
@@ -168,7 +168,7 @@ you can click the little `>>` or `×` next to the file to accept or reject the c
 
 in this case I accepted (`>>`) my change and rejected (`×`) other's changes.
 
-![](.\git-pycharm\m-merge-finish.PNG)
+![](https://raw.githubusercontent.com/wiki/WheatonCS/Lexos/Developer-Guide/git-pycharm/m-merge-finish.PNG)
 
 Then just click the finish button down below to finish merging current file.
 
@@ -176,7 +176,7 @@ Then just click the finish button down below to finish merging current file.
 
 1. Click the `Git` button on the bottom right of status bar.
 2. Click the `New Branch` button on the top.
-![](./git-pycharm/branch-start.PNG)
+![](https://raw.githubusercontent.com/wiki/WheatonCS/Lexos/Developer-Guide/git-pycharm/branch-start.PNG)
 3. Give your branch a branch name.
 4. You are in your new branch!
 
@@ -184,7 +184,7 @@ Then just click the finish button down below to finish merging current file.
 1. Click the `Git` button on the bottom right of status bar.
 2. Click the branch you want to checkout (in this case `master`).
 3. Click the `Checkout` button
-![](./git-pycharm/checkout.PNG)
+![](https://raw.githubusercontent.com/wiki/WheatonCS/Lexos/Developer-Guide/git-pycharm/checkout.PNG)
 4. You are in the branch you want.
 
 ## Pull Request to Master
@@ -192,7 +192,7 @@ Then just click the finish button down below to finish merging current file.
 1. Merge `origin/master` into current branch, see (merge)[merge]
 2. Press `Ctrl-Shift-a` and then search for `"pull request"`.
 3. Fill in the description and title. _**Make sure the Base branch is `master`**_
-![](./git-pycharm/pull-request-procedure.PNG)
+![](https://raw.githubusercontent.com/wiki/WheatonCS/Lexos/Developer-Guide/git-pycharm/pull-request-procedure.PNG)
 
 
 
