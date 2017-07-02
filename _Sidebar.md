@@ -5,11 +5,10 @@
 * Developer's Guide
   - [[Git Basic]]
   - [[Git on Pycharm]]
-  - [[In the Margin Content Guide]]
   - [[Bootstrap Developer's Guide]]
   - [[Python Coding Style Guide]]
-  - [[In the Margin Content Guide]]
+  - [[In the Margins Content Guide]]
 * Proposals
   - [[Ribbon Diagram]]
-  - [[Ribbon Diagram and Documentation Location Mapping]]
+  - [[Ribbon Diagrams and Document Location Mapping]]
   - [[UI Development Priorities]]
