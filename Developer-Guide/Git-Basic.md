@@ -22,7 +22,7 @@ This is tutorial is to teach you about the basic concepts in `Git`.
         - [Intros](#intros-3)
         - [Definitions](#definitions-3)
         - [Examples](#examples-3)
-        - [How to use](#how-to-use-3)
+        - [How to Use](#how-to-use-3)
     - [Keep your branch up-to-date with others](#keep-your-branch-up-to-date-with-others)
         - [Intros](#intros-4)
         - [Definitions](#definitions-4)
@@ -227,7 +227,7 @@ local/new:             ---> C
 **Now if you look at your code base, you will see all the changes you made in commit `C` magically disappeared, because you are on local branch.**
 This behavior is what we mean by "changing the code base to branch local".
 
-### How to use
+### How to Use
 
 For technical detail about how to create a branch, see [Create a branch on Pycharm].
 
