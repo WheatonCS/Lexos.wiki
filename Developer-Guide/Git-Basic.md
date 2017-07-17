@@ -22,12 +22,12 @@ This is tutorial is to teach you about the basic concepts in `Git`.
         - [Intros](#intros-3)
         - [Definitions](#definitions-3)
         - [Examples](#examples-3)
-        - [How to Use](#how-to-use-3)
+        - [How to Use](#how-to-use-2)
     - [Keep your branch up-to-date with others](#keep-your-branch-up-to-date-with-others)
         - [Intros](#intros-4)
         - [Definitions](#definitions-4)
         - [Examples](#example-4)
-        - [How to Use](#how-to-use-4)
+        - [How to Use](#how-to-use-3)
     - [Get your code to the master](#get-your-code-to-the-master)
 
 <!-- /TOC -->
