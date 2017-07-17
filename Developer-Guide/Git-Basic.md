@@ -23,6 +23,12 @@ This is tutorial is to teach you about the basic concepts in `Git`.
         - [Definitions](#definitions-2)
         - [Examples](#examples-2)
         - [How to use](#how-to-use)
+    - [Keep your branch up-to-date with others](#keep-your-branch-up-to-date-with-others)
+        - [Intros](#intros-3)
+        - [Definitions](#definitions-3)
+        - [Example](#example-1)
+        - [How to Use](#how-to-use-2)
+    - [Get your code to the master](#get-your-code-to-the-master)
 
 <!-- /TOC -->
 # Tutorial
@@ -227,7 +233,70 @@ For technical detail about how to create a branch, see [Create a branch on Pycha
 
 For technical detail about how to checkout a branch, see [Checkout a branch on Pycharm]
 
-Typically a branch is created when you want to do a bug fix or add a new feature.
+Typically a branch is created when you want to do a bug fix or add a new feature **(you can regard this as a larger commit)**.
 We will talk about how to use branch to manage code even more in the next couple of sections.
 
+## Keep your branch up-to-date with others
+
+### Intros
+Frist, we need to introduce `master` branch: `master` is the common name for the default branch in the repository: our `local` should really name `local/master`, `remote` should really name `remote/master`.
+
+There are different projects uses `master` branch in different ways, but they all have somethings in common:
+- code in the `master` needs to be good enough to be trusted
+- commits in the `master` branch needs to be good enough to be included in the next release.
+
+(Lexos will require everyone to review the code before the code reaches `master`, see `pull request` section for more)
+
+
+Second, we need to know another concept called `merge`: `merge` is a functionality that brings the commits from other branch to the current branch.
+
+Typically we will merge `mater` branch onto our current working branch to make sure we are up-to-date on our current development. 
+
+### Definitions
+
+**Merge**: Get all the commits from the other branch onto the current branch.
+
+**master Brach**: Typically means the default branch. _This branch only should contain code that are reviewed and stable._ (good criteria would be that all the commits in master should be able to go to the next release)
+
+### Example
+
+Let's start small, just subsitute our branch with their correct name:
+
+```
+remote/master: A ---> B
+
+local/master:  A ---> B         
+                       \
+local/new:              ---> C   <- We are Here
+```
+
+Now, let's suppose other worker has pushed to the `remote/master`.
+
+```
+remote/master: A ---> B ---> D ---> E
+
+local/master:  A ---> B         
+                       \
+local/new:              ---> C   <- We are Here
+```
+
+There is two new commits on `remote/master`: `D` and `E`. Now when we merge `remote/master`, git will get the commit from `remote/master` to our current branch (`local/new`)
+
+```
+remote/master: A ---> B ---> D ---> E
+
+local/master:  A ---> B         
+                       \
+local/new:              ---> C ---> D ---> E   <- We are Here
+```
+
+### How to Use
+
+For technical detail about how to merge, see [merge on PyCharm]
+
+Here is two things to watch out for when you merge:
+- You will probably always want to merge with `remote/master`, **not `local/master`**
+- It is always nice to merge as often as possible, but you cannot merge when you have any changes that haven't been commited (haven't been saved). 
+
+## Get your code to the master
 
