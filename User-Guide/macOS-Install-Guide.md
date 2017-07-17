@@ -21,7 +21,7 @@ If you do not already have Python v2.7 installed on your computer, we recommend 
 
 > *Note: The installation location is not important; however, make sure that 
 > you leave the option to `Update the PATH variable` checked. This will ensure 
-> that Windows knows that you want to use the Anaconda distribution of Python 
+> that OSX knows that you want to use the Anaconda distribution of Python 
 > when you launch _Lexos_. This is especially important if you already have a 
 > different version of Python installed.*
 
