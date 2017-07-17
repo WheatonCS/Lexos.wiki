@@ -19,7 +19,7 @@ This is tutorial is to teach you about the basic concepts in `Git`.
         - [Definition](#definition)
         - [Example](#example)
     - [Create a new branch and check it out](#create-a-new-branch-and-check-it-out)
-        - [Intro](#intro)
+        - [Intro](#intros-2)
         - [Definitions](#definitions-2)
         - [Examples](#examples-2)
         - [How to use](#how-to-use)
@@ -172,7 +172,7 @@ remote (local): A ---> B ---> C ---> D ---> E
 
 ## Create a new branch and check it out
 
-### Intro
+### Intros
 
 We see that **remote** and **local** are actually two natural branches, but can we manually create more branches? of course, **we can always create new local branches, and sync them to the remote**.
 
