@@ -69,3 +69,16 @@ Unfortunately most cases in our program, is the second case (keyword parameter i
 
 Therefore, **keyword parameter should be the first choice**.
 
+# Private Function
+
+This is simple, just like `C++` Needs private functions, python needs them too.
+
+In python private function simply start your function and end your function with two underscore:
+
+```python
+def __example__()
+```
+
+**Notice: This is not really a private function, but a sign to tell people do not use this unless it is really necessary**
+
+
