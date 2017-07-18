@@ -5,6 +5,7 @@
 * Developer's Guide
   - [[Git Basic]]
   - [[Git on Pycharm]]
+  - [[Python Tutorial]]
   - [[Bootstrap Developer's Guide]]
   - [[Python Coding Style Guide]]
   - [[In the Margins Content Guide]]
