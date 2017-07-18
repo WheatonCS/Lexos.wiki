@@ -81,4 +81,10 @@ def __example__()
 
 **Notice: This is not really a private function, but a sign to tell people do not use this unless it is really necessary**
 
+# Prefer Named Tuple to Tuple; Prefer Object to Dict
+
+# Unit Test
+
+# Numpy
+
 
