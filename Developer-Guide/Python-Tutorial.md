@@ -1,14 +1,23 @@
-this tutorial is aimed to introduce some of the more advanced feature of python.
+This tutorial introduces some of the more advanced features of Python while using PyCharm.
+
+- [Type Hinting](#type-hinting)
+- [Keyword Parameters](#keyword-parameters)
+- [Private Functions](#private-functions)
+- [Using Named Tuples Instead of Tuples](#using-named-tuples-instead-of-tuples)
+- [Using Objects Instead of Dicts](#using-objects-instead-of-dicts)
+- [Unit Testing](#unit-testing)
+- [Numpy](#numpy)
+- [List Comprehensions](#list-comprehensions)
 
 # Type Hinting
 
-**Type System** is one of the best invention ever, since the beginning beginning of programming languages.
+**Type Systems** are one of the best inventions ever, since the beginning of programming languages. They are a set of rules that assigns a type property to various constructs (Ex: variables, functions, modules, etc.) of a computer program.  
 
-Unfortunately `Python` has one of the weakest type system in all the popular languages 
-(the only one worse than python is `JavaScript`, and **`JavaScript` sucks**)
+Unfortunately `Python` has one of the weakest type systems out of all the popular languages 
+(the only one worse than Python is `JavaScript`). Both of these programming languages are dynamically typed programming languages, while programming languages such as `Java` and `C/C++` are typed statically.
 
-Recently `Python` developers finally realized that the weakness of python type system is hindering the development of large scale project (Like Lexos).
-Therefore we get something called **Type Hinting**.
+Recently `Python` developers finally realized that the weakness of the Python type system is hindering the development of large scale projects (Like Lexos).
+Therefore we use something called **Type Hinting**.
 
 Here is how you would normally write your functions:
 
@@ -17,20 +26,21 @@ def add(a, b):
     return a + b
 ```
 
-Now with type hinting we will write function like this:
+And this is how you would write your function using type hinting:
 
 ```python
 def add(a: int, b: int) -> int:
     return a + b
 ```
+In this example the first two `int`'s represents the variable types of the parameters of the function and the last `int` represents the return type of the function.
 
 So why do we need type hinting? 
-- Type hinting helps greatly with refactors
-- Type hinting can helps us prevent bug that is otherwise hard to discover.
+- Type hinting helps greatly with code refactors (restructuring the existing code)
+- Type hinting can helps us prevent bugs that are otherwise hard to discover.
 
-# Keyword Parameter
+# Keyword Parameters
 
-Normally, we pass parameter to functions like this:
+Normally, we pass parameters to functions like this:
 
 ```python
 def add(a, b):
@@ -39,52 +49,190 @@ def add(a, b):
 add(1, 2)
 ```
 
-This kind of passing is called use **positional parameter**. In this case positional parameter makes sense.
+This kind of passing is an example of using **positional parameters**. In this case it makes sense to use positional parameters since there are not many parameters that we are dealing with.
 
 But, consider the following function:
 
 ```python
 def person(
-      age:int, hight_cm:int, is_male:bool, is_working:bool,is_handsome:bool, blood_type:str, name: str)
+      age:int, height_in:int, is_male:bool, is_working:bool,is_handsome:bool, blood_type:str, name: str)
 ```
 
-when you see code like this:
+When you see code like this:
 
 ```python
-person(21, 170, true, false, true, "o", "Cheng")
+person(21, 68, True, False, True, "O", "Cheng")
 ```
 
-you gotta freak out, right?
+You don't know what variables these integers, strings and boolean variables are referring to!
 
-This is a classic example of where positional parameter is useful:
+This is a perfect example of an instance of when you should use keyword parameters:
 
 ```python
 person(
-      age=21, hight_cm=170, is_male=true, is_working=false,
-      is_handsome=true, blood_type="o", name="Cheng")
+      age=21, height_in=68, is_male=True, is_working=False,
+      is_handsome=True, blood_type="O", name="Cheng")
 ```
 
-Much better, right? 
-Unfortunately most cases in our program, is the second case (keyword parameter is necessary).
+This looks much better, right? 
+Unfortunately for most cases in our program, the second case (using keyword parameters) is necessary.
 
-Therefore, **keyword parameter should be the first choice**.
+Therefore, **try to use keyword parameters as much as possible so the code is easy to read!**
 
-# Private Function
+# Private Functions
 
-This is simple, just like `C++` Needs private functions, python needs them too.
+This is a simple concept, just like `C++` needs private functions, Python needs them too.
 
-In python private function simply start your function and end your function with two underscore:
+In Python private functions simply start and end your function with two underscores:
 
 ```python
 def __example__()
 ```
 
-**Notice: This is not really a private function, but a sign to tell people do not use this unless it is really necessary**
+**Note: This is not really a private function, but an agreed upon sign to indicate to other coders that this function should not be used unless it is really necessary.**
 
-# Prefer Named Tuple to Tuple; Prefer Object to Dict
+# Using Named Tuples Instead of Tuples
 
-# Unit Test
+A `tuple` is a sequence of immutable Python objects that can hold different data types (like a struct), but must be of a fixed length. We can use tuples instead of classes when we don't need methods.
+
+Below we have a list of tuples:
+
+```python
+name_age_list= [("Cheng", 21), ("Rick", 30)]
+```
+In order to index a tuple we can write the following code to assign the second tuple in this list to a varible:
+
+```python
+rick_info = name_age_list[1]
+```
+Instead of using just a tuple though it is best to use a `namedtuple` to make the code more readable:
+
+```python
+from collections import namedtuple
+human = namedtuple("Human",("name","age"))
+cheng = human(name="Cheng", age= 21)
+```
+And then we can access the named tuple in order to assign it to a variable like this:
+
+```python
+name = cheng.name
+```
+(Note: If you have more than 3 variables to return in a function, the best method to going about this is packing these variables into a tuple!)
+
+# Using Objects Instead of Dicts
+
+Along with using named tuples as opposed to tuples, it is also best to use `Objects` (make classes) instead of using `Dicts`:
+
+```python
+class Human:
+    def __init__(self,age:int, name:str):
+        self.__age__ = age
+        self.__human_name__ = name
+    
+    @ property
+    def name(self) -> str:
+        return self __human_name__
+
+#create an object
+cheng = Human(age= 12, name= "Cheng")
+
+#access object member
+name = cheng.name
+```
+
+# Unit Testing
+
+In order to ensure that the functions we wrote work correctly for all types of data that the user could input, `unit testing` comes in handy. `Unit testing` allows us to have a layer of security by testing if functions output the correct results when uploading files/testing Lexos.
+
+For instance, let's say we have this function in our code:
+
+```python
+def add(a:int, b:int) -> int:
+    if a > 1:
+        return a+b
+    else: 
+        return a
+```
+
+Now in order to test such a function we can create a new file and do some unit tests such as this one:
+
+```python
+def test_add():
+    assert add(0,0) == 0
+    assert add(1,2) == 3
+```
+
+Here you see we used assertions to test if the input (seen in the parentheses) gives us the correct output (seen on the right of the '==' sign). 
+
+## How to Run Your Unit Tests
+
+In order to test these assertions, you must go to the top right of PyCharm and click where it says `Lexos`. Then click on `Edit Configurations...`. In the top left corner of the new window click on the green plus sign, scroll over Python Tests and then click on `Unittest`. On the window make sure input a Name, for example: testing. Then hit the `Apply` button in the bottom right corner and then the `Ok` button.
+
+Now if you press green play triangle called `Run` on the top right of PyCharm next to where it says `testing` (or whatever name you gave this unit test), it will run your unit test.
 
 # Numpy
 
+Numpy is a popular library on Python that is useful for numberical and scientific computations. Using numpy helps increase the speed of your code significantly as well since it provides a high-performance multidimensional array object and tools that can be used to work with such arrays!
 
+Below you will see how to import numpy and how to make a random array:
+
+```python
+import numpy as np
+example_matrix = np.random.rand(3,4)
+```
+
+You can then use functions using numpy:
+
+```python
+# sums numbers in each COLUMN
+example_matrix.sum(axis=0)  
+#sorts ROWS independently of each other
+example_matrix.sort(axis=1)  
+```
+
+With numpy arrays you can still slice them using the same format, as well as use functions such as the min() and max() functions.
+
+You can also do things such as:
+
+```python
+# adds 1 to every number in the matrix
+example_matrix + 1  
+# can specify the type in the matrix
+np.array([True, False, False], dtype= bool)  
+```
+
+For more on Numpy click [here](http://cs231n.github.io/python-numpy-tutorial/#numpy)
+
+# List Comprehensions
+
+`List comprehensions` is a coding syntax that allows for more effiecient coding.
+
+Say we have two lists:
+
+```python
+a = [1,2,3]
+b = []
+```
+
+Before we may have utilized such lists like so:
+
+```python
+for ele in a:
+    if ele > 2:
+    b.append(ele * 2)
+```
+
+But now, using list comprehension syntax, our code will look like this:
+
+```python
+b = [ele * 2 for ele in a if ele > 2]
+```
+
+There are different types of comprehensions too!:
+
+```python
+list_comp = [ele * 2 for ele in a if ele > 2]
+set_comp = {ele * 2 for ele in a if ele > 2}
+dict_comp = {ele:ele * 2 for ele in a if ele > 2}
+gen_comp = (ele * 2 for ele in a if ele > 2)
+```

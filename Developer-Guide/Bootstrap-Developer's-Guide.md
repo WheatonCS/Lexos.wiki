@@ -10,18 +10,19 @@
 * [Bootstrap Modals and Error Messages](#bootstrap-modals-and-error-messages)
 * [_In the Margins_](#in-the-margins)
 * [Notes on Individual Screens](#notes-on-individual-screens)
-* [Tips for Back-End Programming] (#back-end-tips)
-* [Git/GitHub Tips] (#git-tips)
+* [Introduction to the Back End](#introduction-to-the-back-end)
+* [Tips for Back End Programming](#tips-for-back-end-programming)
+* [Git/GitHub Tips](#tips-for-git-and-github)
 
 ## Introduction
-Lexos 3.0 builds on Lexos-Bootstrap, itself a fork of Lexos 2.5 with much of the front-end functionality handled by the Bootstrap javascript framework. The original motivation for Lexos-Bootstrap was simply to borrow the Bootstrap navbar component to handle flyout menus for the Lexos cluster analysis tools. But it quickly became clear that other features of Bootstrap, particularly its grid layout system, would be useful for development, so Lexos-Bootstrap became the model for Lexos 3.0.
+Lexos 3.0 builds on Lexos-Bootstrap, itself a fork of Lexos 2.5 with much of the front-end functionality handled by the Bootstrap Javascript framework. The original motivation for Lexos-Bootstrap was simply to borrow the Bootstrap navbar component to handle flyout menus for the Lexos cluster analysis tools. But it quickly became clear that other features of Bootstrap, particularly its grid layout system, would be useful for development, so Lexos-Bootstrap became the model for Lexos 3.0.
 
-The conversion to the Bootstrap framework is far from complete, but it is largely functional. The main layout has been converted to the Bootstrap grid, but many internal elements still need to be converted to Bootstrap for cleaner code (requiring fewer css classes). Some css and javascript has been left as is if did not conflict with any of the new code.
+The conversion to the Bootstrap framework is far from complete, but it is largely functional. The main layout has been converted to the Bootstrap grid, but many internal elements still need to be converted to Bootstrap for cleaner code (requiring fewer css classes). Some CSS and Javascript has been left as is if it did not conflict with any of the new code.
 
 The following notes should be helpful in completing the conversion and further development using Bootstrap.
 
 ## General Principles
-Lexos 3.0 actually combines three innovations to Lexos. In addition to the Bootstrap css and javascript, Lexos 3.0 employs an updated version of the DataTables javascript in tools with tables (e.g. Manage, Tokenize, etc.). In addition to an improved API, this version of DataTables is Bootstrap-compliant, making it visually seamless with the rest of the styling. The Manage screen provides the best example of its functionality. The Manage screen also makes extensive use of Ajax requests to send data for processing by the server. This allows the screen to be updated without a page refresh. This is visually more appealing, but it also speeds loading times. Since Bootstrap does have a heavy footprint, it is actually important to use Ajax so that it does not have to be loaded multiple times. Converting earlier form submit behaviours in Lexos will take time, so the plan is to do so gradually.
+Lexos 3.0 actually combines three innovations to Lexos. In addition to the Bootstrap CSS and Javascript, Lexos 3.0 employs an updated version of the DataTables Javascript in tools with tables (e.g. Manage, Tokenize, etc.). In addition to an improved API, this version of DataTables is Bootstrap-compliant, making it visually seamless with the rest of the styling. The Manage screen provides the best example of its functionality. The Manage screen also makes extensive use of Ajax requests to send data for processing by the server. This allows the screen to be updated without a page refresh. This is visually more appealing, but it also speeds loading times. Since Bootstrap does have a heavy footprint, it is actually important to use Ajax so that it does not have to be loaded multiple times. Converting earlier form submit behaviours in Lexos will take time, so the plan is to do so gradually.
 
 ## DataTables
 DataTables is loaded from CDN, and it now integrates all its plugins with a single http request. DataTables is loaded in the template files where it is needed with the following code:
@@ -36,7 +37,7 @@ DataTables is loaded from CDN, and it now integrates all its plugins with a sing
 <script type="text/javascript" charset="utf8" src="{{ url_for('static', filename='lib/natural.js') }}?ver={{version}}"></script>
 ```
 
-The template files should then have a normal html table like this:
+The template files should then have a normal HTML table like this:
 
 ```html
 <table id="example" class="table table-striped table-condensed table-hover table-bordered">
@@ -77,19 +78,19 @@ $(document).ready(function() {
 ```
 
 ### Notes:
-* This code calls DataTables and all its plugins from CDN with a single http request. For the release version, we need to download the entire thing and make it available in a local folder in case the user needs it. From time to time, we may need to regenerate the urls to take into account updates to DataTables. The version number for the main script and each plugin is given in the url string. A new url can be generated from the DataTables [download builder](https://www.datatables.net/download/index).
+* This code calls DataTables and all its plugins from CDN with a single http request. For the release version, we need to download the entire thing and make it available in a local folder in case the user needs it. From time to time, we may need to regenerate the URLs to take into account updates to DataTables. The version number for the main script and each plugin is given in the URL string. A new URL can be generated from the DataTables [download builder](https://www.datatables.net/download/index).
 * The separate call to `lib/natural.js` should be unnecessary in DataTables-1.10.11, but I have not figured out how to implement natural sorting. So this should be investigated and the extra script call phased out.
 * In some cases, there is also a call to `https://nightly.datatables.net/fixedcolumns/js/dataTables.fixedColumns.min.js`, which fixes an overlap issue where fixed columns are used. It may not be necessary for the latest version of DataTables.
 
-DataTables essentially transforms a normal html table (which must have a `thead` element) in the template file. The table is styled according to normal [Bootstrap guidelines](http://getbootstrap.com/css/#tables). A good example can be found in `manage.html`. Search for `id="demo` (probably that id should be changed to something more informative).
+DataTables essentially transforms a normal HTML table (which must have a `thead` element) in the template file. The table is styled according to normal [Bootstrap guidelines](http://getbootstrap.com/css/#tables). A good example can be found in `manage.html`. Search for `id="demo` (probably that id should be changed to something more informative).
 
 The DataTable is then initialised in the `scripts_` file, e.g. `scripts_manage.js`. In this file, the first 100 or so lines are dedicated to initialising the table with various options and handling events. Further down, there are examples of how to use Ajax requests to update the table based on values returned from the server (for instance, filtering).
 
-DataTables has a very extensive and well-document API with lots of options. The best way to understand them is to read the options initialised in `manage.html` and then read the [manual](https://www.datatables.net/manual/index) and [examples](https://www.datatables.net/examples/index). The [forums](https://www.datatables.net/forums/) are incredibly helpful, but be careful. Many questions refer to older versions of DataTables.
+DataTables has a very extensive and well-documented API with lots of options. The best way to understand them is to read the options initialised in `manage.html` and then read the [manual](https://www.datatables.net/manual/index) and [examples](https://www.datatables.net/examples/index). The [forums](https://www.datatables.net/forums/) are incredibly helpful, but be careful. Many questions refer to older versions of DataTables.
 
 There are three current issues:
 1. `lib/natural.js` should be phased out as described above.
-2. In Tokenize, DataTables works well with all functions working by Ajax. The one exception is the function to rotate the table. According to the developer, "the idea of columns being vertical rather than horizontal in quite deeply baked into the current DataTables code". It may be necessary to fall back on a page reload to handle this function. So far, we are experimenting with destroying and rebuilding the table with an Ajax request.
+2. In Tokenize, DataTables works well with all functions working by Ajax. The one exception is the function to rotate the table. According to the developer, "the idea of columns being vertical rather than horizontal is quite deeply baked into the current DataTables code". It may be necessary to fall back on a page reload to handle this function. So far, we are experimenting with destroying and rebuilding the table with an Ajax request.
 
 ## Ajax Requests
 Here is a quick guide to making Ajax requests. Assume that you want to create a function that does something on the server and returns something to be handled in the page JavaScript. Create a function in the screen template or (better) `scripts_XX.js` file like this:
@@ -230,7 +231,7 @@ Substantial progress has been made in creating attractive tooltips that function
 ## Bootstrap Modals and Error Messages
 The JQuery UI dialogs used in Lexos 2.5 have been mostly replaced with Bootstrap modals in Lexos-Bootstrap. Many examples can be seen in the right-click context menu in Manage. If possible, all error messages should be implemented in Bootstrap modals.
 
-Two varieties of modals are loaded at the bottom of `base.html`: `error-modal` and `warning-modal`. The first has the title "Error!" and is styled with the Bootstrap "danger" class. The second has the title "Warning!" and is styled with the Bootstrap "warning" class. The latter also has a footer with a "Cancel" button, to which other buttons are often prepended dynamically. It is typically used as an equivalent of the Javascript `confirm()` dialog. These modals are available from any tool. To change the message simply use `$(".error-modal-message").html("Your new error modal content");` or `$(".warning-modal-message").html("Your new warning modal content");`.
+Two varieties of modals are loaded at the bottom of `base.html`: `error-modal` and `warning-modal`. The first has the title "Error!" and is styled with the Bootstrap "danger" class. The second has the title "Warning!" and is styled with the Bootstrap "Warning" class. The latter also has a footer with a "Cancel" button, to which other buttons are often prepended dynamically. It is typically used as an equivalent of the Javascript `confirm()` dialog. These modals are available from any tool. To change the message simply use `$(".error-modal-message").html("Your new error modal content");` or `$(".warning-modal-message").html("Your new warning modal content");`.
 
 **Important Note:** When you add button to a modal before opening it, you are adding it to the DOM after page load. As a result, the usual jQuery method of trigger its click event--`$("#myButton").click(function(event)`--won't work. You need to use `$(document).on("click", "#myButton", function(event)`.
 
@@ -290,7 +291,7 @@ Conversion to Bootstrap was fairly straightforward for these tools, and they may
 
 Important changes are as follows:
 + In Word Cloud, the old word count table has been converted from TidyTable to DataTables.
-+ The Multicloud toggle has been implemented using a plugin called [Bootstrap Switch](http://www.bootstrap-switch.org/). It is arguably less attractive than the one used in Lexos 2.5, but it is easy to integrate with Bootstrap and to re-deploy elsewhere, if needed.
++ The Multicloud toggle has been implemented using a plugin called [Bootstrap Switch](http://bootstrapswitch.com/). It is arguably less attractive than the one used in Lexos 2.5, but it is easy to integrate with Bootstrap and to re-deploy elsewhere, if needed.
 + BubbleViz had plenty of screen real estate, so the old check box to reveal options to filter the data did not seem necessary. It has been removed and all the options have been made visible.
 
 ### Rolling Windows
@@ -312,8 +313,8 @@ This tool has been converted to Bootstrap, and the old TidyTable has been conver
 This tool has been almost entirely re-written. It has been placed in a light Bootstrap grid layout. It may still need more tooltips and explanatory text.
 
 
-Introduction to the Back End
-Lexos is built in Python 2.7 using the Flask web framework. Flask sets up a local server and handles processing tasks, including the rendering of html templates and the sending and receiving of http requests to and from the client. When Lexos is first run, Flask establishes a session cookie to handle information about the user's workspace. This cookie holds values that can be accessed from both the front end and the back end by means of the `session` variable. Lexos uses the `session` cookie for the following purposes:
+## Introduction to the Back End
+Lexos is built in Python 2.7 using the Flask web framework. Flask sets up a local server and handles processing tasks, including the rendering of HTML templates and the sending and receiving of http requests to and from the client. When Lexos is first run, Flask establishes a session cookie to handle information about the user's workspace. This cookie holds values that can be accessed from both the front end and the back end by means of the `session` variable. Lexos uses the `session` cookie for the following purposes:
 
 * To cache user's options and other information.
 * To send default information to the front end. Lexos defaults can be found in `constant.py`.
@@ -326,8 +327,8 @@ When a user enters information through front-end form field, this is sent to the
 
 * `request.method`: returns methods of the request, typically `POST` or `GET`
 * `request.form`: returns a Dict containing the name each form field mapped to its value
-* `request.form.getlist`: return a Dict containing the name each form field mapped to multiple values (if there is more than one)
-* `request.file`: returns a Dict containing the id of each file in an html file input submission
+* `request.form.getlist`: returns a Dict containing the name each form field mapped to multiple values (if there is more than one)
+* `request.file`: returns a Dict containing the id of each file in an HTML file input submission
 * `request.json`: returns a json object typically containing the same information as `request.form`. It is generally sent from an Ajax request
 
 In Lexos 2, most Lexos tools required the user to submit the form, which sent the form data to `lexos.py` and then triggered a page refresh with the back-end response. In Lexos 3, some features have been transfered to Ajax functions, which send data to `lexos.py` and return a response to the front end without the need for a page refresh.
@@ -336,7 +337,7 @@ In Lexos 2, most Lexos tools required the user to submit the form, which sent th
 ### <a name='string-manipulation'></a>String Manipulation
 Play with the `join` and `split` functions before you deal with strings. Small changes in the use of these functions can make a significant difference in runtime efficiency.
 
-## <a name='back-end-programming'></a>Tips for Back-End Programming
+## Tips for Back End Programming
 For example use:
 ```python
 str = ''.join[list]
@@ -355,7 +356,7 @@ rows = [','.join[row] for row in matrix] # Use '\t' for tabs
 csv = '\n'.join[rows]
 ```
 
-Note that DataTables can produce CSV and TSV files entirely on the client side, but this should only be done when the entire table is hel in the DOM (i.e. without server-side processing).
+Note that DataTables can produce CSV and TSV files entirely on the client side, but this should only be done when the entire table is held in the DOM (i.e. without server-side processing).
 
 ### <a name='manipulating-lists'></a>Manipulating Lists
 Consider using the `filter` `map` function, the `*` operator, and in-line `for` loops when dealing with lists.
@@ -465,11 +466,10 @@ print datetime.now() - startTime
 ### <a name='character-encoding'></a>Character Encoding
 Not currently deployed, but possibly useful for character encoding detection: [http://ftfy.readthedocs.io/en/latest/#a-note-on-encoding-detection](http://ftfy.readthedocs.io/en/latest/#a-note-on-encoding-detection), as well as correcting improperly encoded Unicode.
 
-## <a name='git-tips'></a>Tips for Git and GitHub
+## Tips for Git and GitHub
 Cheng provides the following useful links on his blog:
 
-+ [http://chantisnake.github.io/2016/06/05/](http://chantisnake.github.io/2016/06/05/)
-+ [git-installation-and-basic-configuration/](git-installation-and-basic-configuration/)
-+ [http://chantisnake.github.io/2016/06/05/](http://chantisnake.github.io/2016/06/05/)a-introduction-to-basic-git-concepts/]
-+ [http://chantisnake.github.io/2016/06/05](http://chantisnake.github.io/2016/06/05)
-+ [how-to-use-git-on-pycharm-and-command-line-1/](how-to-use-git-on-pycharm-and-command-line-1/)
++ [http://chantisnake.github.io](https://chantisnake.github.io/)
++ [git-installation-and-basic-configuration/](https://chantisnake.github.io/2016/06/05/git-installation-and-basic-configuration/)
++ [a-introduction-to-basic-git-concepts/](http://chantisnake.github.io/2016/06/05/a-introduction-to-basic-git-concepts/)
++ [how-to-use-git-on-pycharm-and-command-line-1/](https://chantisnake.github.io/2016/06/05/how-to-use-git-on-pycharm-and-command-line-1/)
