@@ -1,5 +1,3 @@
-# Javascript Library Maintenance
-
 Javascript libraries are external libraries which can be downloaded from repositories or content delivery networks (CDN) around the web. Typically, it is advisable to have Lexos download common libraries on the fly since the browser is likely to have cached them and may not need be loaded, making loading times faster. That's the theory, anyway. However, these libraries may not be available if the user does not have an internet connection, or they may load slowly if the internet connection is slow. For this, Lexos has `LOCAL_MODE`, which can be set to `True` in `Lexos/config.cfg`. This will load all assets from local copies.
 
 ## Maintaining Javascript Libraries in the Lexos Repository
