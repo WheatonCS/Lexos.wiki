@@ -5,11 +5,43 @@
 ## Table of Contents
 
 * [Introduction](#introduction)
-* [Next Item](#next-item)
+* [Switching between Versions of Lexos](#toggling-between-versions-of-lexos)
+* [The Flask Session](#the-flask-session)
+* [The Flask Request Object](#the-flask-request-object)
 
 ## Introduction to the Back End
 
-Lexos was initially developed in Python 2.7, and, as of version 3.2 has switched to Python 3.x. It uses the [Flask](http://flask.pocoo.org/) web framework. Flask sets up a local server and handles processing tasks, including the rendering of HTML templates and the sending and receiving of http requests to and from the client. When Lexos is first run, Flask establishes a session cookie to handle information about the user's workspace. This cookie holds values that can be accessed from both the front end and the back end by means of the `session` variable. Lexos uses the `session` cookie for the following purposes:
+Lexos was initially developed in Python 2.7, and, as of version 3.2 has switched to Python 3.x. It uses the [Flask](http://flask.pocoo.org/) web framework. Flask sets up a local server and handles processing tasks, including the rendering of HTML templates and the sending and receiving of http requests to and from the client.
+
+## Switching between Versions of Lexos
+
+It is possible to run both Lexos 3.1 and Lexos 3.2 on the same machine. How you do it depends on which version of Anaconda you have downloaded. If you have downloaded the Python 2.7 version of Anaconda and wish to run Lexos 3.2, you will need to perform the following steps:
+
+1. Switching to the Python 3 environment.
+
+`$ conda create -n py36 python=3.6 anaconda`
+
+You can use any name you want in place of "py36".
+
+2. Activate the environment.
+
+`**Linux, OS X:** source activate py36`
+
+`**Windows:** activate py36`
+
+To de-activeate the environment so that you can run Lexos 3.2 or greater, use `deactivate py36` or `source deactivate py36`.
+
+You can see what environments you have with `conda info --envs`. You can see what Python version the active environment is using with `python --version`.
+
+You should have access to all default Anaconda packages, but you may have to install individual dependencies for the Python 3 environment. 
+
+If you are running Anaconda with Python 3.x, the procedure is the same, except that you will create an environment for Python 2.7. Adjust the commands above accordingly.
+
+Note that Lexos creates a `cache` folder in your `/tmp/` directory (`~\AppData\Local\Temp\USERNAME` in Windows). This may cause errors when you switch between versions of Lexos. Scrubber, for instance, is known to fail. You may need to delete this directory before launching Lexos when switching between versions. 
+
+## The Flask Session
+
+When Lexos is first run, Flask establishes a session cookie to handle information about the user's workspace. This cookie holds values that can be accessed from both the front end and the back end by means of the `session` variable. Lexos uses the `session` cookie for the following purposes:
 
 - To cache user's options and other information.
 - To send default information to the front end. Lexos defaults can be found in `Lexos/lexos/helpers/constants.py`.
@@ -18,7 +50,7 @@ The `session` variable functions like a Python dictionary. Hence `session["optio
 
 The session can be renewed by calling `session_function.init()`.
 
-When a user enters information through front-end form field, this is sent to the back end through the `request` variable. Information in the `request` variable can be accessed in a variety of ways:
+When a user enters information through front-end form field, this is sent to the back end through the Flask `request` object. Information in the `request` object can be accessed in a variety of ways:
 
 - `request.method`: returns methods of the request, typically `POST` or `GET`;
 - `request.form`: returns a dict containing the name each form field mapped to its value;
