@@ -10,7 +10,7 @@
 * [Flyout Menus](#flyout-menus)
 * [Tooltips and Popovers](#tooltips-and-popovers)
 * [Bootstrap Modals and Error Messages](#bootstrap-modals-and-error-messages)
-* [Handling User Interactions with Ajax](#handling-user-interactions-with ajax)
+* [Handling User Interactions with Ajax](#handling-user-interactions-with-ajax)
 * [Serialising Form Data](#serialising-form-data)
 * [DataTables](#datatables)
 * [_In the Margins_](#in-the-margins)
