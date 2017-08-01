@@ -1,14 +1,18 @@
-This tutorial introduces some of the more advanced features of Python while using PyCharm.
+This tutorial introduces some of the more advanced features of Python.
 
 - [Type Hinting](#type-hinting)
 - [Keyword Parameters](#keyword-parameters)
 - [Private Functions](#private-functions)
 - [Using Named Tuples Instead of Tuples](#using-named-tuples-instead-of-tuples)
 - [Using Objects Instead of Dicts](#using-objects-instead-of-dicts)
-- [Unit Testing Using PyCharm](#unit-testing-using-pycharm)
 - [Numpy](#numpy)
+- [String Manipulation](String Manipulation)
 - [List Comprehensions](#list-comprehensions)
 - [Manipulating Lists](#manipulating-lists)
+- [Error Catching](#error-catching)
+- [Temporary Functions](#temporary-functions)
+- [Performance Optimization](#performance-optimization)
+- [Unit Testing Using PyCharm](#unit-testing-using-pycharm)
 
 # Type Hinting
 
@@ -203,7 +207,46 @@ example_matrix + 1
 np.array([True, False, False], dtype= bool)  
 ```
 
+You can also use 
+
+```python
+for element in npArray.flat():
+  print element
+```
+instead of
+
+```python
+for row in pythonList:
+  for element in row:
+      print element
+```
+
 For more on Numpy click [here](http://cs231n.github.io/python-numpy-tutorial/#numpy)
+
+# String Manipulation
+
+Play with the `join` and `split` functions before you deal with strings. Small changes in the use of these functions can make a significant difference in runtime efficiency.
+
+For example use:
+```python
+str = ''.join[list]
+```
+Instead of:
+```python
+str = ''
+for element in list:
+    str += element
+```
+
+To create a comma-separated-value (csv) file:
+
+```python
+rows = [','.join[row] for row in matrix]
+csv = '\n'.join[rows]
+tsv = '\t'.join[rows]
+```
+
+Note that in Lexos the DataTables library can produce CSV and TSV files entirely on the client side, but this should only be done when the entire table is held in the DOM (i.e. without server-side processing).
 
 # List Comprehensions
 
@@ -266,4 +309,72 @@ Instead of:
 emptyMatrix = []
 for _ in LenMatrix:
   emptyMatrix.append(0)
+```
+
+# Error Catching
+
+A good practice is to catch errors with `try`, `except` in place of `if`, `else` clauses. For example use:
+
+```python
+try:
+  dict[i] += 1
+except KeyError:
+  dict[i] = 1
+```
+Instead of:
+
+```python
+if i in dict:
+  dict[i] += 1
+else:
+  dict[i] = 1
+```
+
+Use:
+
+```python
+try:
+  os.makedir(path)
+except:
+  pass
+```
+Instead of:
+
+```python
+if os.path.isdir(path)
+  pass
+else:
+  os.makedir(path)
+```
+
+When using `except` to do complicated jobs, as a general rule, you should specify the error type (`KeyError`, `ValueError`, etc.) explicitly.
+
+# Temporary functions
+
+It can be efficient to use `lambda` to create a temporary functions. For instance:
+
+```python
+sortedList = sorted(ListofTuples, key=lambda tup: tup[n])
+```
+instead of
+
+```python
+def sortby(somelist, n):
+  nlist = [(x[n], x) for x in somelist]
+  nlist.sort()
+  return [val for (key, val) in nlist]
+sortedList = sortby(ListofTuples, n)
+```
+
+# Performance Optimization
+
+Read [this](https://wiki.python.org/moin/PythonSpeed/PerformanceTips) for tips on how to optimize performance.
+
+To time your code, try this:
+
+```python
+from datetime import datetime
+startTime = datetime.now()
+print("Do something")
+print datetime.now() - startTime
 ```
