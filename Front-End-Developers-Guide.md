@@ -53,7 +53,9 @@ Lexos back-end functions should pass two important variables to the template whe
 
 ## Javascript
 
-Javascript libraries are loaded from CDN by default or from the `/static/lib` if Lexos is in local mode. This generally takes place in `base.html` using code like the following (which loads jQuery):
+Abhinay Rathore's guide to [jQuery Coding Standards](http://lab.abhinayrathore.com/jquery-standards/) is an extremely useful resource. Otherwise, Javascript code should conform as closely as possible to the [JavaScript Standard Style](https://standardjs.com/).
+
+In Lexos, Javascript libraries are loaded from CDN by default or from the `/static/lib` if Lexos is in local mode. This generally takes place in `base.html` using code like the following (which loads jQuery):
 
 ```html
 <!-- === jQuery Core === -->
