@@ -7,7 +7,7 @@
   - [[Git on Pycharm]]
   - [[Python Tutorial]]
   - [[Javascript Library Maintenance]]
-  - [[Bootstrap Developer's Guide]]
+  - [[Front End Developers Guide]]
   - [[Python Coding Style Guide]]
   - [[In the Margins Content Guide]]
 * Proposals
