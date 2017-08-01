@@ -6,9 +6,10 @@
   - [[Git Basic]]
   - [[Git on Pycharm]]
   - [[Python Tutorial]]
-  - [[Javascript Library Maintenance]]
-  - [[Front End Developers Guide]]
   - [[Python Coding Style Guide]]
+  - [[Back End Developers Guide]]
+  - [[Front End Developers Guide]]
+  - [[Javascript Library Maintenance]]
   - [[In the Margins Content Guide]]
 * Proposals
   - [[Ribbon Diagram]]
