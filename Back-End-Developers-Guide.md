@@ -1,5 +1,3 @@
-**This is older material serving as a place holder until this page can be updated.**
-
 # Lexos Back-End Developers Guide
 
 ## Table of Contents
@@ -8,7 +6,7 @@
 * [Switching between Versions of Lexos](#toggling-between-versions-of-lexos)
 * [The Flask Session](#the-flask-session)
 * [The Flask Request Object](#the-flask-request-object)
-# [Structure of the Flask App](#structure-of-the-flask-app)
+* [Structure of the Flask App](#structure-of-the-flask-app)
 
 ## Introduction to the Back End
 
