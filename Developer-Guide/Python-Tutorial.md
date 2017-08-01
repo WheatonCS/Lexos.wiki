@@ -6,7 +6,7 @@ This tutorial introduces some of the more advanced features of Python.
 - [Using Named Tuples Instead of Tuples](#using-named-tuples-instead-of-tuples)
 - [Using Objects Instead of Dicts](#using-objects-instead-of-dicts)
 - [Numpy](#numpy)
-- [String Manipulation](String Manipulation)
+- [String Manipulation](#string-manipulation)
 - [List Comprehensions](#list-comprehensions)
 - [Manipulating Lists](#manipulating-lists)
 - [Error Catching](#error-catching)
