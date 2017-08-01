@@ -5,9 +5,10 @@ This tutorial introduces some of the more advanced features of Python while usin
 - [Private Functions](#private-functions)
 - [Using Named Tuples Instead of Tuples](#using-named-tuples-instead-of-tuples)
 - [Using Objects Instead of Dicts](#using-objects-instead-of-dicts)
-- [Unit Testing](#unit-testing)
+- [Unit Testing Using PyCharm](#unit-testing-using-pycharm)
 - [Numpy](#numpy)
 - [List Comprehensions](#list-comprehensions)
+- [Manipulating Lists](#manipulating-lists)
 
 # Type Hinting
 
@@ -16,8 +17,7 @@ This tutorial introduces some of the more advanced features of Python while usin
 Unfortunately `Python` has one of the weakest type systems out of all the popular languages 
 (the only one worse than Python is `JavaScript`). Both of these programming languages are dynamically typed programming languages, while programming languages such as `Java` and `C/C++` are typed statically.
 
-Recently `Python` developers finally realized that the weakness of the Python type system is hindering the development of large scale projects (Like Lexos).
-Therefore we use something called **Type Hinting**.
+Recently `Python` developers finally realized that the weakness of the Python type system is hindering the development of large scale projects (Like Lexos). Therefore we use something called **Type Hinting**.
 
 Here is how you would normally write your functions:
 
@@ -32,9 +32,10 @@ And this is how you would write your function using type hinting:
 def add(a: int, b: int) -> int:
     return a + b
 ```
-In this example the first two `int`'s represents the variable types of the parameters of the function and the last `int` represents the return type of the function.
+In this example the first two `int`s represents the variable types of the parameters of the function and the last `int` represents the return type of the function.
 
-So why do we need type hinting? 
+So why do we need type hinting?
+
 - Type hinting helps greatly with code refactors (restructuring the existing code)
 - Type hinting can helps us prevent bugs that are otherwise hard to discover.
 
@@ -64,7 +65,7 @@ When you see code like this:
 person(21, 68, True, False, True, "O", "Cheng")
 ```
 
-You don't know what variables these integers, strings and boolean variables are referring to!
+You don't know what variables these integers, strings and Boolean variables are referring to!
 
 This is a perfect example of an instance of when you should use keyword parameters:
 
@@ -74,8 +75,7 @@ person(
       is_handsome=True, blood_type="O", name="Cheng")
 ```
 
-This looks much better, right? 
-Unfortunately for most cases in our program, the second case (using keyword parameters) is necessary.
+This looks much better, right? Unfortunately for most cases in our program, the second case (using keyword parameters) is necessary.
 
 Therefore, **try to use keyword parameters as much as possible so the code is easy to read!**
 
@@ -112,16 +112,18 @@ from collections import namedtuple
 human = namedtuple("Human",("name","age"))
 cheng = human(name="Cheng", age= 21)
 ```
+
 And then we can access the named tuple in order to assign it to a variable like this:
 
 ```python
 name = cheng.name
 ```
-(Note: If you have more than 3 variables to return in a function, the best method to going about this is packing these variables into a tuple!)
 
-# Using Objects Instead of Dicts
+Note: If you have more than 3 variables to return in a function, the best method to going about this is packing these variables into a tuple!
 
-Along with using named tuples as opposed to tuples, it is also best to use `Objects` (make classes) instead of using `Dicts`:
+# Using Objects Instead of Dictionaries
+
+Along with using named tuples as opposed to tuples, it is also best to use `objects` (make classes) instead of using `dicts`:
 
 ```python
 class Human:
@@ -133,10 +135,10 @@ class Human:
     def name(self) -> str:
         return self __human_name__
 
-#create an object
+# Create an object
 cheng = Human(age= 12, name= "Cheng")
 
-#access object member
+# Access object member
 name = cheng.name
 ```
 
@@ -164,7 +166,7 @@ def test_add():
 
 Here you see we used assertions to test if the input (seen in the parentheses) gives us the correct output (seen on the right of the '==' sign). 
 
-## How to Run Your Unit Tests
+## How to Run Your Unit Tests Using PyCharm
 
 In order to test these assertions, you must go to the top right of PyCharm and click where it says `Lexos`. Then click on `Edit Configurations...`. In the top left corner of the new window click on the green plus sign, scroll over Python Tests and then click on `Unittest`. On the window make sure input a Name, for example: testing. Then hit the `Apply` button in the bottom right corner and then the `Ok` button.
 
@@ -184,9 +186,9 @@ example_matrix = np.random.rand(3,4)
 You can then use functions using numpy:
 
 ```python
-# sums numbers in each COLUMN
+# Sums numbers in each COLUMN
 example_matrix.sum(axis=0)  
-#sorts ROWS independently of each other
+# Sorts ROWS independently of each other
 example_matrix.sort(axis=1)  
 ```
 
@@ -195,9 +197,9 @@ With numpy arrays you can still slice them using the same format, as well as use
 You can also do things such as:
 
 ```python
-# adds 1 to every number in the matrix
+# Adds 1 to every number in the matrix
 example_matrix + 1  
-# can specify the type in the matrix
+# Can specify the type in the matrix
 np.array([True, False, False], dtype= bool)  
 ```
 
@@ -205,7 +207,7 @@ For more on Numpy click [here](http://cs231n.github.io/python-numpy-tutorial/#nu
 
 # List Comprehensions
 
-`List comprehensions` is a coding syntax that allows for more effiecient coding.
+`List comprehensions` is a coding syntax that allows for more efficient coding.
 
 Say we have two lists:
 
@@ -228,11 +230,40 @@ But now, using list comprehension syntax, our code will look like this:
 b = [ele * 2 for ele in a if ele > 2]
 ```
 
-There are different types of comprehensions too!:
+There are different types of comprehensions too:
 
 ```python
 list_comp = [ele * 2 for ele in a if ele > 2]
 set_comp = {ele * 2 for ele in a if ele > 2}
 dict_comp = {ele:ele * 2 for ele in a if ele > 2}
 gen_comp = (ele * 2 for ele in a if ele > 2)
+```
+
+# Manipulating Lists
+
+Consider using the `filter` and `map` functions, the `*` operator, and in-line `for` loops when dealing with lists.
+
+For example use:
+
+```python
+list = map(lambda element: element[:50], list)
+```
+  Instead of:
+
+```python
+for i in range(len(list)):
+  list[i] = list[i][:50]
+```
+
+When you initialize the list, use `*` rather than a `for` loop (this is not used that often). For example use:
+
+```python
+empty_list = [0] * Len_list
+```
+Instead of:
+
+```python
+emptyMatrix = []
+for _ in LenMatrix:
+  emptyMatrix.append(0)
 ```
