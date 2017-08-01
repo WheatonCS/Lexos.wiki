@@ -13,6 +13,7 @@ This tutorial introduces some of the more advanced features of Python.
 - [Temporary Functions](#temporary-functions)
 - [Performance Optimization](#performance-optimization)
 - [Unit Testing Using PyCharm](#unit-testing-using-pycharm)
+- [Detecting Character Encoding](#detecting-character-encoding)
 
 # Type Hinting
 
@@ -378,3 +379,7 @@ startTime = datetime.now()
 print("Do something")
 print datetime.now() - startTime
 ```
+
+# Detecting Character Encoding
+
+Currently, Lexos uses the `chardet` package to detect character encoding. If you run into problems with character encoding, another Python package that may prove useful is [ftfy](http://ftfy.readthedocs.io/en/latest/#a-note-on-encoding-detection), which can also be used for correcting improperly encoded Unicode.
