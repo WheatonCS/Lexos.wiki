@@ -1,5 +1,10 @@
 **This is older material serving as a place holder until this page can be updated.**
 
+## Table of Contents
+
+* [Introduction](#introduction)
+* [Next Item](#next-item)
+
 ## Introduction to the Back End
 
 Lexos is built in Python 2.7 using the Flask web framework. Flask sets up a local server and handles processing tasks, including the rendering of HTML templates and the sending and receiving of http requests to and from the client. When Lexos is first run, Flask establishes a session cookie to handle information about the user's workspace. This cookie holds values that can be accessed from both the front end and the back end by means of the `session` variable. Lexos uses the `session` cookie for the following purposes:
