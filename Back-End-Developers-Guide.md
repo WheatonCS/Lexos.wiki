@@ -75,148 +75,39 @@ The main `Lexos` folder contains a file (currently called `lexos_core.py`, but t
 - `/static`: Contains CSS, Javascript, and fonts
 - `/templates`: Contains the HTML template files for displaying each of the Lexos tools
 
-## Tips for Back End Programming
+Lexos uses [Flask Blueprints](http://flask.pocoo.org/docs/0.12/blueprints/) to modularise its funcitons. Blueprints are implemented by importing the interface in `application.py` as follows:
 
-### <a name='string-manipulation'></a>String Manipulation
-
-Play with the `join` and `split` functions before you deal with strings. Small changes in the use of these functions can make a significant difference in runtime efficiency.
-
-For example use:
 ```python
-str = ''.join[list]
-```
-Instead of:
-```python
-str = ''
-for element in list:
-    str += element
+from lexos.interfaces.base_interface import base_view
+from lexos.interfaces.bubble_viz_interface import viz_view
+etc.
 ```
 
-### <a name='csv-files'></a>Comma-Separated Value (CSV) and Tab-Separated Value (TSV) Files
+Each interface is then registered as a Blueprint:
 
-To create a comma-separated-value (csv) file:
 ```python
-rows = [','.join[row] for row in matrix] # Use '\t' for tabs
-csv = '\n'.join[rows]
+app.register_blueprint(base_view)
+app.register_blueprint(viz_view)
+etc.
 ```
 
-Note that DataTables can produce CSV and TSV files entirely on the client side, but this should only be done when the entire table is held in the DOM (i.e. without server-side processing).
-
-### <a name='manipulating-lists'></a>Manipulating Lists
-
-Consider using the `filter` and `map` functions, the `*` operator, and in-line `for` loops when dealing with lists.
-
-For example use:
+The interface then functions like a miniature app. To work, the interface file (e.g. `interfaces/base_interface.py`) must have the following elements:
 
 ```python
-list = map(lambda element: element[:50], list)
-```
-  Instead of:
+from flask import session, redirect, url_for, render_template, send_file, \
+    request, Blueprint
+from lexos.helpers import constants as constants
+from lexos.managers import utility, session_manager as session_manager
 
-```python
-for i in range(len(list)):
-  list[i] = list[i][:50]
+base_view = Blueprint('base', __name__)
 ```
 
-When you initialize the list, use `*` rather than a `for` loop (this is not used that often). For example use:
+Note that resources imported from other folders must be prefixed by `lexos.`. The Blueprint name defined in the last line is then used in defining Flask routes.
 
 ```python
-empty_list = [0] * Len_list
-```
-Instead of:
-
-```python
-emptyMatrix = []
-for _ in LenMatrix:
-  emptyMatrix.append(0)
+@base_view.route("/", methods=["GET"])
+def base():
+    # Do something...
 ```
 
-### Use `try`, `except` rather than `if`, `else`
-
-For example use:
-
-```python
-try:
-  dict[i] += 1
-except KeyError:
-  dict[i] = 1
-```
-Instead of:
-
-```python
-if i in dict:
-  dict[i] += 1
-else:
-  dict[i] = 1
-```
-
-Use:
-
-```python
-try:
-  os.makedir(path)
-except:
-  pass
-```
-Instead of:
-
-```python
-if os.path.isdir(path)
-  pass
-else:
-  os.makedir(path)
-```
-
-When using `except` to do complicated jobs, as a general rule, you should specify the error type (`KeyError`, `ValueError`, etc.) explicitly.
-
-### <a name='handling-matrices'></a>Use of Numpy arrays or dicts for matrices
-
-Use `np.array` or `dict` instead of Python lists. Our current code cold use some greater adoption of this technique. More information can be found in [this tutorial](http://wiki.scipy.org/Tentative_NumPy_Tutorial).
-
-Use:
-
-```python
-for element in npArray.flat():
-  print element
-```
-Instead of:
-
-```python
-for row in pythonList:
-  for element in row:
-      print element
-  ```
-
-### <a name='temporary-functions'></a>Use `lambda` to create a temporary functions
-
-Use:
-
-```python
-sortedList = sorted(ListofTuples, key=lambda tup: tup[n])
-```
-Instead of:
-
-```python
-def sortby(somelist, n):
-  nlist = [(x[n], x) for x in somelist]
-  nlist.sort()
-  return [val for (key, val) in nlist]
-sortedList = sortby(ListofTuples, n)
-```
-
-### <a name='performance-optimization'></a>Performance optimization
-
-Read [this](https://wiki.python.org/moin/PythonSpeed/PerformanceTips) for tips on how to optimize performance.
-
-To time your code, try this:
-
-```python
-from datetime import datetime
-startTime = datetime.now()
-print("Do something")
-print datetime.now() - startTime
-```
-
-### <a name='character-encoding'></a>Character Encoding
-
-Not currently deployed, but possibly useful for character encoding detection: [http://ftfy.readthedocs.io/en/latest/#a-note-on-encoding-detection](http://ftfy.readthedocs.io/en/latest/#a-note-on-encoding-detection), as well as correcting improperly encoded Unicode.
+Lexos employs a flat structure for its blueprints; all of the templates and static files for the interfaces are kept in the `templates` and `static` folders used by the main app, rather than allocating them to separate folders for each interface.
