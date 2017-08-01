@@ -8,6 +8,7 @@
 * [Switching between Versions of Lexos](#toggling-between-versions-of-lexos)
 * [The Flask Session](#the-flask-session)
 * [The Flask Request Object](#the-flask-request-object)
+# [Structure of the Flask App](#structure-of-the-flask-app)
 
 ## Introduction to the Back End
 
@@ -61,6 +62,18 @@ When a user enters information through front-end form field, this is sent to the
 For a complete set of properties in the Flask `request` object, see [Accessing Request Data](http://flask.pocoo.org/docs/0.12/quickstart/#accessing-request-data) in the Flask documentation.
 
 In Lexos 2, most Lexos tools required the user to submit the form, which sent the form data to the back end and then triggered a page refresh with the back-end response. In Lexos 3, some features have been transfered to Ajax functions, which send data to return a response to the front end without the need for a page refresh.
+
+## Structure of the Flask App
+
+The main `Lexos` folder contains a file (currently called `lexos_core.py`, but that will likely change) that runs the app with the command `python lexos_core.py`. All other files for the app are in the `lexos` folder. This contains the file `application.py`, which sets up the application environment. It also contain the `config.cfg`, which is used to set configuration settings such as [`LOCAL_MODE`](https://github.com/WheatonCS/Lexos/wiki/Front-End-Developers-Guide#using-local-mode). The `lexos` folder contains the following subfolders:
+
+- `/helpers`: Contains Lexos constants and small general functions
+- `/interfaces`: Contains the main Python code for each of the Lexos tools
+- `/managers`: Contains Python code for the large data management features
+- `/processors`: Contains modular logic for each of the Lexos tools
+- `/resources`: Contains files used to create rule sets for Scrubber
+- `/static`: Contains CSS, Javascript, and fonts
+- `/templates`: Contains the HTML template files for displaying each of the Lexos tools
 
 ## Tips for Back End Programming
 
