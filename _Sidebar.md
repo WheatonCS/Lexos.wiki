@@ -7,8 +7,8 @@
   - [[Git on Pycharm]]
   - [[Python Tutorial]]
   - [[Python Coding Style Guide]]
-  - [[Back End Developers Guide]]
-  - [[Front End Developers Guide]]
+  - [[Back End Developer's Guide]]
+  - [[Front End Developer's Guide]]
   - [[Javascript Library Maintenance]]
   - [[In the Margins Content Guide]]
 * Proposals
