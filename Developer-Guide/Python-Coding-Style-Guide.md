@@ -167,7 +167,7 @@ def __init__(self, word_list, file_name):
 
 The formal syntax of the docstring should be as follows:
 ```python
-"""One line summary, ends with period; the next line needs to be empty.
+"""One line summary: starts with capital letter, ends with period; the next line needs to be empty.
 
 Multiline description (optional).
 :para para_name1: para description 1 (optional).
@@ -177,7 +177,7 @@ Multiline description (optional).
 ```
 or
 ```python
-"""One line doc string, ends with period."""
+"""One line doc string: starts with capital letter, ends with period."""
 ```
 
 ## Keep Your Functions Small
