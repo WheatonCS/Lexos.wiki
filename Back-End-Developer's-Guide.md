@@ -4,7 +4,7 @@
 
 * [Introduction](#introduction)
 * [Switching between Versions of Lexos](#toggling-between-versions-of-lexos)
-* [Patching Lexos v.3.1.1][#patching-lexos-v311]
+* [Patching Lexos v.3.1.1](#patching-lexos-v311)
 * [The Flask Session](#the-flask-session)
 * [The Flask Request Object](#the-flask-request-object)
 * [Structure of the Flask App](#structure-of-the-flask-app)
