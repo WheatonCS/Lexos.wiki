@@ -4,6 +4,7 @@
 
 * [Introduction](#introduction)
 * [Switching between Versions of Lexos](#toggling-between-versions-of-lexos)
+* [Patching Lexos v.3.1.1][#patching-lexos-v3.1.1]
 * [The Flask Session](#the-flask-session)
 * [The Flask Request Object](#the-flask-request-object)
 * [Structure of the Flask App](#structure-of-the-flask-app)
@@ -37,6 +38,28 @@ You should have access to all default Anaconda packages, but you may have to ins
 If you are running Anaconda with Python 3.x, the procedure is the same, except that you will create an environment for Python 2.7. Adjust the commands above accordingly.
 
 Note that Lexos creates a `cache` folder in your `/tmp/` directory (`~\AppData\Local\Temp\USERNAME` in Windows). This may cause errors when you switch between versions of Lexos. Scrubber, for instance, is known to fail. You may need to delete this directory before launching Lexos when switching between versions. 
+
+## Patching Lexos v.3.1.1
+
+Occasionally it will be necessary to apply patches to the Lexos v3.1.1 release. The procedure is somewhat involved, so the steps are laid out here.
+
+1. On the GitHub website, take a note of the release message. Then delete the "Lexos v3.1.1" release.
+2. Checkout the `3.1_bugfix` branch. Commit changes and push them to GitHub.
+3. On the command line, delete the remote and local tags with
+
+```
+git push --delete origin v3.1.1
+git tag --delete v3.1.1
+```
+
+4. Create a new tag (replacing the commit number shown below with the latest commit):
+
+```
+git tag -a v3.1.1 c3c946f -m "Message here"
+git push --tags origin 3.1_bugfix
+```
+
+5. On GitHub, click the "v3.1.1" tag and then click "Add Release Notes". Add the title "Lexos v3.1.1" and restore the old message, adding any new material. The message should specify that this will be the last release for Python 2.7. Click "Publish Release".
 
 ## The Flask Session
 
