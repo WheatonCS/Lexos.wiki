@@ -9,7 +9,7 @@ This guide gives Lexos coders the correct coding conventions to use when adding 
     - [Clearly label your function input:](#clearly-label-your-function-input)
     - [HTML naming standard:](#html-naming-standard)
 - [Documentation](#documentation)
-    - [Follow the standard for [PyDocStyle](https://github.com/PyCQA/pydocstyle)](#follow-the-standard-for-pydocstylehttpsgithubcompycqapydocstyle)
+    - [Follow the standard for PyDocStyle](#follow-the-standard-for-pydocstyle)
     - [Do not leave code in your comments](#do-not-leave-code-in-your-comments)
     - [Comment syntax](#comment-syntax)
 - [Keep Your Functions Small](#keep-your-functions-small)
