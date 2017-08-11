@@ -1,5 +1,13 @@
 Javascript libraries are external libraries which can be downloaded from repositories or content delivery networks (CDN) around the web. Typically, it is advisable to have Lexos download common libraries on the fly since the browser is likely to have cached them and may not need be loaded, making loading times faster. That's the theory, anyway. However, these libraries may not be available if the user does not have an internet connection, or they may load slowly if the internet connection is slow. For this, Lexos has `LOCAL_MODE`, which can be set to `True` in `Lexos/config.cfg`. This will load all assets from local copies.
 
+<!-- TOC -->
+
+- [Maintaining Javascript Libraries in the Lexos Repository](#maintaining-javascript-libraries-in-the-lexos-repository)
+- [Deploying the Libraries](#deploying-the-libraries)
+- [Proposal: Speeding Up Performance with Webassets](#proposal-speeding-up-performance-with-webassets)
+
+<!-- /TOC -->
+
 ## Maintaining Javascript Libraries in the Lexos Repository
 
 All external Javascript libraries are located in the `static/node_modules` folder. They are committed to the Lexos repository using `npm`, which you need to download in order to install them. The easiest way to do this is to [download `node.js`](https://nodejs.org/en/#download), which comes with `npm`. After you download and install `node.js`, use the command `npm install npm@latest -g` to ensure that you have the latest version of `npm`. Finally, use the following commands to install the Javascript libraries:
