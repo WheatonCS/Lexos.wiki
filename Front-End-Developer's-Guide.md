@@ -1,24 +1,38 @@
 # Lexos Front-End Developers Guide
 
-## Table of Contents
+<!-- TOC -->
 
-* [Introduction](#introduction)
-* [Using Local Mode](#using-local-mode)
-* [Jinja Templates](#jinja-templates)
-* [Javascript](#javascript)
-* [Styling](#styling)
-* [Flyout Menus](#flyout-menus)
-* [Tooltips and Popovers](#tooltips-and-popovers)
-* [Bootstrap Modals and Error Messages](#bootstrap-modals-and-error-messages)
-* [Handling User Interactions with Ajax](#handling-user-interactions-with-ajax)
-* [Serialising Form Data](#serialising-form-data)
-* [DataTables](#datatables)
-* [_In the Margins_](#in-the-margins)
-* [Notes on Individual Screens](#notes-on-individual-screens)
-* [Introduction to the Back End](#introduction-to-the-back-end)
-* [Tips for Back End Programming](#tips-for-back-end-programming)
-* [Git/GitHub Tips](#tips-for-git-and-github)
+- [Lexos Front-End Developers Guide](#lexos-front-end-developers-guide)
+    - [Introduction](#introduction)
+    - [Using Local Mode](#using-local-mode)
+    - [Jinja Templates](#jinja-templates)
+    - [Javascript](#javascript)
+    - [Styling](#styling)
+    - [Flyout Menus](#flyout-menus)
+    - [Tooltips and Popovers](#tooltips-and-popovers)
+            - [Popover](#popover)
+            - [Tooltip](#tooltip)
+    - [Bootstrap Modals and Error Messages](#bootstrap-modals-and-error-messages)
+    - [Handling User Interactions with Ajax](#handling-user-interactions-with-ajax)
+        - [Handling Ajax Requests on the Back End](#handling-ajax-requests-on-the-back-end)
+    - [Serialising Form Data](#serialising-form-data)
+    - [DataTables](#datatables)
+        - [Notes:](#notes)
+    - [_In the Margins_](#_in-the-margins_)
+        - [The Side Panel](#the-side-panel)
+        - [Modals](#modals)
+        - [Collapsible Panels](#collapsible-panels)
+    - [Notes on Individual Screens](#notes-on-individual-screens)
+        - [Upload](#upload)
+        - [Manage](#manage)
+        - [Scrub and Cut](#scrub-and-cut)
+        - [Tokenize](#tokenize)
+        - [Word Cloud, Multicloud, and BubbleViz](#word-cloud-multicloud-and-bubbleviz)
+        - [Rolling Windows](#rolling-windows)
+        - [Hierarchical Clustering](#hierarchical-clustering)
+        - [Topword](#topword)
 
+<!-- /TOC -->
 ## Introduction
 
 Lexos 3 is built on the the [Bootstrap 3](http://getbootstrap.com/) framework, which provides ready-to-use HTML, CSS, and Javascript components to give the website a consistent look. Although Lexos features have largely been converted to Bootstrap code as of Lexos 3.0, there are still a few legacy features implemented previously.
