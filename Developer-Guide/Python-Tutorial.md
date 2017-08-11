@@ -1,19 +1,24 @@
 This tutorial introduces some of the more advanced features of Python.
 
+<!-- TOC -->
+
 - [Type Hinting](#type-hinting)
 - [Keyword Parameters](#keyword-parameters)
 - [Private Functions](#private-functions)
 - [Using Named Tuples Instead of Tuples](#using-named-tuples-instead-of-tuples)
-- [Using Objects Instead of Dicts](#using-objects-instead-of-dicts)
+- [Using Objects Instead of Dictionaries](#using-objects-instead-of-dictionaries)
+- [Unit Testing](#unit-testing)
+    - [How to Run Your Unit Tests Using PyCharm](#how-to-run-your-unit-tests-using-pycharm)
 - [Numpy](#numpy)
 - [String Manipulation](#string-manipulation)
 - [List Comprehensions](#list-comprehensions)
 - [Manipulating Lists](#manipulating-lists)
 - [Error Catching](#error-catching)
-- [Temporary Functions](#temporary-functions)
+- [Temporary functions](#temporary-functions)
 - [Performance Optimization](#performance-optimization)
-- [Unit Testing Using PyCharm](#unit-testing-using-pycharm)
 - [Detecting Character Encoding](#detecting-character-encoding)
+
+<!-- /TOC -->
 
 # Type Hinting
 
