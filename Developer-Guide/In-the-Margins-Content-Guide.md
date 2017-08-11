@@ -1,9 +1,16 @@
-## <a name='overview'></a> Overview
-* [Overview](#overview)
-* [What is This?](#this)
-* [Helpful Tips](#tip)
-* [A General Introduction to In the Margins](#intro)
-* [How to Embed Content in Lexos](#howto)
+
+<!-- TOC -->
+
+- [<a name='this'></a> What is This?](#a-namethisa-what-is-this)
+- [<a name='tip'></a> Helpful Tips](#a-nametipa-helpful-tips)
+- [<a name='intro'></a> A General Introduction to In the Margins](#a-nameintroa-a-general-introduction-to-in-the-margins)
+- [<a name='howto'></a> How to Embed Content in Lexos](#a-namehowtoa-how-to-embed-content-in-lexos)
+    - [Using the Side Panel](#using-the-side-panel)
+    - [Pop-up Dialogs:](#pop-up-dialogs)
+    - [Video Dialogs:](#video-dialogs)
+    - [How to Embed YouTube Videos:](#how-to-embed-youtube-videos)
+
+<!-- /TOC -->
 
 ---
 
