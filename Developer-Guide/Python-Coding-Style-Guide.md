@@ -1,13 +1,28 @@
 This guide gives Lexos coders the correct coding conventions to use when adding to and editing the Python code for Lexos.
 
+<!-- TOC -->
+
 - [PEP8](#pep8)
 - [Variable Naming](#variable-naming)
+    - [Avoid single-letter naming when you can:](#avoid-single-letter-naming-when-you-can)
+    - [DO NOT use function or type names as a variable name:](#do-not-use-function-or-type-names-as-a-variable-name)
+    - [Clearly label your function input:](#clearly-label-your-function-input)
+    - [HTML naming standard:](#html-naming-standard)
 - [Documentation](#documentation)
+    - [Follow the standard for PyDocStyle](#follow-the-standard-for-pydocstyle)
+    - [Do not leave code in your comments](#do-not-leave-code-in-your-comments)
+    - [Comment syntax](#comment-syntax)
 - [Keep Your Functions Small](#keep-your-functions-small)
+    - [Keep your functions short](#keep-your-functions-short)
+    - [Keep your functions flat](#keep-your-functions-flat)
 - [Use Keyword Parameters](#use-keyword-parameters)
 - [Make Sure PyCharm is Happy with Your Code](#make-sure-pycharm-is-happy-with-your-code)
 - [Avoid Mutating Your Variable](#avoid-mutating-your-variable)
+    - [List comprehension helps you a great deal.](#list-comprehension-helps-you-a-great-deal)
+    - [When you want to mutate your variable, you can probably give it a new variable name](#when-you-want-to-mutate-your-variable-you-can-probably-give-it-a-new-variable-name)
+    - [NEVER mutate the type of a variable](#never-mutate-the-type-of-a-variable)
 
+<!-- /TOC -->
 
 ## PEP8 
 
