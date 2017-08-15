@@ -70,7 +70,7 @@ Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
 ```
 **Important:** Keep the `python lexos.py` command running while you use _Lexos_. You may minimize the Command Prompt window, **but do not close it**.
 
-Once you see the message above, you are ready to launch _Lexos_. Go to a web browser and enter [`localhost:5000`](localhost:5000) in the address bar. We recommend using either Firefox or Chrome (other browsers are not supported and may not work with _Lexos_). You will soon see the _Lexos_ upload page. For information about using _Lexos_, click the "Gear" icon at the top right of the screen.
+Once you see the message above, you are ready to launch _Lexos_. Go to a web browser and enter `localhost:5000` in the address bar. We recommend using either Firefox or Chrome (other browsers are not supported and may not work with _Lexos_). You will soon see the _Lexos_ upload page. For information about using _Lexos_, click the "Gear" icon at the top right of the screen.
 
 **Note:** Because your computer is acting as both the web server and the user of _Lexos_, you may need to hit the **Reset** button in the top right corner of the **Upload** page to make sure files from any previous sessions are purged.
 
