@@ -1,4 +1,4 @@
-# Linux Manual Installation Guide
+# macOS Manual Installation Guide
 
 ## Overview:
 
