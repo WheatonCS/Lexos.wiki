@@ -23,7 +23,7 @@ If you do not already have Python v2.7 installed on your computer, we recommend 
 3. Double-click the installer application icon (it will be called something like `Anaconda2-4.4.0-Windows-x86_64.exe`) and follow the instructions on the screen.
 
 > *Note: The installation location is not important; however, make sure that 
-> you leave the option to `Update the PATH variable` checked (check off both boxes). This will ensure 
+> you check the option to `Add Anaconda to my PATH environment variable` (make sure both boxes are checked). This will ensure 
 > that Windows knows that you want to use the Anaconda distribution of Python 
 > when you launch _Lexos_. This is especially important if you already have a 
 > different version of Python installed.*
@@ -52,9 +52,9 @@ When the last installation is finished, you are ready to download _Lexos_.
 >Note: If any odd errors occur ensure your Command Prompt is displaying something like `C:\Users\YOUR_NAME>` as your location, otherwise exit and open a new Windows Command Prompt.
 
 ### <a name='downloading-lexos'></a> Downloading and Extracting _Lexos_
-To download _Lexos_, enter [https://github.com/WheatonCS/Lexos/archive/3.1.1.zip](https://github.com/WheatonCS/Lexos/archive/3.1.1.zip) in your browser's address bar. Alternatively, go to the _Lexos_ GitHub page: [https://github.com/WheatonCS/Lexos/releases](https://github.com/WheatonCS/Lexos/releases). Look under **Lexos v3.1.1**, click on the link that says `Source code (zip)` under **Downloads** and save the file.
+To download _Lexos_, enter [https://github.com/WheatonCS/Lexos/archive/v3.1.1.zip](https://github.com/WheatonCS/Lexos/archive/v3.1.1.zip) in your browser's address bar. Alternatively, go to the _Lexos_ GitHub page: [https://github.com/WheatonCS/Lexos/releases](https://github.com/WheatonCS/Lexos/releases). Look under **Lexos v3.1.1**, click on the link that says `Source code (zip)` under **Downloads** and save the file.
 
-Once the _Lexos_ zip archive has downloaded, right-click on the icon and click on Show in Folder to get to the file location. Right-click on the file icon and select **Extract All...**. Choose where you would like to install _Lexos_. If you wish, you may change the name of the extracted folder from `Lexos-3.1.1` to `Lexos`. In the instructions below, we will assume that you did this and that you extracted the `Lexos` folder to the Desktop.
+Once the _Lexos_ zip archive has downloaded, right-click on the icon and click on **Show in Folder** to get to the file location. Right-click on the file icon and select **Extract All...**. Choose where you would like to install _Lexos_. If you wish, you may change the name of the extracted folder from `Lexos-3.1.1` to `Lexos`. In the instructions below, we will assume that you did this and that you extracted the `Lexos` folder to the Desktop.
 
 ### <a name='starting-lexos'></a> Starting and Launching _Lexos_
 Return to the Command Prompt window or open a new one by typing `[WindowsKey] + [R]` to bring up the Run box, and then type `cmd.exe`. In most cases, the Command Prompt window will open in your computer's user account directory. It will show your location by displaying something like `C:\Users\YOUR_NAME>`. If the command prompt says something else, you may need to navigate to this folder. For help with navigation in the Windows Command Prompt, check out this article by Wikihow: [http://www.wikihow.com/Change-Directories-in-Command-Prompt](http://www.wikihow.com/Change-Directories-in-Command-Prompt) (skip to Part 2: Changing the Directory).
