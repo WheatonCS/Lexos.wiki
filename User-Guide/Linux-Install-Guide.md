@@ -51,6 +51,8 @@ pip install natsort
 ```
 When the last installation is finished, you are ready to download _Lexos_.
 
+>Note: If any odd errors occur ensure your terminal is displaying something like `user@devicename` as your location, otherwise exit and open a new terminal.
+
 ### <a name='downloading-lexos'></a> Downloading and Extracting _Lexos_
 To download _Lexos_, enter [https://github.com/WheatonCS/Lexos/archive/v3.1.1.zip](https://github.com/WheatonCS/Lexos/archive/v3.1.1.zip) in your browser's address bar. Alternatively, go to the _Lexos_ GitHub page: [https://github.com/WheatonCS/Lexos/releases](https://github.com/WheatonCS/Lexos/releases). Look under **Lexos v3.1.1**, click on the link that says `Source code (zip)` under **Downloads** and save the file.
 
