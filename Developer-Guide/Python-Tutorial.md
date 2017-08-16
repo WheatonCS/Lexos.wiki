@@ -290,12 +290,12 @@ gen_comp = (ele * 2 for ele in a if ele > 2)
 
 # Manipulating Lists
 
-Consider using the `filter` and `map` functions, the `*` operator, and in-line `for` loops when dealing with lists.
+Consider using `list comprehensions` when dealing with lists.
 
 For example use:
 
 ```python
-list = map(lambda element: element[:50], list)
+b = [list[i] = list[i][:50] for i in range(len(list))]
 ```
   Instead of:
 
