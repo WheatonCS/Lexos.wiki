@@ -340,7 +340,31 @@ else:
   os.makedir(path)
 ```
 
-When using `except` to do complicated jobs, as a general rule, you should specify the error type (`KeyError`, `ValueError`, etc.) explicitly.
+When using `except` to do complicated jobs, as a general rule, you should specify the error type (`KeyError`, `ValueError`, etc.) explicitly. A real example of error catching used in unit testing in Lexos is seen below:
+
+```python
+try:
+    _ = a_word_word(split_list=[], keyword="test",
+                     window_size=1)
+    raise AssertionError("did not throw error")
+except AssertionError as error:
+    assert str(error) == WINDOW_SIZE_LARGE_MESSAGE
+```
+
+A shorter, and even more efficient way to catch errors is to simply use `contextlib.ignored`. For example use:
+
+```python
+with ignored(OSError):
+    os.remove('i_probably_do_not_exist')
+```
+Instead of:
+
+```python
+try:
+    os.remove('i_probably_do_not_exist.txt')
+except OSError:
+    pass
+```
 
 # Temporary functions
 
