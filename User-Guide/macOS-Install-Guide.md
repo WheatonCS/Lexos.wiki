@@ -43,26 +43,26 @@ pip install natsort
 ```
 When the last installation is finished, you are ready to download _Lexos_.
 
->Note: If any odd errors occur ensure your terminal is displaying something like `your_name-mac_type: ~your_user$` (mac type may not appear) as your location, otherwise exit and open a new terminal.
+>Note: If any odd errors occur ensure your terminal is displaying something like `mac_name:~ your_user$` as your location, otherwise exit and open a new terminal.
 
 ### <a name='downloading-lexos'></a> Downloading and Extracting _Lexos_
 To download _Lexos_, enter [https://github.com/WheatonCS/Lexos/archive/v3.1.1.zip](https://github.com/WheatonCS/Lexos/archive/v3.1.1.zip) in your browser's address bar. Alternatively, go to the _Lexos_ GitHub page: [https://github.com/WheatonCS/Lexos/releases](https://github.com/WheatonCS/Lexos/releases). Look under **Lexos v3.1.1**, click on the link that says `Source code (zip)` under **Downloads** and save the file.
 
-Once the _Lexos_ zip archive has downloaded, right-click on the zip icon, and select **Open With > Archive Utility** (only do this if your mac didn't automatically unzip your file for you). Choose where you would like to install _Lexos_. If you wish, you may change the name of the extracted folder from `Lexos-3.1.1` to `Lexos`. In the instructions below, we will assume that you did this and that you extracted the `Lexos` folder to the Desktop.
+Once the _Lexos_ zip archive has downloaded, go into your Downloads and right-click on the zip icon, then select **Open With > Archive Utility** (only do this if your mac didn't automatically unzip your file for you). Choose where you would like to install _Lexos_ and drag the folder there. If you wish, you may change the name of the extracted folder from `Lexos-3.1.1` to `Lexos`. In the instructions below, we will assume that you did this and that you extracted the `Lexos` folder to the Desktop.
 
 ### <a name='starting-lexos'></a> Starting and Launching _Lexos_
 **Important: Close your current terminal window and open a new one.**
 
-In most cases, the terminal window will open in your computer's user account directory. It will show your location by displaying something like `your_name-mac_type: ~your_user$` (mac type may not appear). If the command prompt says something else, you may need to navigate to this folder. For help with navigation using the command line, check out this article by _Macworld_ [http://www.macworld.com/article/2042378/master-the-command-line-navigating-files-and-folders.html](http://www.macworld.com/article/2042378/master-the-command-line-navigating-files-and-folders.html).
+In most cases, the terminal window will open in your computer's user account directory. It will show your location by displaying something like `mac_name:~ your_user$`. If the command prompt says something else, you may need to navigate to this folder. For help with navigation using the command line, check out this article by _Macworld_ [http://www.macworld.com/article/2042378/master-the-command-line-navigating-files-and-folders.html](http://www.macworld.com/article/2042378/master-the-command-line-navigating-files-and-folders.html).
 
-Now navigate to the `Lexos` folder by typing `cd Desktop/Lexos` and hit the `Enter` key. If you encounter an error, make sure that you are starting in your user account folder, that the Lexos folder is on the Desktop, and that it is called `Lexos`. The terminal should now display something like `your_name-mac_type:Lexos ~your_user$`.
+Now navigate to the `Lexos` folder by typing `cd Desktop/Lexos` and hit the `Enter` key. If you encounter an error, make sure that you are starting in your user account folder, that the Lexos folder is on the Desktop, and that it is called `Lexos`. The terminal should now display something like ``mac_name:Lexos your_user$`.
 
 Type `python lexos.py` and hit the `Enter` key. This will start _Lexos_. It may take a minute to see a response the first time you run the command because Python has to reconfigure some of the project files for your computer. But shortly after you should see the following:
 ```
+Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
 Restarting with stat
 Debugger is active!
 Debugger PIN: 236-087-009
-Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
 ```
 **Important:** Keep the `python lexos.py` command running while you use _Lexos_. You may minimize the terminal window, **but do not close it**.
 
@@ -72,9 +72,10 @@ Once you see the message above, you are ready to launch _Lexos_. Go to a web bro
 
 **Note:** We've noticed on that some versions of Mac OS X do not have the character encoding set to UTF-8, thus they got an error on this step. Here is a fix that has worked for us:
 
-1. Type `cd` and hit `Enter`.
-2. Using an editor of your choice, edit the file `.bash_profile`. For instance, if using “open”, type `open .bash_profile`.
-3. Add the following lines and then save the file (**Command+s**).
+1. Open a new terminal.
+2. Type `cd` and hit `Enter`.
+3. Using an editor of your choice, edit the file `.bash_profile`. For instance, if using “open”, type `open .bash_profile`.
+4. Add the following lines and then save the file (**Command+s**).
 ```
 export LC_ALL=en_US.UTF-8
 export LANG_=en_US.UTF-8
@@ -89,6 +90,6 @@ python lexos.py
 ### <a name='quitting-lexos'></a> Quitting _Lexos_
 To quit _Lexos_ simply close your browser window and close the terminal window running `python lexos.py`.
 
-_Last edited: August 15, 2017_
+_Last edited: August 16, 2017_
 
 <a name='n1'></a>[1] [Anaconda](https://docs.continuum.io/anaconda/) is a free distribution of the Python programming language for large-scale data processing, predictive analytics, and scientific computing, that aims to simplify package management and deployment. As of August 2017, Anaconda includes 720+ of the most popular Python packages, including most of the packages needed for _Lexos_.
