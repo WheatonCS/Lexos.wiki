@@ -148,7 +148,7 @@ To merge the code from the `master` branch to your branch, you need to:
 2. Click the `origin/master` branch under `Local Branches`, _**Not the `master` under `Remote Branches`**_.
 3. Click Merge.
 
-![](https://raw.githubusercontent.com/wiki/WheatonCS/Lexos/Developer-Guide/git-pycharm/merge-master.PNG)
+![](git-pycharm/merge-master-local.PNG)
 
 If this does not work you may have to do a manual merge, see the next section for more details.
 
