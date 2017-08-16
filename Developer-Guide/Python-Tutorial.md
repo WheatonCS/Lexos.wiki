@@ -284,7 +284,7 @@ There are different types of comprehensions too:
 ```python
 list_comp = [ele * 2 for ele in a if ele > 2]
 set_comp = {ele * 2 for ele in a if ele > 2}
-dict_comp = {ele:ele * 2 for ele in a if ele > 2}
+dict_comp = {key:value * 2 for (key, value) in a if value > 2}
 gen_comp = (ele * 2 for ele in a if ele > 2)
 ```
 
@@ -302,19 +302,6 @@ list = map(lambda element: element[:50], list)
 ```python
 for i in range(len(list)):
   list[i] = list[i][:50]
-```
-
-When you initialize the list, use `*` rather than a `for` loop (this is not used that often). For example use:
-
-```python
-empty_list = [0] * Len_list
-```
-Instead of:
-
-```python
-emptyMatrix = []
-for _ in LenMatrix:
-  emptyMatrix.append(0)
 ```
 
 # Error Catching
