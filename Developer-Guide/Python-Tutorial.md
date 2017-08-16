@@ -270,7 +270,7 @@ Before we may have utilized such lists like so:
 ```python
 for ele in a:
     if ele > 2:
-    b.append(ele * 2)
+      b.append(ele * 2)
 ```
 
 But now, using list comprehension syntax, our code will look like this:
