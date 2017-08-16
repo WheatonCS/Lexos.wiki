@@ -145,7 +145,7 @@ It is recommended to merge as much as possible, you should merge after every pus
 
 To merge the code from the `master` branch to your branch, you need to:
 1. Click the `Git` on the bottom right corner of the status bar.
-2. Click the `origin/master` branch under `Remote Branches`, _**Not the `master` under `Local Branches`**_.
+2. Click the `origin/master` branch under `Local Branches`, _**Not the `master` under `Remote Branches`**_.
 3. Click Merge.
 
 ![](https://raw.githubusercontent.com/wiki/WheatonCS/Lexos/Developer-Guide/git-pycharm/merge-master.PNG)
