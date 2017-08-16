@@ -363,14 +363,7 @@ sortedList = sortby(ListofTuples, n)
 
 Read [this](https://wiki.python.org/moin/PythonSpeed/PerformanceTips) for tips on how to optimize performance.
 
-To time your code, try this:
-
-```python
-from datetime import datetime
-startTime = datetime.now()
-print("Do something")
-print datetime.now() - startTime
-```
+To time your code, in PyCharm simply use profiler which is the clock with the green arrow over it in the top right corner of the screen.
 
 # Detecting Character Encoding
 
