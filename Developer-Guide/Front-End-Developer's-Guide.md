@@ -201,12 +201,12 @@ The jQuery `$.ajax()` function has numerous other options which can be consulted
 By default, data is assumed to by plain text. However, it is frequently advisable to use JSON serialisation, as in the example below.
 
 ```javascript
-var data = JSON.stringify({"firstname:" "John", "lastname": "Smith"});
+var data = JSON.stringify({"firstname": "John", "lastname": "Smith"});
 
 $.ajax({
     method: "POST",
     url: "/getResponse",
-    data: "Some user data",
+    data: data,
     contentType: 'application/json;charset=UTF-8',
     success: function(response) {
         // Add the response text to the result element
@@ -215,6 +215,8 @@ $.ajax({
     }
 });
 ```
+
+On the back end, the data variable can be accessed with `request.json['firstname']` since the `contentType` is designated as JSON.
 
 It is important to notice here that the JSON is sent and received as a string. A JSON object on the back end must be sent back as `return json.dumps(json_object)`. Then it must be parsed on the front end with `JSON.parse()`.
 
@@ -234,7 +236,8 @@ def myTool():
 
     # Handle an Ajax request using the POST method
     if request.method == 'POST':
-        return json.dumps({"myresponse": "success"})
+        message = 'Hello, ' + request.json['firstname'] + '.'
+        return json.dumps({"myresponse": message})
 ```
 
 You can also give Ajax requests their own Flask routes:
