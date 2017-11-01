@@ -198,6 +198,8 @@ Some things to notice. If the Ajax request successfully receives a response from
 
 The jQuery `$.ajax()` function has numerous other options which can be consulted in the [API documentation](http://api.jquery.com/jQuery.ajax/). Amongst the most useful are `beforeSend` and `complete`, which allow you to trigger functions before and after the request is sent to the server and the response has been received.
 
+<div style="margin: 10px auto 20px auto; color: #444; overflow: hidden; background-color: #fcf8e3; border-color: #fbeed5; color: #c09853; padding: 15px; border: 1px solid transparent; border-radius: 4px;"><b>Important: </b> The jQuery API methods illustrated above are deprecated. New code should be written using the jQuery [Deferred Object](http://api.jquery.com/category/deferred-object/) methods, especially `.done()`, `.fail()`, and `.always()`.</div>
+
 By default, data is assumed to by plain text. However, it is frequently advisable to use JSON serialisation, as in the example below.
 
 ```javascript
