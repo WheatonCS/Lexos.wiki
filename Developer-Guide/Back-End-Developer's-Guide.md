@@ -139,7 +139,7 @@ Lexos employs a flat structure for its blueprints; all of the templates and stat
 
 Lexos handles white space and Unicode pretty well, but, in case we encounter further challenges, the following may be useful.
 
-- `[ftfy](https://ftfy.readthedocs.io/en/latest/)` converts bad Unicode into good Unicode
+- `[fyfty](https://ftfy.readthedocs.io/en/latest/)` converts bad Unicode into good Unicode
 - `[textnorm](https://github.com/isawnyu/textnorm)` normalises white space and Unicode character encodings. In particular, it may help with this problem.
 
 ![Illustration of character encoding problem.](https://pbs.twimg.com/media/DcR5drYX0AAADIa.jpg)
