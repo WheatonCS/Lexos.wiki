@@ -7,6 +7,7 @@ This guide gives Lexos coders an understanding of some of the Lexos Back-End cod
 - [Patching Lexos v.3.1.1](#patching-lexos-v311)
 - [The Flask Session](#the-flask-session)
 - [Structure of the Flask App](#structure-of-the-flask-app)
+- [White Space and Unicode Issues](#white-space-and-unicode-issues)
 
 <!-- /TOC -->
 
@@ -133,3 +134,12 @@ def base():
 ```
 
 Lexos employs a flat structure for its blueprints; all of the templates and static files for the interfaces are kept in the `templates` and `static` folders used by the main app, rather than allocating them to separate folders for each interface.
+
+## White Space and Unicode Issues
+
+Lexos handles white space and Unicode pretty well, but, in case we encounter further challenges, the following may be useful.
+
+- `[ftfy](https://ftfy.readthedocs.io/en/latest/)` converts bad Unicode into good Unicode
+- `[textnorm](https://github.com/isawnyu/textnorm)` normalises white space and Unicode character encodings. In particular, it may help with this problem.
+
+![Illustration of character encoding problem.](https://pbs.twimg.com/media/DcR5drYX0AAADIa.jpg)
