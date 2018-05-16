@@ -38,7 +38,7 @@ This page describes how to set up Github and install PyCharm and the necessary P
 3. Install Javascript library:
      `npm install`
 # Infographic for GitHub Pushing/Pulling/Merging/Committing
-![](https://raw.githubusercontent.com/wiki/WheatonCS/Lexos/Developer-Guide/git-pycharm/github_help.PNG)
+![](https://raw.githubusercontent.com/wiki/WheatonCS/Lexos/Developer-Guide/git-pycharm/github_help.png)
 
 
 
