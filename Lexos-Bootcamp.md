@@ -14,9 +14,9 @@
 2. Open terminal (ctrl-alt-t) and enter: 
 3. `bash Anaconda3-5.1.0-Linux-x86_64.sh`
 # 4. Generate your SSH Key
-1. [Follow the Steps in This Link](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
+[Follow the Steps in This Link](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
 # 5. Add SSH Key to your GitHub
-1. [Follow the Steps in This Link](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
+[Follow the Steps in This Link](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
 )
 # 6. Clone ToyRepo and Lexos Repositories
 1. On your terminal, go to the directory where you want to have the repository. 
