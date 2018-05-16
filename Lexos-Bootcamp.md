@@ -19,7 +19,6 @@
 [Follow the Steps in This Link](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
 )
 # 6. Clone ToyRepo and Lexos Repositories
-![images](/home/danielmullen/Downloads/Screenshot from 2018-05-16 15-51-32.png)
 1. On your terminal, go to the directory where you want to have the repository. 
 2. It is best to have the repository on your Desktop. 
    1. Copy the SSH from the github page. Refer to the image.
@@ -34,8 +33,6 @@
      `pip install -r requirements.txt`
 3. Install Javascript library:
      `npm install`
-
-![images](/home/danielmullen/Downloads/Screenshot from 2018-05-16 15-51-32.png)
 
 
 
