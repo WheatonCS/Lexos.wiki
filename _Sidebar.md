@@ -3,6 +3,7 @@
   - [[macOS Install Guide]]
   - [[Linux Install Guide]]
 * Developer's Guide
+  - [[Lexos Bootcamp]]
   - [[Git Basic]]
   - [[Git on Pycharm]]
   - [[Python Tutorial]]
