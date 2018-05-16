@@ -1,3 +1,5 @@
+This page describes how to set up Github and install PyCharm and the necessary Python libraries required to work on the Lexos project.
+
 # 1. Create User on Linux Box
 1. Get a csadmin to authorize creation of a new account.
 2. Create a username and password
