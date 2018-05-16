@@ -1,14 +1,14 @@
 # 1. Create User on Linux Box
-    * Get a csadmin to authorize creation of a new account.
-    * Create a username and password
+1. Get a csadmin to authorize creation of a new account.
+2. Create a username and password
 # 2. Download PyCharm Professional
-    * Open terminal (ctrl-alt-t).
-    * Enter sudo snap install pycharm-professional --classic
-    * Create Jetbrains Student Account
-        * [Create Account](https://account.jetbrains.com/login)
-        * Create new account using your Wheaton Email
-    * Open PyCharm
-    * Log into your student account
+1. Open terminal (ctrl-alt-t).
+2. Enter sudo snap install pycharm-professional --classic
+3. Create Jetbrains Student Account
+   1. [Create Account](https://account.jetbrains.com/login)
+   2. Create new account using your Wheaton Email
+4. Open PyCharm
+5. Log into your student account
 # 3. Download Anaconda Python 3.6
     * [Download Anaconda](www.anaconda.com/download)
     * Open terminal (ctrl-alt-t)
