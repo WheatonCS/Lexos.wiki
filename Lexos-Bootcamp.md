@@ -12,7 +12,7 @@ This page describes how to set up Github and install PyCharm and the necessary P
 4. Open PyCharm
 5. Log into your student account
 # 3. Download Anaconda Python 3.6
-1. [Download Anaconda](www.anaconda.com/download)
+1. [Download Anaconda](https://www.anaconda.com/download/)
 2. Open terminal (ctrl-alt-t) and enter: 
 3. `bash Anaconda3-5.1.0-Linux-x86_64.sh`
 # 4. Generate your SSH Key
