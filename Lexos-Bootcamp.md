@@ -27,12 +27,12 @@
       2. `git clone git@github.com:WheatonCS/ToyRepo.git`
       3. `git clone git@github.com:WheatonCS/Lexos.git`
 # 7. Install Python packages and Javascript libraries
-1. Install pip
-    1. `sudo apt install python-pip`
-2. Install the requirements.txt which is the python-packages. 
-    2. `pip install -r requirements.txt`
-3. Install Javascript library
-    3. `npm install`
+1. Install pip:
+     `sudo apt install python-pip`
+2. Install the requirements.txt which is the python-packages: 
+     `pip install -r requirements.txt`
+3. Install Javascript library:
+     `npm install`
 
 
 
