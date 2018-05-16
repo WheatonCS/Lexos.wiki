@@ -21,7 +21,7 @@ This page describes how to set up Github and install PyCharm and the necessary P
 [Follow the Steps in This Link](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
 )
 # 6. Clone ToyRepo and Lexos Repositories
-![](https://raw.githubusercontent.com/wiki/WheatonCS/Lexos/Developer-Guide/git-pycharm/github_cloning_help.png)
+![](/installation-guide-images/clone Lexos with ssh.png)
 1. On your terminal, go to the directory where you want to have the repository. 
 2. It is best to have the repository on your Desktop. 
    1. Copy the SSH from the github page. Refer to the image.
@@ -36,6 +36,8 @@ This page describes how to set up Github and install PyCharm and the necessary P
      `pip install -r requirements.txt`
 3. Install Javascript library:
      `npm install`
+
+
 
 
 
