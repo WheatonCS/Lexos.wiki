@@ -32,7 +32,7 @@
 2. Install the requirements.txt which is the python-packages. 
     2. `pip install -r requirements.txt`
 3. Install Javascript library
-    3. npm install
+    3. `npm install`
 
 
 
