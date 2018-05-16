@@ -3,7 +3,7 @@ This page describes how to set up Github and install PyCharm and the necessary P
 # 1. Create User on Linux Box
 1. Get a csadmin to authorize creation of a new account.
 2. Create a username and password
-3. All members of Lexos team must now be added to the Wheaon CS Organization.
+3. All members of Lexos team must now be added to the Wheaton CS Organization.
 # 2. Download PyCharm Professional
 1. Open terminal (ctrl-alt-t).
 2. Enter sudo snap install pycharm-professional --classic
