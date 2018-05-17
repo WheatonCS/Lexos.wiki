@@ -4,6 +4,7 @@ This page describes how to set up Github and install PyCharm and the necessary P
 1. Get a csadmin to authorize creation of a new account.
 2. Create a username and password
 3. All members of Lexos team must now be added to the Wheaton CS Organization.
+
 ## 2. Download PyCharm Professional
 1. Open terminal (ctrl-alt-t).
 2. Enter sudo snap install pycharm-professional --classic
@@ -12,16 +13,50 @@ This page describes how to set up Github and install PyCharm and the necessary P
    2. Create new account using your Wheaton Email
 4. Open PyCharm
 5. Log into your student account
-## 3. Download Anaconda Python 3.6
-1. [Download Anaconda](https://www.anaconda.com/download/)
-2. Open terminal (ctrl-alt-t) and enter: 
-3. `bash Anaconda3-5.1.0-Linux-x86_64.sh`
+
+## 3. Download and install Anaconda 3
+### on Linux
+1. Go to [Download Anaconda](https://www.anaconda.com/download/)
+2. Select download anaconda python 3 for your Operating System
+3. Open terminal (ctrl-alt-t) and enter: 
+4. `bash Anaconda3-5.1.0-Linux-x86_64.sh`
+5. check your anaconda is properly installed
+```console
+> python --version
+Python 3.6.4 :: Anaconda, Inc.
+```
+
+### install on Windows with installer
+1. Go to [Download Anaconda](https://www.anaconda.com/download/)
+2. Select download anaconda python 3 for your Operating System
+3. Double click the installer to install, **make sure to add anaconda to your path**
+4. check your anaconda is properly installed
+```console
+> python --version
+Python 3.6.4 :: Anaconda, Inc.
+```
+
+### install on Windows with choco
+1. Make sure you have installed [chocolatey package manager](https://chocolatey.org/), you can find the install guide [here](https://chocolatey.org/install)
+2. Run PowerShell (recommended) or Command Prompt **as administrator** and type `choco install anaconda3 --params="/AddToPath:1"`
+3. check your anaconda is properly installed
+```console
+> python --version
+Python 3.6.4 :: Anaconda, Inc.
+```
+
 ## 4. Generate your SSH Key
 [Follow the Steps in This Link](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
+**ignore this step if you want to use [Git Credential Manager for Windows](https://github.com/Microsoft/Git-Credential-Manager-for-Windows)**
+
 ## 5. Add SSH Key to your GitHub
 [Follow the Steps in This Link](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
 )
+**ignore this step if you want to use [Git Credential Manager for Windows](https://github.com/Microsoft/Git-Credential-Manager-for-Windows)**
+
 ## 6. Clone ToyRepo and Lexos Repositories
+
+### on Linux
 ![](User-Guide/installation-guide-images/github-clone-ssh.PNG)
 1. On your terminal, go to the directory where you want to have the repository. 
 2. It is best to have the repository on your Desktop. 
@@ -30,13 +65,26 @@ This page describes how to set up Github and install PyCharm and the necessary P
       1. `cd Desktop`
       2. `git clone git@github.com:WheatonCS/ToyRepo.git`
       3. `git clone git@github.com:WheatonCS/Lexos.git`
+### on Windows
+1. Install all the tools using [chocolatey package manager](https://chocolatey.org/), run PowerShell as administrator:
+```console
+> choco install nodejs git git-credential-manager-for-windows 
+> refreshenv
+```
+2. clone these repos, **You CANNOT use the ssh link, you can only use the https link**
+```console
+> cd Desktop
+> git clone https://github.com/WheatonCS/Lexos
+> git clone https://github.com/WheatonCS/ToyRepo
+```
+
 ## 7. Install Python packages and Javascript libraries
-1. Install pip:
-     `sudo apt install python-pip`
-2. Install the requirements.txt which is the python-packages: 
-     `pip install -r requirements.txt`
-3. Install Javascript library:
+
+1. Install the requirements.txt which is the python-packages: 
+     `python -m pip install -r requirements.txt`
+2. Install Javascript library:
      `npm install`
+
 ---
 
 ## Infographic for GitHub Pushing/Pulling/Merging/Committing
