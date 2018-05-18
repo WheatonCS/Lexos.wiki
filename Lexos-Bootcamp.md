@@ -61,10 +61,12 @@ Python 3.6.4 :: Anaconda, Inc.
 1. On your terminal, go to the directory where you want to have the repository. 
 2. It is best to have the repository on your Desktop. 
    1. Copy the SSH from the github page. Refer to the image.
-   2. Then on your terminal, go to the Desktop directory.
-      1. `cd Desktop`
-      2. `git clone git@github.com:WheatonCS/ToyRepo.git`
-      3. `git clone git@github.com:WheatonCS/Lexos.git`
+   2. Then on your terminal, go to the Desktop directory and clone the repos.
+```console
+> cd Desktop
+> git clone git@github.com:WheatonCS/ToyRepo.git
+> git clone git@github.com:WheatonCS/Lexos.git
+```
 ### on Windows
 1. Install all the tools using [chocolatey package manager](https://chocolatey.org/), run PowerShell as administrator:
 ```console
@@ -81,9 +83,13 @@ Python 3.6.4 :: Anaconda, Inc.
 ## 7. Install Python packages and Javascript libraries
 
 1. Install the requirements.txt which is the python-packages: 
-     `python -m pip install -r requirements.txt`
+```console
+> python -m pip install -r requirements.txt
+```
 2. Install Javascript library:
-     `npm install`
+```console
+> npm install
+```
 
 ---
 
