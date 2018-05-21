@@ -59,7 +59,7 @@ In most cases, the terminal window will open in your computer's user account dir
 
 Now navigate to the `Lexos` folder by typing `cd Desktop/Lexos` and hit the `Enter` key. If you encounter an error, make sure that you are starting in your user account folder, that the Lexos folder is on the Desktop, and that it is called `Lexos`. The terminal should now display something like `mac_name:Lexos your_user$`.
 
-Type `-pip install -r requirement.txt` and hit the `Enter` key. This is a one time requirement to update the additional packages needed to run _Lexos_.
+Type `-pip install -r requirement.txt` and hit the `Enter` key. This is a one time requirement to update the additional packages needed to run _Lexos_. When the update is completed you should see a message on your terminal window.
 
 Type `python run.py` and hit the `Enter` key. This will start _Lexos_. It may take a minute to see a response the first time you run the command because Python has to reconfigure some of the project files for your computer. But shortly after you should see the following:
 ```
