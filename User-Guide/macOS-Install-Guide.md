@@ -19,7 +19,7 @@ If you do not already have Python v3.6 installed on your computer, we recommend 
     ![](User-Guide/installation-guide-images/mac_option.png)
 2. Download the **Python 3.6 version Graphical Installer** by clicking on the green Download button.
     ![](User-Guide/installation-guide-images/python_option.png)
-3. Double-click the installer application icon (it will be called something like `Anaconda2-4.4.0-MacOSX-x86_64.pkg`) and follow the instructions on the screen.
+3. Double-click the installer application icon (it will be called something like `Anaconda-5.1.0-MacOSX-x86_64.pkg`) and follow the instructions on the screen.
 
 When the process is complete, select **Close** to finish the installation of Anaconda.
 
