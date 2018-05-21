@@ -28,10 +28,10 @@ You should now verify that we have installed it correctly. To do this, follow th
 1. Open a terminal window. If you are unfamiliar with how to access a terminal window, search for “terminal” in Spotlight. You should see a window appear with a command-line prompt, typically a `$`.
 2. Type `python -V` (capital V) and hit the `Enter` key.
 
-You should see a response that looks like: `Python 2.7.13 :: Anaconda 4.4.0 (64-bit)`. 
-If you do not see `:: Anaconda 4.4.0` then your PATH variable was not updated during the Anaconda 
+You should see a response that looks like: `Python 3.6.4 :: Anaconda 5.1.0 (64-bit)`
+If you do not see `:: Anaconda 5.1.0` then your PATH variable was not updated during the Anaconda 
 installation. We recommend that you uninstall Anaconda and try to install it again, following the 
-instructions above. To uninstall Anaconda, type `rm -rf ~/anaconda2`, replacing `anaconda2` with the 
+instructions above. To uninstall Anaconda, type `rm -rf ~/anaconda5`, replacing `anaconda5` with the 
 name of the Anaconda directory, if it is different. Hit the `Enter` key. 
 <!--
 ### <a name='installing-packages'></a> Installing Additional Python Packages
@@ -50,7 +50,7 @@ When the last installation is finished, you are ready to download _Lexos_.
 ### <a name='downloading-lexos'></a> Downloading and Extracting _Lexos_
 To download _Lexos_, enter [https://github.com/WheatonCS/Lexos/archive/v3.1.1.zip](https://github.com/WheatonCS/Lexos/archive/v3.1.1.zip) in your browser's address bar. Alternatively, go to the _Lexos_ GitHub page: [https://github.com/WheatonCS/Lexos/releases](https://github.com/WheatonCS/Lexos/releases). Look under **Lexos v3.1.1**, click on the link that says `Source code (zip)` under **Downloads** and save the file.
 
-Once the _Lexos_ zip archive has downloaded, go into your Downloads and right-click on the zip icon, then select **Open With > Archive Utility** (only do this if your mac didn't automatically unzip your file for you). Choose where you would like to install _Lexos_ and drag the folder there. If you wish, you may change the name of the extracted folder from `Lexos-3.1.1` to `Lexos`. In the instructions below, we will assume that you did this and that you extracted the `Lexos` folder to the Desktop.
+Once the _Lexos_ zip archive has downloaded, go into your Downloads and right-click on the zip icon, then select **Open With > Archive Utility** (only do this if your mac didn't automatically unzip your file for you). Choose where you would like to install _Lexos_ and drag the folder there. If you wish, you may change the name of the extracted folder from `Lexos-master'to `Lexos`. In the instructions below, we will assume that you did this and that you extracted the `Lexos` folder to the Desktop.
 
 ### <a name='starting-lexos'></a> Starting and Launching _Lexos_
 **Important: Close your current terminal window and open a new one.**
@@ -59,7 +59,7 @@ In most cases, the terminal window will open in your computer's user account dir
 
 Now navigate to the `Lexos` folder by typing `cd Desktop/Lexos` and hit the `Enter` key. If you encounter an error, make sure that you are starting in your user account folder, that the Lexos folder is on the Desktop, and that it is called `Lexos`. The terminal should now display something like `mac_name:Lexos your_user$`.
 
-Type `python lexos.py` and hit the `Enter` key. This will start _Lexos_. It may take a minute to see a response the first time you run the command because Python has to reconfigure some of the project files for your computer. But shortly after you should see the following:
+Type `python run.py` and hit the `Enter` key. This will start _Lexos_. It may take a minute to see a response the first time you run the command because Python has to reconfigure some of the project files for your computer. But shortly after you should see the following:
 ```
 Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
 Restarting with stat
