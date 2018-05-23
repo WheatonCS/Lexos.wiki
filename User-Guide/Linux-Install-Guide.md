@@ -17,9 +17,9 @@ _Lexos_ is an integrated workflow of tools to facilitate computational text anal
 If you do not already have Python v3.6.4 installed on your computer, we recommend installing it through the free Anaconda distribution.[[1](#n1)] If you already have Python, Anaconda will run alongside your current installation. **Note: If you are installing Lexos v3.2 or above from the master branch of the Lexos repository, make sure to install Python 3.x instead. The rest of the installation procedure should be the same.**
 
 1. Visit the Anaconda downloads page on the web: [https://continuum.io/downloads](https://continuum.io/downloads). Locate the **Linux symbol** on the screen (the penguin); click on this **Linux** link to get to **Anaconda 5.1 For Linux Installer**.
-![](installation-guide-images/linux_option.png)
+   ![](User-Guide/installation-guide-images/linux_option.png)
 2. Download the **Python 3.6 version 64-Bit (x86) Installer** by clicking on the green Download button.
-![](installation-guide-images/linux_python.png)
+   ![](User-Guide/installation-guide-images/linux_python.png)
 3. After locating the install script (e.g., in `Downloads/` by typing `cd Downloads` in a terminal), run the (bash) shell installer by typing the following into your terminal:
 
 ```
