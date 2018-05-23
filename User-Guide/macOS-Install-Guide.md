@@ -96,4 +96,5 @@ To quit _Lexos_ simply close your browser window and close the terminal window r
 
 _Last edited: May 21, 2018_ by Jigme Sherpa 
 
+
 <a name='n1'></a>[1] [Anaconda](https://docs.continuum.io/anaconda/) is a free distribution of the Python programming language for large-scale data processing, predictive analytics, and scientific computing, that aims to simplify package management and deployment. As of August 2017, Anaconda includes 720+ of the most popular Python packages, including most of the packages needed for _Lexos_.
