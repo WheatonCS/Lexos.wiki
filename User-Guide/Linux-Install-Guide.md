@@ -57,7 +57,7 @@ When the last installation is finished, you are ready to download _Lexos_.
 ### <a name='downloading-lexos'></a> Downloading and Extracting _Lexos_
 To download _Lexos_, enter [https://github.com/WheatonCS/Lexos/archive/v3.1.1.zip](https://github.com/WheatonCS/Lexos/archive/v3.1.1.zip) in your browser's address bar. Alternatively, go to the _Lexos_ GitHub page: [https://github.com/WheatonCS/Lexos/releases](https://github.com/WheatonCS/Lexos/releases). Look under **Lexos v3.1.1**, click on the link that says `Source code (zip)` under **Downloads** and save the file.
 
-Once the _Lexos_ zip archive has downloaded, right-click on the zip icon (in your Downloads), and select **Extract** or **Open With > Archive Manager**. Choose where you would like to install _Lexos_ and click **Extract**. If you wish, you may change the name of the extracted folder from `Lexos-3.1.1` to `Lexos`. In the instructions below, we will assume that you did this and that you extracted the `Lexos` folder to the Desktop.
+Once the _Lexos_ zip archive has downloaded, right-click on the zip icon (in your Downloads), and select **Extract** or **Open With > Archive Manager**. Choose where you would like to install _Lexos_ and click **Extract**. If you wish, you may change the name of the extracted folder from `Lexos-master` to `Lexos`. In the instructions below, we will assume that you did this and that you extracted the `Lexos` folder to the Desktop.
 
 ### <a name='starting-lexos'></a> Starting and Launching _Lexos_
 **Important: Close your current terminal window and open a new one.**
@@ -66,22 +66,24 @@ In most cases, the terminal window will open in your computer's user account dir
 
 Now navigate to the `Lexos` folder by typing `cd Desktop/Lexos` and hit the `Enter` key. If you encounter an error, make sure that you are starting in your user account folder, that the Lexos folder is on the Desktop, and that it is called `Lexos`. The terminal should now display something like `user@devicename: ~/Desktop/Lexos`.
 
-Type `python lexos.py` and hit the `Enter` key. This will start _Lexos_. It may take a minute to see a response the first time you run the command because Python has to reconfigure some of the project files for your computer. But shortly after you should see the following:
+Type `-pip install -r requirement.txt` and hit the `Enter` key. This is a one time requirement to update the additional packages needed to run _Lexos_. When the update is completed you should see a message on your terminal window.
+
+Type `python run.py` and hit the `Enter` key. This will start _Lexos_. It may take a minute to see a response the first time you run the command because Python has to reconfigure some of the project files for your computer. But shortly after you should see the following:
 ```
 Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
 Restarting with stat
 Debugger is active!
 Debugger PIN: 236-087-009
 ```
-**Important:** Keep the `python lexos.py` command running while you use _Lexos_. You may minimize the terminal window, **but do not close it**.
+**Important:** Keep the `python run.py` command running while you use _Lexos_. You may minimize the terminal window, **but do not close it**.
 
 Once you see the message above, you are ready to launch _Lexos_. Go to a web browser and enter `localhost:5000` in the address bar. We recommend using either Firefox or Chrome (other browsers are not supported and may not work with _Lexos_). You will soon see the _Lexos_ upload page. For information about using _Lexos_, click the "Gear" icon at the top right of the screen.
 
 **Note:** Because your computer is acting as both the web server and the user of _Lexos_, you may need to hit the **Reset** button in the top right corner of the **Upload** page to make sure files from any previous sessions are purged.
 
 ### <a name='quitting-lexos'></a> Quitting _Lexos_
-To quit _Lexos_ simply close your browser window and close the terminal window running `python lexos.py`.
+To quit _Lexos_ simply close your browser window and close the terminal window running `python run.py`.
 
-_Last edited: August 15, 2017_
+_Last edited: May 23,2018_ by Jigme Sherpa 
 
 <a name='n1'></a>[1] [Anaconda](https://docs.continuum.io/anaconda/) is a free distribution of the Python programming language for large-scale data processing, predictive analytics, and scientific computing, that aims to simplify package management and deployment. As of August 2017, Anaconda includes 720+ of the most popular Python packages, including most of the packages needed for _Lexos_.
