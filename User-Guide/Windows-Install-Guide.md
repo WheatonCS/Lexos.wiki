@@ -22,14 +22,17 @@ If you do not already have Python v3.6 installed on your computer, we recommend 
 > If you have an older computer, you may have to use the Windows 32-bit version, in which case, you should click the smaller link below. If you are unsure whether your computer is running a 32-bit or a 64-bit version of Windows, follow the instructions at [https://support.microsoft.com/en-us/kb/827218](https://support.microsoft.com/en-us/kb/827218).
 
 3. Double-click the installer application icon (it will be called something like `Anaconda3-5.1.0-Windows-x86_64.exe`) and follow the instructions on the screen.
-
+    
+    ![](User-Guide/installation-guide-images/installation-windows3.PNG)
+    
 > *Note: The installation location is not important; however, make sure that 
 > you check the option to `Add Anaconda to my PATH environment variable` (make sure both boxes are checked). This will ensure 
 > that Windows knows that you want to use the Anaconda distribution of Python 
 > when you launch _Lexos_. This is especially important if you already have a 
 > different version of Python installed.*
-![](User-Guide/installation-guide-images/installation-windows3.PNG)
+    
 
+     
 When the process is complete, select **Finish** to finish the installation of Anaconda.
 
 You should now verify that we have installed it correctly. To do this, follow the instructions below:
