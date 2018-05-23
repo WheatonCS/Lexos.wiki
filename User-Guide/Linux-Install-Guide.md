@@ -11,18 +11,19 @@
 6. [Quitting Lexos](#quitting-lexos)
 
 ### <a name='about-lexos'></a> About _Lexos_
-_Lexos_ is an integrated workflow of tools to facilitate computational text analysis, presented in a web-based interface. Lexos is written primarily in Python 2.7.11 using the [*Flask*](http://flask.pocoo.org/) microframework, based on Werkzeug and Jinja 2. A heavy dose of Javascript and CSS is included on the front-end. We increasingly incorporate the wiz from [*D3.js*](http://d3js.org/) in our visualizations and the power in the [*scikit-learn*](http://scikit-learn.org/stable/) modules for text and statistical processing.
+_Lexos_ is an integrated workflow of tools to facilitate computational text analysis, presented in a web-based interface. Lexos is written primarily in Python 3.6.4 using the [*Flask*](http://flask.pocoo.org/) microframework, based on Werkzeug and Jinja 2. A heavy dose of Javascript and CSS is included on the front-end. We increasingly incorporate the wiz from [*D3.js*](http://d3js.org/) in our visualizations and the power in the [*scikit-learn*](http://scikit-learn.org/stable/) modules for text and statistical processing.
 
 ### <a name='installing-anaconda'></a>Installing Python and Anaconda
-If you do not already have Python v2.7 installed on your computer, we recommend installing it through the free Anaconda distribution.[[1](#n1)] If you already have Python, Anaconda will run alongside your current installation. **Note: If you are installing Lexos v3.2 or above from the master branch of the Lexos repository, make sure to install Python 3.x instead. The rest of the installation procedure should be the same.**
+If you do not already have Python v3.6.4 installed on your computer, we recommend installing it through the free Anaconda distribution.[[1](#n1)] If you already have Python, Anaconda will run alongside your current installation. **Note: If you are installing Lexos v3.2 or above from the master branch of the Lexos repository, make sure to install Python 3.x instead. The rest of the installation procedure should be the same.**
 
-1. Visit the Anaconda downloads page on the web: [https://continuum.io/downloads](https://continuum.io/downloads). Locate the **Linux symbol** on the screen (the penguin); click on this **Linux** link to get to **Anaconda 4.4.0 For Linux Installer**.
-![](installation-guide-images/installation-linux2.PNG)
-2. Download the **Python 2.7 version 64-Bit (x86) Installer** by clicking on the green Download button.
+1. Visit the Anaconda downloads page on the web: [https://continuum.io/downloads](https://continuum.io/downloads). Locate the **Linux symbol** on the screen (the penguin); click on this **Linux** link to get to **Anaconda 5.1 For Linux Installer**.
+![](installation-guide-images/linux_option.png)
+2. Download the **Python 3.6 version 64-Bit (x86) Installer** by clicking on the green Download button.
+![](installation-guide-images/linux_python.png)
 3. After locating the install script (e.g., in `Downloads/` by typing `cd Downloads` in a terminal), run the (bash) shell installer by typing the following into your terminal:
 
 ```
-bash Anaconda2-4.4.0-Linux-x86_64.sh
+bash Anaconda3-5.1.0-Linux-x86_64.sh 
 ```
 
 > *Note: A newer version of Anaconda may have a new version number; check your exact filename.*
@@ -32,14 +33,14 @@ Follow the instructions on the screen ensuring that you type in `yes` when the t
 You should now verify that we have installed it correctly. To do this, follow the instructions below:
 
 1. Open an entirely new terminal window. This is important to ensure that your `$PATH` includes Anaconda.
-2. Type `python -V` (capital v) and hit the `Enter` key.
+2. Type `python -V` (capital V) and hit the `Enter` key.
 
-You should see a response that looks like: `Python 2.7.13 :: Anaconda 4.4.0 (64-bit)`. If you do not 
-see `:: Anaconda 4.4.0` then you did open a new terminal window or you did not update your PATH 
+You should see a response that looks like: `Python 3.6.4 :: Anaconda, Inc.`. If you do not 
+see `:: Anaconda, Inc.` then you did open a new terminal window or you did not update your PATH 
 variable during the Anaconda installation. We recommend that you uninstall Anaconda and try to install it again, following the 
-instructions above. To uninstall Anaconda, type `rm -rf ~/anaconda2`, replacing `anaconda2` with the 
+instructions above. To uninstall Anaconda, type `rm -rf ~/anaconda3`, replacing `anaconda3-5.1.0` with the 
 name of the Anaconda directory, if it is different. Hit the `Enter` key. 
-
+<!--
 ### <a name='installing-packages'></a> Installing Additional Python Packages
 You must now install three additional Python packages needed to run _Lexos_.
 1. Begin my making sure that your package installer (pip) is up to date. In your terminal type `pip install -U pip` (capital u) and hit the `Enter` key. Your terminal window will display some information showing you the update process. Once that is completed, you can now use 'pip' (python package installer) in the next step.
@@ -50,7 +51,7 @@ pip install chardet
 pip install natsort
 ```
 When the last installation is finished, you are ready to download _Lexos_.
-
+-->
 >Note: If any odd errors occur ensure your terminal is displaying something like `user@devicename` as your location, otherwise exit and open a new terminal.
 
 ### <a name='downloading-lexos'></a> Downloading and Extracting _Lexos_
