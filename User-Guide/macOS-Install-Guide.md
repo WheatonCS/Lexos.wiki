@@ -92,7 +92,7 @@ python run.py
 ```
 
 ### <a name='quitting-lexos'></a> Quitting _Lexos_
-To quit _Lexos_ simply close your browser window and close the terminal window running `python lexos.py`.
+To quit _Lexos_ simply close your browser window and close the terminal window running `python run.py`.
 
 _Last edited: May 21, 2018_ by Jigme Sherpa 
 
