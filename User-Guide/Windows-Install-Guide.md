@@ -17,7 +17,7 @@ If you do not already have Python v3.6 installed on your computer, we recommend 
 
 1. Visit the Anaconda downloads page on the web: [https://continuum.io/downloads](https://continuum.io/downloads). Locate the **Windows symbol** on the screen (the window); click on this **Windows** link to get to **Anaconda 4.4.0 For Windows Graphical Installer**.
      ![](User-Guide/installation-guide-images/windows_option.png)
-2. Download the **Python 2.7 version 64-Bit** by clicking on the green Download button. 
+2. Download the **Python 3.6 version 64-Bit** by clicking on the green Download button. 
      ![](User-Guide/installation-guide-images/windows_python.png)
 > If you have an older computer, you may have to use the Windows 32-bit version, in which case, you should click the smaller link below. If you are unsure whether your computer is running a 32-bit or a 64-bit version of Windows, follow the instructions at [https://support.microsoft.com/en-us/kb/827218](https://support.microsoft.com/en-us/kb/827218).
 
