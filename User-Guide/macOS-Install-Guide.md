@@ -18,7 +18,7 @@ If you do not already have Python v3.6 installed on your computer, we recommend 
 1. Visit the Anaconda downloads page on the web: [https://continuum.io/downloads](https://continuum.io/downloads). Locate the **macOS symbol** on the screen (the apple); click on this **macOS** link to get to **Anaconda 5.1 For macOS Graphical Installer**. 
     ![](User-Guide/installation-guide-images/mac_option.png)
 2. Download the **Python 3.6 version Graphical Installer** by clicking on the green Download button.
-    ![](User-Guide/installation-guide-images/python_option.png)
+    ![](User-Guide/installation-guide-images/mac_python.png)
 3. Double-click the installer application icon (it will be called something like `Anaconda-5.1.0-MacOSX-x86_64.pkg`) and follow the instructions on the screen.
 
 When the process is complete, select **Close** to finish the installation of Anaconda.
