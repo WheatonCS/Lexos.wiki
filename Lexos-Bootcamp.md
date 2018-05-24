@@ -84,10 +84,12 @@ Python 3.6.4 :: Anaconda, Inc.
 
 1. Install the requirements.txt which is the python-packages: 
 ```console
+> cd Lexos
 > python -m pip install -r requirements.txt
 ```
 2. Install Javascript library:
 ```console
+> cd lexos/static
 > npm install
 ```
 
