@@ -118,7 +118,8 @@ Python 3.6.4 :: Anaconda, Inc.
     
     <img src="User-Guide/installation-guide-images/final_change.png" width="500" height="300">
     
-    change the name of the project interpreter to the same as you see on the image above. After applying the changes this
+    When you click on show all it will take you to another window where you can edit the name for project interpreter.
+    Change the name of the project interpreter to the same as you see on the image above. After applying the changes this
     will complete necessary changes needed to setup your project interpreter.
    
    
