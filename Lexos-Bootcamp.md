@@ -97,9 +97,9 @@ Python 3.6.4 :: Anaconda, Inc.
 ## 8. Setup Project Interpreter 
 1. Go to Pycharm --> then go to the setting under the file menu.
 2. On the setting window choose the project option on the left and choose the project interpreter.
-    
-    ![](User-Guide/installation-guide-images/setting_choice.png)
-   <img src="User-Guide/installation-guide-images/setting_choice.png" width="350" height="200">
+   <img src="User-Guide/installation-guide-images/setting_choice.png" width="500" height="300">
+3. 
+   
 ## Infographic for GitHub Pushing/Pulling/Merging/Committing
 ![](User-Guide/installation-guide-images/github-help.PNG)
 
