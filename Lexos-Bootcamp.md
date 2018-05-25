@@ -105,6 +105,7 @@ Python 3.6.4 :: Anaconda, Inc.
     
     Click on the gear icon to add on the project interpreter which will take you to another window where you have to change the name of your python interpreter 
     under the Conda environment.
+    
    <img src="User-Guide/installation-guide-images/conda.png" width="500" height="300">
    
    
