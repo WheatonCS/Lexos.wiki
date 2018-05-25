@@ -108,6 +108,13 @@ Python 3.6.4 :: Anaconda, Inc.
     
    <img src="User-Guide/installation-guide-images/conda.png" width="500" height="300">
    
+4. Change the name of the python interpreter by clicking on the gear icon which will take you to the window below:
+
+    <img src="User-Guide/installation-guide-images/rename.png" width="500" height="300">
+
+    change the name to _/home/username/anaconda3/bin/python_ then click OK and then apply the changes.
+    This will complete necessary changes needed to setup your project interpreter.
+   
    
     
     
