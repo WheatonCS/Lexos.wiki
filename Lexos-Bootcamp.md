@@ -95,8 +95,8 @@ Python 3.6.4 :: Anaconda, Inc.
 
 ---
 ## 8. Setup Project Interpreter 
-1. Go to Pycharm --> then go to the setting under the file menu.
-2. On the setting window choose the project option on the left and choose the project interpreter.
+1. Go to Pycharm --> then go to the settings under the file menu.
+2. On the settings window choose the project option on the left and choose the project interpreter.
 
    <img src="User-Guide/installation-guide-images/setting_choice.png" width="500" height="300">
 3. Once you click on project interpreter you will be directed to a new window similar to the one below:
