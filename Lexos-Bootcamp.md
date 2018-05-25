@@ -100,6 +100,7 @@ Python 3.6.4 :: Anaconda, Inc.
 
    <img src="User-Guide/installation-guide-images/setting_choice.png" width="500" height="300">
 3. Once you click on project interpreter you will be directed to a new window similar to the one below:
+
     <img src="User-Guide/installation-guide-images/add_name.png" width="500" height="300">
     Click add on the project interpreter it will take you to another window where you have to change the name of your python interpreter 
     under the Conda environment.
