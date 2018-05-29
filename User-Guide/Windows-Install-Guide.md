@@ -2,7 +2,7 @@
 
 ## Overview:
 
-1. [About *Lexos*](#about)
+1. [About *Lexos*](#about-lexos)
 2. [Installing Python and Anaconda](#installing-anaconda) <!--3. [Installing Additional Packages](#installing-packages)-->
 3. [Downloading and Extracting _Lexos_](#downloading-lexos)
 4. [Starting and Launching _Lexos_](#starting-lexos)
