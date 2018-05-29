@@ -1,5 +1,5 @@
 # Linux Manual Installation Guide
-#### (for current working version of Lexos)
+#### (for current development Master branch)
 
 ## Overview:
 
