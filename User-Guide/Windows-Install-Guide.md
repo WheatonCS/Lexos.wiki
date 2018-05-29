@@ -22,7 +22,7 @@ If you do not already have Python v3.6 installed on your computer, we recommend 
 
 3. Double-click the installer application icon (it will be called something like `Anaconda3-5.1.0-Windows-x86_64.exe`) and follow the instructions on the screen.
     
-    ![](User-Guide/installation-guide-images/installation-windows3.PNG)
+   <!-- ![](User-Guide/installation-guide-images/installation-windows3.PNG)-->
     
 > *Note: The installation location is not important; however, make sure that 
 > you check the option to `Add Anaconda to my PATH environment variable` (make sure both boxes are checked). This will ensure 
