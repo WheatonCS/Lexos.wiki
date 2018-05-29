@@ -1,5 +1,5 @@
-# Windows Manual Installation Guide for current working version of Lexos
-
+# Windows Manual Installation Guide 
+#### (for current working version of Lexos)
 ## Overview:
 
 1. [About *Lexos*](#about-lexos)
