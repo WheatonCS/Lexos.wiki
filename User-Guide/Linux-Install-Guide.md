@@ -1,4 +1,4 @@
-# Linux Manual Installation Guide
+# Linux Manual Installation Guide for current working version of Lexos
 #### (Last Performed When Using Ubuntu v16.x)
 
 ## Overview:

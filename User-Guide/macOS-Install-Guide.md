@@ -1,5 +1,5 @@
 # macOS Manual Installation Guide for current working version of Lexos
-
+#### (for current working version of Lexos)
 ## Overview:
 
 1. [About *Lexos*](#about-lexos)

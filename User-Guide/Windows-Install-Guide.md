@@ -1,4 +1,4 @@
-# Windows Manual Installation Guide
+# Windows Manual Installation Guide for current working version of Lexos
 
 ## Overview:
 
