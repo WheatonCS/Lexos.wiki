@@ -51,7 +51,8 @@ To download _Lexos_, enter [https://github.com/WheatonCS/Lexos](https://github.c
 This will take you to the current version of Lexos:
 
 ![](User-Guide/installation-guide-images/download.png)
-under the clone or download, download the zip file.
+
+Under the clone or download, download the zip file.
 
 Once the _Lexos_ zip archive has downloaded, go into your Downloads and right-click on the zip icon, then select **Open With > Archive Utility** (only do this if your mac didn't automatically unzip your file for you). Choose where you would like to install _Lexos_ and drag the folder there. If you wish, you may change the name of the extracted folder from `Lexos-master` to `Lexos`. In the instructions below, we will assume that you did this and that you extracted the `Lexos` folder to the Desktop.
 
