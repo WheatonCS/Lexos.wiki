@@ -3,17 +3,16 @@
 ## Overview:
 
 1. [About *Lexos*](#about)
-2. [Installing Python and Anaconda](#installing-anaconda)
-3. [Installing Additional Packages](#installing-packages)
-4. [Downloading and Extracting _Lexos_](#downloading-lexos)
-5. [Starting and Launching _Lexos_](#starting-lexos)
-6. [Quitting Lexos](#quitting-lexos)
+2. [Installing Python and Anaconda](#installing-anaconda) <!--3. [Installing Additional Packages](#installing-packages)-->
+3. [Downloading and Extracting _Lexos_](#downloading-lexos)
+4. [Starting and Launching _Lexos_](#starting-lexos)
+5. [Quitting Lexos](#quitting-lexos)
 
 ### <a name='about-lexos'></a> About _Lexos_
 _Lexos_ is an integrated workflow of tools to facilitate computational text analysis, presented in a web-based interface. Lexos is written primarily in Python 3.6 using the [*Flask*](http://flask.pocoo.org/) microframework, based on Werkzeug and Jinja 2. A heavy dose of Javascript and CSS is included on the front-end. We increasingly incorporate the wiz from [*D3.js*](http://d3js.org/) in our visualizations and the power in the [*scikit-learn*](http://scikit-learn.org/stable/) modules for text and statistical processing.
 
 ### <a name='installing-anaconda'></a>Installing Python and Anaconda
-If you do not already have Python v3.6 installed on your computer, we recommend installing it through the free Anaconda distribution.[[1](#n1)] If you already have Python, Anaconda will run alongside your current installation. **Note: If you are installing Lexos v3.2 or above from the master branch of the Lexos repository, make sure to install Python 3.x instead. The rest of the installation procedure should be the same.**
+If you do not already have Python v3.6 installed on your computer, we recommend installing it through the free Anaconda distribution.[[1](#n1)] If you already have Python, Anaconda will run alongside your current installation. <!--**Note: If you are installing Lexos v3.2 or above from the master branch of the Lexos repository, make sure to install Python 3.x instead. The rest of the installation procedure should be the same.**-->
 
 1. Visit the Anaconda downloads page on the web: [https://continuum.io/downloads](https://continuum.io/downloads). Locate the **Windows symbol** on the screen (the window); click on this **Windows** link to get to **Anaconda 4.4.0 For Windows Graphical Installer**.
      ![](User-Guide/installation-guide-images/windows_option.png)
@@ -56,7 +55,13 @@ When the last installation is finished, you are ready to download _Lexos_.
 >Note: If any odd errors occur ensure your Command Prompt is displaying something like `C:\Users\YOUR_NAME>` as your location, otherwise exit and open a new Windows Anaconda Prompt.
 
 ### <a name='downloading-lexos'></a> Downloading and Extracting _Lexos_
-To download _Lexos_, enter [https://github.com/WheatonCS/Lexos/archive/v3.1.1.zip](https://github.com/WheatonCS/Lexos/archive/v3.1.1.zip) in your browser's address bar. Alternatively, go to the _Lexos_ GitHub page: [https://github.com/WheatonCS/Lexos/releases](https://github.com/WheatonCS/Lexos/releases). Look under **Lexos v3.1.1**, click on the link that says `Source code (zip)` under **Downloads** and save the file.
+<!--To download _Lexos_, enter [https://github.com/WheatonCS/Lexos/archive/v3.1.1.zip](https://github.com/WheatonCS/Lexos/archive/v3.1.1.zip) in your browser's address bar. Alternatively, go to the _Lexos_ GitHub page: [https://github.com/WheatonCS/Lexos/releases](https://github.com/WheatonCS/Lexos/releases). Look under **Lexos v3.1.1**, click on the link that says `Source code (zip)` under **Downloads** and save the file.-->
+To download _Lexos_, enter [https://github.com/WheatonCS/Lexos](https://github.com/WheatonCS/Lexos) in your browser's address bar.
+This will take you to the current version of Lexos:
+
+![](User-Guide/installation-guide-images/download.png)
+
+Under the clone or download, download the zip file.
 
 Once the _Lexos_ zip archive has downloaded, right-click on the icon and click on **Show in Folder** to get to the file location. Right-click on the file icon and select **Extract All...**. Choose where you would like to install _Lexos_. If you wish, you may change the name of the extracted folder from `Lexos-master` to `Lexos`. In the instructions below, we will assume that you did this and that you extracted the `Lexos` folder to the Desktop.
 
