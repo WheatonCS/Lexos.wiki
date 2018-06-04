@@ -72,6 +72,8 @@ Now navigate to the `Lexos` folder by typing `cd Desktop\Lexos` and hit the `Ent
 
 Type `pip install -r requirement.txt` and hit the `Enter` key. This is a one time requirement to update the additional packages needed to run _Lexos_. When the update is completed you should see a message on your terminal window.
 
+Now navigate to the `static` folder by typing `cd Desktop/Lexos/lexos/static` and hit the `Enter` key. Type `npm install` and hit `Enter` key. This will install the final requirement to run _Lexos_.
+
 Type `python run.py` and hit the `Enter` key. This will start _Lexos_. It may take a minute to see a response the first time you run the command because Python has to reconfigure some of the project files for your computer. But shortly after you should see the following:
 ```
 Restarting with stat
