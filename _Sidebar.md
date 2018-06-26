@@ -12,6 +12,7 @@
   - [[Front End Developer's Guide]]
   - [[Javascript Library Maintenance]]
   - [[In the Margins Content Guide]]
+  - [[Deploy Lexos On Server]]
 * Proposals
   - [[Ribbon Diagram]]
   - [[Ribbon Diagrams and Document Location Mapping]]
