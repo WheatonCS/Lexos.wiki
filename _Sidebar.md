@@ -13,6 +13,7 @@
   - [[Javascript Library Maintenance]]
   - [[In the Margins Content Guide]]
   - [[Lexos Server Deployment Guide]]
+  - [[How to Install scikit-bio on Windows]]
 * Proposals
   - [[Ribbon Diagram]]
   - [[Ribbon Diagrams and Document Location Mapping]]
