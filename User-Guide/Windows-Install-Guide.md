@@ -44,19 +44,7 @@ You should now verify that we have installed it correctly. To do this, follow th
 2. Type `python -V` (capital V) and hit the `Enter` key.
 
 You should see a response that looks like: `Python 3.6.4 :: Anaconda,Inc`. If you do not see `:: Anaconda,Inc` then you did not update your PATH variable during the Anaconda installation. We recommend that you uninstall Anaconda and try to install it again, following the instructions above. To uninstall Anaconda, go to your computer's Control Panel, choose `Add or Remove Programs` or `Uninstall a program` and then select `Python 3.6 (Anaconda)`.
-<!--
-### <a name='installing-packages'></a> Installing Additional Python Packages
-You must now install three additional Python packages needed to run _Lexos_.
-1. Begin my making sure that your package installer (pip) is up to date. In the Command Prompt type `pip install -U pip` (capital u) and hit the `Enter` key. Your Command Prompt window will display some information showing you the update process. Once that is completed, you can now use 'pip' (python package installer) in the next step.
-2. In the Command Prompt type the following three commands, hitting the `Enter` key after each one. The installation process for each may take some time.
-```python
-pip install colorlover
-pip install gensim
-pip install natsort
-pip install plotly
-```
-When the last installation is finished, you are ready to download _Lexos_.
--->
+
 >Note: If any odd errors occur ensure your Command Prompt is displaying something like `C:\Users\YOUR_NAME>` as your location, otherwise exit and open a new Windows Anaconda Prompt.
 
 ### <a name='downloading-lexos'></a> Downloading and Extracting _Lexos_
@@ -76,6 +64,8 @@ Once the _Lexos_ zip archive has downloaded, right-click on the icon and click o
 Return to the Anaconda Prompt window or open a new one by typing `[WindowsKey] + [S]` to bring up the search box, and then type `Anaconda Prompt`. In most cases, the Anaconda Prompt window will open in your computer's user account directory. It will show your location by displaying something like `C:\Users\YOUR_NAME>`. If the Anaconda prompt says something else, you may need to navigate to this folder. For help with navigation in the Windows Command Prompt, check out this article by Wikihow: [http://www.wikihow.com/Change-Directories-in-Command-Prompt](http://www.wikihow.com/Change-Directories-in-Command-Prompt) (skip to Part 2: Changing the Directory).
 
 Now navigate to the `Lexos` folder by typing `cd Desktop\Lexos` and hit the `Enter` key. If you encounter an error, make sure that you are starting in your user account folder, that the Lexos folder is on the Desktop, and that it is called `Lexos`. The Anaconda Prompt should now display `C:\Users\YOUR_NAME\Desktop\Lexos>`. If not, close this Anaconda Prompt window and open a new one.
+
+**Important:** The Lexos Bootstrap Consensus Tree tool uses the Python sckit-bio package, which requires Microsoft Visual C++. If you downloaded the version with Lexos Bootstrap Consensus Tree tool, please follow the instructions [here](https://github.com/WheatonCS/Lexos/wiki/How-to-Install-scikit-bio-on-Windows) for installing Visual C++ and `scikit-bio` before proceeding. If you wish to use _Lexos_ without Bootstrap Consensus Trees, make sure that you have downloaded that version of _Lexos_. You can then continue to the next step.
 
 Type `pip install -r requirements.txt` and hit the `Enter` key. This is a one time requirement to update the additional packages needed to run _Lexos_. When the update is completed you should see a message on your terminal window.
 
