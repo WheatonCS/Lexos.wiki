@@ -16,7 +16,7 @@ _Lexos_ is an integrated workflow of tools to facilitate computational text anal
 
 ### <a name='installing-anaconda'></a>Installing Python and Anaconda
 
-If you do not already have Python v3.6 installed on your computer, we recommend installing it through the free Anaconda distribution.[[1](#n1)] If you already have Python, Anaconda will run alongside your current installation. <!--**Note: If you are installing Lexos v3.2 or above from the master branch of the Lexos repository, make sure to install Python 3.x instead. The rest of the installation procedure should be the same.**-->
+If you do not already have Python v3.6 installed on your computer, we recommend installing it through the free Anaconda distribution.[[1](#n1)] If you already have Python, Anaconda will run alongside your current installation.
 
 1. Visit the Anaconda downloads page on the web: [https://www.anaconda.com/download/](https://www.anaconda.com/download/). Locate the **Windows symbol** on the screen (the window); click on this **Windows** link to get to **Anaconda 5.2 For Windows Graphical Installer**.
      ![](User-Guide/installation-guide-images/windows_option.png)
@@ -25,8 +25,6 @@ If you do not already have Python v3.6 installed on your computer, we recommend 
 > If you have an older computer, you may have to use the Windows 32-bit version, in which case, you should click the smaller link below. If you are unsure whether your computer is running a 32-bit or a 64-bit version of Windows, follow the instructions at [https://support.microsoft.com/en-us/kb/827218](https://support.microsoft.com/en-us/kb/827218).
 
 3. Double-click the installer application icon (it will be called something like `Anaconda3-5.2.0-Windows-x86_64.exe`) and follow the instructions on the screen.
-    
-   <!-- ![](User-Guide/installation-guide-images/installation-windows3.PNG)-->
     
 > *Note: The installation location is not important; however, make sure that 
 > you check the option to `Add Anaconda to my PATH environment variable` (make sure both boxes are checked). This will ensure 
@@ -49,7 +47,6 @@ You should see a response that looks like: `Python 3.6.4 :: Anaconda,Inc`. If yo
 
 ### <a name='downloading-lexos'></a> Downloading and Extracting _Lexos_
 
-<!--To download _Lexos_, enter [https://github.com/WheatonCS/Lexos/archive/v3.2.zip](https://github.com/WheatonCS/Lexos/archive/v3.2.zip) in your browser's address bar. Alternatively, go to the _Lexos_ GitHub page: [https://github.com/WheatonCS/Lexos/releases](https://github.com/WheatonCS/Lexos/releases). Look under **Lexos v3.2**, click on the link that says `Source code (zip)` under **Downloads** and save the file.-->
 To download _Lexos_, enter [https://github.com/WheatonCS/Lexos](https://github.com/WheatonCS/Lexos) in your browser's address bar.
 This will take you to the current version of Lexos:
 
@@ -90,6 +87,6 @@ Once you see the message above, you are ready to launch _Lexos_. Go to a web bro
 
 To quit _Lexos_ simply close your browser window and close the Command Prompt window running `python run.py`.
 
-*Last edited: May 23, 2018* by Jigme Sherpa
+*Last edited: August 24, 2018* by Scott Kleinman
 
 <a name='n1'></a>[1] [Anaconda](https://docs.continuum.io/anaconda/) is a free distribution of the Python programming language for large-scale data processing, predictive analytics, and scientific computing, that aims to simplify package management and deployment. As of August 2017, Anaconda includes 720+ of the most popular Python packages, including most of the packages needed for *Lexos*.
