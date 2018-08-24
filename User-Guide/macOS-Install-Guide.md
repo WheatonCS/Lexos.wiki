@@ -16,7 +16,7 @@ _Lexos_ is an integrated workflow of tools to facilitate computational text anal
 
 ### <a name='installing-anaconda'></a>Installing Python and Anaconda
 
-If you do not already have Python v3.6 installed on your computer, we recommend installing it through the free Anaconda distribution.[[1](#n1)] If you already have Python, Anaconda will run alongside your current installation. <!--**Note: If you are installing Lexos v3.2 or above from the master branch of the Lexos repository, make sure to install Python 3.x instead. The rest of the installation procedure should be the same.**-->
+If you do not already have Python v3.6 installed on your computer, we recommend installing it through the free Anaconda distribution.[[1](#n1)] If you already have Python, Anaconda will run alongside your current installation.
 
 1. Visit the Anaconda downloads page on the web: [https://www.anaconda.com/download/](https://www.anaconda.com/download/). Locate the **macOS symbol** on the screen (the apple); click on this **macOS** link to get to **Anaconda 5.2 For macOS Graphical Installer**. 
     ![](User-Guide/installation-guide-images/mac_option.png)
