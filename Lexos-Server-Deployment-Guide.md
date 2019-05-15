@@ -56,9 +56,10 @@
       ```
 - Final step and debug
     - Once you are done with all steps above run the following command to restart Apache server to apply changes
+    
     ```sudo service apache2 restart```
     - If you need to debug the server, the error log can be found at `/var/log/apache2/error.log` (Use `sudo su` to get permission to access the folder first.)
-    - You must run the 'sudo service apache2 restart' every time a change is made to configuration file code. This is what applies your changes. 
+    - You must run the `sudo service apache2 restart` every time a change is made to configuration file code. This is what applies your changes. 
 
 
 (**Note**: This deployment guide targets _**Linux**_ environment.)
