@@ -1,7 +1,7 @@
 ## Lexos Server Deployment Guide
 
 - Setup server environment.
-    - Download latest [Anaconda](https://www.anaconda.com/download/#linux); install it and make sure it is added to the path.
+    - Download latest version of [Anaconda](https://www.anaconda.com/download/#linux); install it and make sure it is added to the path.
     - Make sure [node JS](https://nodejs.org/en/) and [NPM](https://www.npmjs.com/) are installed and up to date.
     - Install apache2.  
       ```sudo apt install apache2```
@@ -18,17 +18,17 @@
       ```pip install -r requirements.txt```
     - Go to `Lexos/lexos/static` and install javascript libraries.
       ```npm install```
-    - Remain in the directory and run the following command to get the secret key.
+    - Stay in the directory and run the following command to get the secret key.
       ```head -c 24 /dev/urandom > secret_key```
     - This step is tricky and it is related to our current software structure. Go to `Lexos/lexos` directory, create a folder called `lexos` and move all other folders inside it besides `templates` and `static`.
 
 - Create a `application.wsgi` file and paste the following code into it
     ```python
     import sys
-    # Use your actual Anaconda path (Assume you have python 3.6)
-    python_path = "/your anaconda path/lib/python3.6/site-packages"
+    # Use your actual Anaconda path (assuming you have python 3.6)
+    python_path = "~/your_anaconda_path/lib/python3.6/site-packages"
     # Use your actual Lexos path
-    application_path = "/your Lexos path/Lexos/lexos"
+    application_path = "~/your_Lexos_path/Lexos/lexos"
     
     # Append important paths.
     sys.path.append(python_path)
@@ -55,10 +55,10 @@
       </VirtualHost>
       ```
 - Final step and debug
-    - Once you are done with all steps above run the following command to restart Apache server
+    - Once you are done with all steps above run the following command to restart Apache server to apply changes
     ```sudo service apache2 restart```
     - If you need to debug the server, the error log can be found at `/var/log/apache2/error.log` (Use `sudo su` to get permission to access the folder first.)
-    - You have to restart apache2 every time when you make a change to the code.
+    - You must run the 'sudo service apache2 restart' every time a change is made to configuration file code. This is what applies your changes. 
 
 
 (**Note**: This deployment guide targets _**Linux**_ environment.)
