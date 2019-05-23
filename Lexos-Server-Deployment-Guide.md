@@ -2,7 +2,8 @@
 
 - Setup server environment.
     - Download latest version of [Anaconda](https://www.anaconda.com/download/#linux); install it and make sure it is added to the path.
-    - Make sure [node JS](https://nodejs.org/en/) and [NPM](https://www.npmjs.com/) are installed and up to date.
+    - Make sure node JS and [NPM](https://www.npmjs.com/) are installed and up to date.
+        - (install node JS with the following command ```curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -```, followed by the command ```sudo apt install nodejs```
     - Install apache2.  
       ```sudo apt install apache2```
     - Install mod_wsgi library (For python 3).  
@@ -13,7 +14,7 @@
 - Setup Lexos Repo
     - Download the branch you want to deploy as a zip file and unzip it. You can put the unzipped folder anywhere you want as long as you can find it. Alternatively, if you want to sync and keep the server always consistent with newest branch, you can `git clone` the repo. But you will need to [add SSH Key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) before you do so.
     - Make sure you have the most recent pip.
-      ```sudo pip install --upgrade pip```
+      ```pip install --upgrade pip```
     - Go to Lexos directory and install Python requirements.  
       ```pip install -r requirements.txt```
     - Go to `Lexos/lexos/static` and install javascript libraries.
