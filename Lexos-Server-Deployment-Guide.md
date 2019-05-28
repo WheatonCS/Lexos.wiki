@@ -45,7 +45,7 @@
       ```
       <VirtualHost *:80>
            ServerName lexos.com
-           WSGIDaemonProcess lexos user=www-data group=www-data threads=(sentence)
+           WSGIDaemonProcess lexos user=www-data group=www-data threads=number_of_threads
            WSGIScriptAlias / /directory of your application.wsgi file/application.wsgi
 
            <Directory /directory of your lexos app/Lexos/lexos>
@@ -55,6 +55,7 @@
            </Directory>
       </VirtualHost>
       ```
+- Next, go to ```etc/apache2/``` and edit ```apache2.conf```. Go to the line that says ```<Directory /var/www/>```, and change the line ```Require all denied``` to ```Require all granted```
 - Final step and debug
     - Once you are done with all steps above run the following command to restart Apache server to apply changes
     
