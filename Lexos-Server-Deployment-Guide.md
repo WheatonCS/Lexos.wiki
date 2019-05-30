@@ -55,7 +55,7 @@
            </Directory>
       </VirtualHost>
       ```
-- Next, go to ```etc/apache2/``` and edit ```apache2.conf```. Go to the line that says ```<Directory /var/www/>```, and change the line ```Require all denied``` to ```Require all granted```
+- Next, go to ```etc/apache2/``` and edit ```apache2.conf```. Go to the line that says ```<Directory />```, and change the line ```Require all denied``` to ```Require all granted```
 - Final step and debug
     - Once you are done with all steps above run the following command to restart Apache server to apply changes
     
