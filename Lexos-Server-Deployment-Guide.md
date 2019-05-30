@@ -19,6 +19,8 @@
       ```pip install -r requirements.txt```
     - Go to `Lexos/lexos/static` and install javascript libraries.
       ```npm install```
+        - ##### NOTE 
+            - you must have git installed for this command to run successfully  ( ```sudo apt install git``` )
     - Stay in the directory and run the following command to get the secret key.
       ```head -c 24 /dev/urandom > secret_key```
     - This step is tricky and it is related to our current software structure. Go to `Lexos/lexos` directory, create a folder called `lexos` and move all other folders inside it besides `templates` and `static`.
@@ -27,9 +29,9 @@
     ```python
     import sys
     # Use your actual Anaconda path (assuming you have python 3.6)
-    python_path = "~/your_anaconda_path/lib/python3.6/site-packages"
+    python_path = "home/user/your_anaconda_path/lib/python3.6/site-packages"
     # Use your actual Lexos path
-    application_path = "~/your_Lexos_path/Lexos/lexos"
+    application_path = "home/user/your_Lexos_path/Lexos/lexos"
     
     # Append important paths.
     sys.path.append(python_path)
