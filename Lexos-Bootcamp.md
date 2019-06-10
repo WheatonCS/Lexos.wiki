@@ -7,7 +7,7 @@ This page describes how to set up Github and install PyCharm and the necessary P
 
 ## 2. Download PyCharm Professional
 1. Open terminal (ctrl-alt-t).
-2. Enter sudo snap install pycharm-professional --classic
+2. Enter ```sudo snap install pycharm-professional --classic```
 3. Create Jetbrains Student Account
    1. [Create Account](https://account.jetbrains.com/login)
    2. Create new account using your Wheaton Email
