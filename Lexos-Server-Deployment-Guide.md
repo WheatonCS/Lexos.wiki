@@ -1,7 +1,7 @@
 ## Lexos Server Deployment Guide
 
 - Setup server environment.
-    - Download whichever version of [Anaconda](https://repo.continuum.io/archive/) is compatible with current WSGI (currently found under Anaconda3-5.2.0-Linux-x86-64.sh); install it and make sure it is added to the path.
+    - Download latest version of [Anaconda](https://www.anaconda.com/distribution/#download-section); install it and make sure it is added to the path.
     - Make sure node JS and [NPM](https://www.npmjs.com/) are installed and up to date.
         - (install node JS with the following command ```curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -```, followed by the command ```sudo apt install nodejs```
     - Install apache2.  
