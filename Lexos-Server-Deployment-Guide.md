@@ -49,9 +49,9 @@ from application import app as application
 
 ### Configure Apache server
 
-    - Go to Apache configuration folder and go to sites-available
+- Go to Apache configuration folder and go to sites-available
     `cd /etc/apache2/sites-available/`
-    - Replace the content in 000-default.conf with the following code:
+- Replace the content in 000-default.conf with the following code:
 
     ```
     <VirtualHost *:80>
@@ -67,17 +67,17 @@ from application import app as application
     </VirtualHost> 
     ```
 
-    - Next, go to `etc/apache2/` and edit apache2.conf. Go to the line that says `<Directory />`, and change the line below which says `Require all denied` to `Require all granted`.
+- Next, go to `etc/apache2/` and edit apache2.conf. Go to the line that says `<Directory />`, and change the line below which says `Require all denied` to `Require all granted`.
     - Make sure you have the virtual environment activated (in your terminal it should say (env) before your user name). Run command:
 `mod_wsgi-express module-config`
 This shall return two lines similar to the following:
 
-    ```
+```
     LoadModule wsgi_module "/home/weiqi/Git/Lexos/env/lib/python3.7/site-packages/mod_wsgi/server/mod_wsgi-py37.cpython-37m-x86_64-linux-gnu.so"
     WSGIPythonHome "/home/weiqi/Git/Lexos/env"
-    ```
+```
 
-    - Paste both lines to the bottom of the apache2.conf file.
+- Paste both lines to the bottom of the apache2.conf file.
 
 - Final step and debug
 
