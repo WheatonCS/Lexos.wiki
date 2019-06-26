@@ -1,4 +1,5 @@
 ## Lexos Server Deployment Guide
+#### To Update the server with the latest branch, run [this](###setup-lexos-repo) code ONLY
 
 - Setup the server environment.
 
@@ -13,12 +14,13 @@
     - Install git.
     `sudo apt install git`
 
-- Setup Lexos Repo
-
-    Download the branch you want to deploy as a zip file and unzip it. You can put the unzipped folder anywhere you want as long as you can find it. Alternatively, if you want to sync and keep the server always consistent with newest branch, you can `git clone` the repo. But you will need to add SSH Key before you do so.
-- Go to the Lexos directory and create a virtual environment.
+### Setup Lexos Repo
+- Run this section to update to latest version if server is already configured
+    - (Don't forget to remove the old folder before downloading the new one) .wsgi and apache2.conf must be modified as necessary if application paths change.
+    - Download the branch you want to deploy as a zip file and unzip it. You can put the unzipped folder anywhere you want as long as you can find it. Alternatively, if you want to sync and keep the server always consistent with newest branch, you can `git clone` the repo. But you will need to add SSH Key before you do so.
+    - Go to the Lexos directory and create a virtual environment.
     `python -m venv env`
-- Activate the new virtual environment. (Note: once you close and reopen the terminal, you may have to reactivate the virtual environment.)
+    - Activate the new virtual environment. (Note: once you close and reopen the terminal, you may have to reactivate the virtual environment.)
     `source env/bin/activate`
     - Make sure you have the most recent pip.
     `pip install --upgrade pip`
@@ -32,7 +34,7 @@
     `head -c 24 /dev/urandom > secret_key`
     - This step is tricky and it is related to our current software structure. Go to `Lexos/lexos` directory, create a folder called lexos and move all other folders inside it besides templates and static.
 
-Create an application.wsgi file and paste the following code into it
+### Create an application.wsgi file and paste the following code into it
 
 ```python
 import sys
@@ -45,7 +47,7 @@ sys.path.insert(0, application_path)
 from application import app as application
 ```
 
-- Configure Apache server
+### Configure Apache server
 
     - Go to Apache configuration folder and go to sites-available
     `cd /etc/apache2/sites-available/`
