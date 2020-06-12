@@ -9,7 +9,7 @@
   - [[Python Tutorial]]
   - [[Python Coding Style Guide]]
   - [[Back End Developer's Guide]]
-  - [[Front End Developer's Guide]]
+  - [[The Lexos 4 Frontend]]
   - [[Javascript Library Maintenance]]
   - [[In the Margins Content Guide]]
   - [[Lexos Server Deployment Guide]]
