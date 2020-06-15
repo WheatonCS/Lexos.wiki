@@ -37,7 +37,7 @@ Lexos uses Jinja in its HTML files. The main purpose for using Jinja is to allow
 
 `visualize-template.html` is the base of many visualize pages (Word Cloud, Multicloud, Bubbleviz). It inherits from the base template. Additionally it includes D3 and JS and CSS common to visualize pages as well as a graph section with options for font, term count, color, and PNG, SVG, and fullscreen buttons.
 
-`analyze-template.html` is similarly the base of many analyze pages (Dendogram, K-Means, Consensus Tree, Similarity Query, and Top Words). It inherits from the base template. Additionally it includes Plotly and JS and CSS common to analyze pages as well as an analysis options section with sections for tokenizing, normalizing, and culling.
+`analyze-template.html` is similarly the base of many analyze pages (Dendrogram, K-Means, Consensus Tree, Similarity Query, and Top Words). It inherits from the base template. Additionally it includes Plotly and JS and CSS common to analyze pages as well as an analysis options section with sections for tokenizing, normalizing, and culling.
 
  Another use for Jinja is that it facilitates passing variables from the backend to HTML directly. One example of this is the active document count which appears at the bottom of the page. For the specifics on these features, consult the [Jinja documentation](https://jinja.palletsprojects.com/).
 
@@ -86,7 +86,7 @@ Like the HTML and CSS helpers, it is also a good idea to become familiar with th
 
 - `table.js` - Used in `content-analysis.html`, `manage.html`, `similarity-query.html`, `statistics.html`, `tokenize.html`, and `top-words.html`. Defines a table class that is used on many pages. It has sorting, pagination, download, and searching capabilities.
 
-- `tree-options.js` - Used in `consensus-tree.html` and `dendogram.html`. Contains functionality for creating a tree options popup that allows a user to select from a variety of distance and linkage methods.
+- `tree-options.js` - Used in `consensus-tree.html` and `dendrogram.html`. Contains functionality for creating a tree options popup that allows a user to select from a variety of distance and linkage methods.
 
 ### Helpers for separated out functionality used on a single page:
 
