@@ -92,7 +92,7 @@ Like the HTML and CSS helpers, it is also a good idea to become familiar with th
 
 
 ## Setting Up A Workspace
-Now you know the basics of the existing frontend codebase and the guidelines that should be followed when adding to it. This tutorial will cover a workspace based around Visual Studio Code.
+Now that you know the basics of the existing frontend codebase and the guidelines that should be followed when adding to it, it's time to set up a workspace so that you can efficiently debug and add to Lexos. This section will cover a workspace based around Visual Studio Code.
 
 ### Installation
 Download and install (Visual Studio Code)[https://code.visualstudio.com/]. You can use all of the defaults when installing. Next, download and install (Git)[https://git-scm.com/]. During installation, when prompted for the default text editor to use, choose Visual Studio Code. Otherwise, the defaults are fine.
