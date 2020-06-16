@@ -105,7 +105,7 @@ Lexos has many dependencies on other packages and libraries. These are not inclu
 
 First, we will install the Python dependencies. To access Anaconda and the Python dependencies, use the special Anaconda Prompt that was installed. Launch the Anaconda Prompt, navigate the the Lexos directory, and run `pip install -r requirements.txt` to install the Python dependencies.
 
-Node on the other hand can be used on the terminal of your choice, so after you have installed the Python dependencies, launch a terminal and navigate to the Lexos directory. Then go to the `lexos/frontend` folder where `package.json` is located. There, run `npm install` to install the JS dependencies.
+Node on the other hand can be used on the terminal of your choice, so after you have installed the Python dependencies, launch a terminal and navigate to the Lexos directory. Then go to the `lexos/frontend` folder where `package.json` is located. There, run `npm install` to install the JS dependencies. Note that if the dependencies change in the branch you are working in, you may need to re-run `npm install`.
 
 ### Linting
 Linting is a way to enforce a common code style. Lexos uses ESLint for linting JS code and Flake8 for linting Python code. When you push a commit to the Lexos repository your code will be linted. If your code does not pass the linting tests, it will fail validation, so try to make sure your code has no linting errors before committing. VS Code has a wide range of extensions that you can use to make development easier, including ones that integrate ESLint and Flake8 into VS Code so that you can easily make sure your code passes validation.
