@@ -16,7 +16,7 @@ This guide gives Lexos coders the correct coding conventions to use when adding 
     - [Keep your functions short](#keep-your-functions-short)
     - [Keep your functions flat](#keep-your-functions-flat)
 - [Use Keyword Parameters](#use-keyword-parameters)
-- [Make Sure PyCharm is Happy with Your Code](#make-sure-pycharm-is-happy-with-your-code)
+- [Make Sure Your Editor is Happy with Your Code](#make-sure-editor-is-happy-with-your-code)
 - [Avoid Mutating Your Variable](#avoid-mutating-your-variable)
     - [List comprehension helps you a great deal.](#list-comprehension-helps-you-a-great-deal)
     - [When you want to mutate your variable, you can probably give it a new variable name](#when-you-want-to-mutate-your-variable-you-can-probably-give-it-a-new-variable-name)
@@ -69,7 +69,7 @@ Here are some of the basic coding conventions from PEP8:
 * Individual Lines:
   - The max line length should be 79 characters.
   - Want to see how to wrap your long lines? [Click here!](https://www.python.org/dev/peps/pep-0008/#indentation)
-  - PyCharm will guide you to indenting correctly when you insert a line break in the middle of a line
+  - Your editor's will guide you to indenting correctly when you insert a line break in the middle of a line
   
 
 ## Variable Naming
@@ -151,7 +151,7 @@ _**This standard needs to be satisfied in order for your code to be merged into 
 
 ### Comment syntax
 
-Comment syntax follows the default PyCharm comment syntax.
+Comment syntax follows the [Sphinx-style docstrings](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html) (inherited from PyCharm as the standard development editor for Lexos). Follow the link and scroll to the end for instructions for implementing Sphinx-style docstrings in VS Code.
 
 YES :+1::
 ```python
@@ -262,9 +262,9 @@ NO :-1::
 sin_of_x = sin(value=x)
 ```
 
-## Make Sure PyCharm is Happy with Your Code
+## Make Sure Your Editor is Happy with Your Code
 
-In other words, make sure to follow basic Python coding conventions. When you are done with your code, PyCharm should not give you any **errors or warnings**. (No squiqqly lines will appear in your code.)
+In other words, make sure to follow basic Python coding conventions. When you are done with your code, your editor's linter should not give you any **errors or warnings**. (No squiqqly lines will appear in your code.)
 
 YES :+1::
 ```python
@@ -273,7 +273,7 @@ if some_variable is True:
 else:
     other_variable = True
 
-print(other_variable)  # PyCharm is happy with your cod
+print(other_variable)  # The linter is happy with your cod
 ```
 
 NO :-1::
@@ -281,7 +281,7 @@ NO :-1::
 if some_variable is True:
     other_variable = False
 
-print(other_variable)  # PyCharm will give you an warning here
+print(other_variable)  # The linter will give you an warning here
 ```
 
 ## Avoid Mutating Your Variable
