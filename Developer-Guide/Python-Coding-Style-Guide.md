@@ -16,7 +16,7 @@ This guide gives Lexos coders the correct coding conventions to use when adding 
     - [Keep your functions short](#keep-your-functions-short)
     - [Keep your functions flat](#keep-your-functions-flat)
 - [Use Keyword Parameters](#use-keyword-parameters)
-- [Make Sure Your Editor is Happy with Your Code](#make-sure-editor-is-happy-with-your-code)
+- [Make Sure Your Editor is Happy with Your Code](#make-sure-your-editor-is-happy-with-your-code)
 - [Avoid Mutating Your Variable](#avoid-mutating-your-variable)
     - [List comprehension helps you a great deal.](#list-comprehension-helps-you-a-great-deal)
     - [When you want to mutate your variable, you can probably give it a new variable name](#when-you-want-to-mutate-your-variable-you-can-probably-give-it-a-new-variable-name)
