@@ -89,7 +89,7 @@ Python 3.6.4 :: Anaconda, Inc.
 ```
 2. Install Javascript library:
 ```console
-> cd lexos/static
+> cd lexos/frontend
 > npm install
 ```
 
