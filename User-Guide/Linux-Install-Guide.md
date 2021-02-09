@@ -12,15 +12,15 @@
 
 ### <a name='about-lexos'></a> About _Lexos_
 
-_Lexos_ is an integrated workflow of tools to facilitate computational text analysis, presented in a web-based interface. Lexos is written primarily in Python 3.6.4 using the [*Flask*](http://flask.pocoo.org/) microframework, based on Werkzeug and Jinja 2. A heavy dose of Javascript and CSS is included on the front-end. We increasingly incorporate the wiz from [*D3.js*](http://d3js.org/) in our visualizations and the power in the [*scikit-learn*](http://scikit-learn.org/stable/) modules for text and statistical processing.
+_Lexos_ is an integrated workflow of tools to facilitate computational text analysis, presented in a web-based interface. Lexos is written primarily in Python 3.8 using the [*Flask*](http://flask.pocoo.org/) microframework, based on Werkzeug and Jinja 2. A heavy dose of Javascript and CSS is included on the front-end. We increasingly incorporate the wiz from [*D3.js*](http://d3js.org/) in our visualizations and the power in the [*scikit-learn*](http://scikit-learn.org/stable/) modules for text and statistical processing.
 
 ### <a name='installing-anaconda'></a>Installing Python and Anaconda
 
-If you do not already have Python v3.6 installed on your computer, we recommend installing it through the free Anaconda distribution.[[1](#n1)] If you already have Python, Anaconda will run alongside your current installation
+If you do not already have Python v3.8 installed on your computer, we recommend installing it through the free Anaconda distribution.[[1](#n1)] If you already have Python, Anaconda will run alongside your current installation
 
-1. Visit the Anaconda downloads page on the web: [https://www.anaconda.com/download/](https://www.anaconda.com/download/). Locate the **Linux symbol** on the screen (the penguin); click on this **Linux** link to get to **Anaconda 5.1 For Linux Installer**.
+1. Visit the Anaconda downloads page on the web: [https://www.anaconda.com/download/](https://www.anaconda.com/download/). Locate the **Linux symbol** on the screen (the penguin); click on this **Linux** link to get to **Anaconda For Linux Installer**.
    ![](User-Guide/installation-guide-images/linux_option.png)
-2. Download the **Python 3.6 version 64-Bit (x86) Installer** by clicking on the green Download button.
+2. Download the **Python 3.8 version 64-Bit (x86) Installer** by clicking on the green Download button.
    ![](User-Guide/installation-guide-images/linux_python.png)
 3. After locating the install script (e.g., in `Downloads/` by typing `cd Downloads` in a terminal), run the (bash) shell installer by typing the following into your terminal:
 
@@ -37,7 +37,7 @@ You should now verify that we have installed it correctly. To do this, follow th
 1. Open an entirely new terminal window. This is important to ensure that your `$PATH` includes Anaconda.
 2. Type `python -V` (capital V) and hit the `Enter` key.
 
-You should see a response that looks like: `Python 3.6.4 :: Anaconda, Inc.`. If you do not 
+You should see a response that looks like: `Python 3.8 :: Anaconda, Inc.`. If you do not 
 see `:: Anaconda, Inc.` then you did open a new terminal window or you did not update your PATH 
 variable during the Anaconda installation. We recommend that you uninstall Anaconda and try to install it again, following the 
 instructions above. To uninstall Anaconda, type `rm -rf ~/anaconda3`, replacing `anaconda3-5.2.0` with the 
