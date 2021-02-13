@@ -68,7 +68,7 @@ Type `pip install -r requirements.txt` and hit the `Enter` key. This is a one ti
 
 **Note:** The Lexos Bootstrap Consensus Tree tool is still in Beta. If run encounter an error installing `biopython` or `scikit-bio`, download the version of _Lexos_ without this tool and try again.
 
-Now navigate to the `static` folder by typing `cd Desktop/Lexos/lexos/frontend` and hit the `Enter` key. Type `npm install` and hit `Enter` key. If you do not have `npm` installed follow the instructions [here](https://www.npmjs.com/get-npm) (you may need to restart your computer after installation). This will install the final requirement to run _Lexos_.
+Now navigate to the `frontend` folder by typing `cd Desktop/Lexos/lexos/frontend` and hit the `Enter` key. Type `npm install` and hit `Enter` key. If you do not have `npm` installed follow the instructions [here](https://www.npmjs.com/get-npm) (you may need to restart your computer after installation). This will install the final requirement to run _Lexos_.
 
 Type `python run.py` and hit the `Enter` key. This will start _Lexos_. It may take a minute to see a response the first time you run the command because Python has to reconfigure some of the project files for your computer. But shortly after you should see the following:
 
@@ -89,6 +89,6 @@ Once you see the message above, you are ready to launch _Lexos_. Go to a web bro
 
 To quit _Lexos_ simply close your browser window and close the terminal window running `python run.py`.
 
-_Last edited: August 24, 2018_ by Scott Kleinman  
+_Last edited: February 13, 2021_ by Caleb Braddick  
 
 <a name='n1'></a>[1] [Anaconda](https://docs.continuum.io/anaconda/) is a free distribution of the Python programming language for large-scale data processing, predictive analytics, and scientific computing, that aims to simplify package management and deployment. As of August 2017, Anaconda includes 720+ of the most popular Python packages, including most of the packages needed for _Lexos_.
