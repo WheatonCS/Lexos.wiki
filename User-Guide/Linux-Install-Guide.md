@@ -35,10 +35,10 @@ Follow the instructions on the screen ensuring that you type in `yes` when the t
 You should now verify that we have installed it correctly. To do this, follow the instructions below:
 
 1. Open an entirely new terminal window. This is important to ensure that your `$PATH` includes Anaconda.
-2. Type `python -V` (capital V) and hit the `Enter` key.
+2. Type `echo $PATH`and hit the `Enter` key.
 
-You should see a response that looks like: `Python 3.8 :: Anaconda, Inc.`. If you do not 
-see `:: Anaconda, Inc.` then you did open a new terminal window or you did not update your PATH 
+You should see a response that lists a number of file paths to various folders and executables in yout system. If you do not 
+see `anaconda3/bin/python` somewhere in this list (likely at the beginning), then you did not open a new terminal window or you did not update your PATH 
 variable during the Anaconda installation. We recommend that you uninstall Anaconda and try to install it again, following the 
 instructions above. To uninstall Anaconda, type `rm -rf ~/anaconda3`, replacing `anaconda3-5.2.0` with the 
 name of the Anaconda directory, if it is different. Hit the `Enter` key. 
@@ -89,6 +89,6 @@ Once you see the message above, you are ready to launch _Lexos_. Go to a web bro
 
 To quit _Lexos_ simply close your browser window and close the terminal window running `python run.py`.
 
-_Last edited: February 13, 2021_ by Caleb Braddick  
+_Last edited: February 14, 2021_ by Caleb Braddick  
 
 <a name='n1'></a>[1] [Anaconda](https://docs.continuum.io/anaconda/) is a free distribution of the Python programming language for large-scale data processing, predictive analytics, and scientific computing, that aims to simplify package management and deployment. As of August 2017, Anaconda includes 720+ of the most popular Python packages, including most of the packages needed for _Lexos_.
