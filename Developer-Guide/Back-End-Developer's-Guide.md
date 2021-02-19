@@ -88,14 +88,14 @@ In Lexos 2, most Lexos tools required the user to submit the form, which sent th
 
 ## Structure of the Flask App
 
-The main `Lexos` folder contains a file (currently called `lexos_core.py`, but that will likely change) that runs the app with the command `python lexos_core.py`. All other files for the app are in the `lexos` folder. This contains the file `application.py`, which sets up the application environment. It also contain the `config.cfg`, which is used to set configuration settings such as [`LOCAL_MODE`](https://github.com/WheatonCS/Lexos/wiki/Front-End-Developers-Guide#using-local-mode). The `lexos` folder contains the following subfolders:
+The main `Lexos` folder contains a file (currently called `run.py`, but that may change) that runs the app with the command `python run.py`. All other files for the app are in the `lexos` folder. This contains the file `application.py`, which sets up the application environment. It also contain the `config.cfg`, which is used to set configuration settings such as [`LOCAL_MODE`](https://github.com/WheatonCS/Lexos/wiki/Front-End-Developers-Guide#using-local-mode). The `lexos` folder contains the following subfolders:
 
 - `/helpers`: Contains Lexos constants and small general functions
-- `/interfaces`: Contains the main Python code for each of the Lexos tools
+- `/views`: Contains the main Python code for each of the Lexos tools
 - `/managers`: Contains Python code for the large data management features
 - `/processors`: Contains modular logic for each of the Lexos tools
 - `/resources`: Contains files used to create rule sets for Scrubber
-- `/static`: Contains CSS, Javascript, and fonts
+- `/frontend`: Contains CSS, Javascript, and fonts
 - `/templates`: Contains the HTML template files for displaying each of the Lexos tools
 
 Lexos uses [Flask Blueprints](http://flask.pocoo.org/docs/0.12/blueprints/) to modularise its funcitons. Blueprints are implemented by importing the interface in `application.py` as follows:
