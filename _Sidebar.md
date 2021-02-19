@@ -19,3 +19,5 @@
   - [[Ribbon Diagrams and Document Location Mapping]]
   - [[UI Development Priorities]]
 * Archives
+  * Spring 2021 Edits
+    
