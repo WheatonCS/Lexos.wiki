@@ -20,6 +20,8 @@
   - [[UI Development Priorities]]
 <details closed>
 <summary> Archives </summary>
-* Spring 2021 Edits
-    - [[Back End Developers Guide (Pre 2021)]]
+<ul>
+<li> Spring 2021 Edits
+    - [[Back End Developers Guide (Pre 2021)]] </li>
+</ul>
 </details>
