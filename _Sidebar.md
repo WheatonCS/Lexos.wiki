@@ -18,9 +18,8 @@
   - [[Ribbon Diagram]]
   - [[Ribbon Diagrams and Document Location Mapping]]
   - [[UI Development Priorities]]
-<details open>
+<details closed>
 <summary> Archives </summary>
-  <br>
   * Spring 2021 Edits
     - [[Back End Developers Guide (Pre 2021)]]
 </details>
