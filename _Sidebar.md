@@ -48,14 +48,13 @@
   - [[Ribbon Diagrams and Document Location Mapping]]
   - [[UI Development Priorities]]
 </details></li>
+
 <li><details close>
 <summary>2021_02_22</summary>
 
 </details></li>
-
-
 <!-- Post New Sections Above -->
-</li></ul>
+</ul>
 </details>
 
 
