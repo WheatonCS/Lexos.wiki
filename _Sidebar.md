@@ -22,7 +22,7 @@
 <details close>
 <summary> Archives </summary>
 <ul>
-<li> [[Archiving Guide]]
+<li> [[Archiving Guide]]</li>
 
 <li>
 
