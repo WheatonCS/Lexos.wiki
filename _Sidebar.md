@@ -19,10 +19,9 @@
   - [[Ribbon Diagrams and Document Location Mapping]]
   - [[UI Development Priorities]]
 <br>
-<ul style="list-style-type: none"><li>
 <details close>
 <summary> Archives </summary>
-<ul style="list-style-type: none"><li>
+<ul><li>
 
 <!--  -->
 <details close>
@@ -55,13 +54,11 @@
   <li>[[UI Development Priorities]]</li>
 </ul>
 </details>
-
 </li></ul>
 </details>
 <!-- -->
 
 </li></ul>
 </details>
-</li></ul>
 
 [[Back End Developers Guide (Pre 2021)]]
