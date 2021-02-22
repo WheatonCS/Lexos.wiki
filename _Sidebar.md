@@ -24,9 +24,7 @@
 <summary> Archives </summary>
 <ul>
 <li> [[Archiving Guide]]</li>
-<li>
-
-<details close>
+<li><details close>
 <summary>2021_02_21</summary>
 
 * User's Guide
@@ -49,12 +47,11 @@
   - [[Ribbon Diagram]]
   - [[Ribbon Diagrams and Document Location Mapping]]
   - [[UI Development Priorities]]
-</details>
-
-<details close>
+</details></li>
+<li><details close>
 <summary>2021_02_22</summary>
 
-</details>
+</details></li>
 
 
 <!-- Post New Sections Above -->
