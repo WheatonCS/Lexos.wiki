@@ -49,12 +49,6 @@
   - [[UI Development Priorities]]
 </details></li>
 
-<li><details close>
-<summary>2021_02_22</summary>
-
-</details></li>
-
-
 <!-- Post New Sections Above -->
 </ul>
 </details>
