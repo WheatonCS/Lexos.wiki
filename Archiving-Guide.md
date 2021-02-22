@@ -56,8 +56,10 @@ When you're ready to start editing documentation, find the current version of th
 <br>
 Add -YYYY_MM_DD to the end of the file, it should look like: `Windows Install Guide-2021_02_22`.
 <br><br>
-Update this name change in the Archive section you just made, and create a new page with the same name.
+Update this name change in the Archive section you just made, and create a new page with original name.
 <br>
+For this example we would add a new page called `Windows Install Guide`
+<br><br>
 If you have done this correctly, your archive should look like this:
 <ul>
 <li><details close>
