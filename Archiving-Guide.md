@@ -49,6 +49,24 @@ This should create another section like this:
 
 NOTE: There should be a newline between `<summary>YYYY_MM_DD</summary>` and the start of the wiki code.
 <br>
-Also make sure to replace YYYY_MM_DD with the current date
+Also make sure to replace YYYY_MM_DD with the current date.
 
 ### Editing the documentation
+When you're ready to start editing documentation, find the current version of the file.
+<br>
+Add -YYYY_MM_DD to the end of the file, it should look like: `Windows Install Guide-2021_02_22`.
+<br><br>
+Update this name change in the Archive section you just made, and create a new page with the same name.
+<br>
+If you have done this correctly, your archive should look like this:
+<ul>
+<li><details close>
+<summary>YYYY_MM_DD</summary>
+
+* User's Guide
+  - [[Windows Install Guide-2021_02_22]]
+  - [[macOS Install Guide]]
+  - etc
+</details></li>
+</ul>
+And the current version listed on the sidebar should be your edited version.
