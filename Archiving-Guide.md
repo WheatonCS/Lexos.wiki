@@ -2,7 +2,7 @@
 
 For groups working on Lexos, before editing documentation, you first want to archive the current Lexos Wiki.
 
-### Creating a new new section under Archiving
+### Creating a new new section under Archives
 
 Click the edit sidebar icon, and scroll to the bottom of the code where you should see:
 `<!-- Post New Sections Above -->`
