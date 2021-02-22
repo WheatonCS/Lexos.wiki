@@ -63,7 +63,7 @@ For this example we would add a new page called `Windows Install Guide`
 If you have done this correctly, your archive should look like this:
 <ul>
 <li><details close>
-<summary>YYYY_MM_DD</summary>
+<summary>2021_02_22</summary>
 
 * User's Guide
   - [[Windows Install Guide-2021_02_22]]
