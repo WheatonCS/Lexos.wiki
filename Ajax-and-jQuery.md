@@ -40,6 +40,7 @@ This example is of sending a string of words for processing to the server using 
     type: 'POST',
     url: 'bubbleviz/get-word-counts',
     contentType: 'application/JSON',
+
     data: JSON.stringify({maximum_top_words: $('#term-count-input').val()})
   })`
 
