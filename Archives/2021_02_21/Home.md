@@ -7,5 +7,3 @@
   * For [Linux](https://github.com/WheatonCS/Lexos/wiki/Linux-Install-Guide)
 2. Here are the directions to help you set up your developer environment.
   * Head over to the [Lexos Bootcamp](https://github.com/WheatonCS/Lexos/wiki/Lexos-Bootcamp) page to get started
-  <br>
-  WOOOHOOO THIS IS A TEST
