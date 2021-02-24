@@ -24,7 +24,7 @@
 <details close>
 <summary> Archives </summary>
 <ul>
-<li> [[TheArchives\2021_02_21Archiving Guide]]</li>
+<li> [[Archiving Guide]]</li>
 <li><details close>
 <summary>2021_02_21</summary>
 
