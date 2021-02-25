@@ -29,7 +29,7 @@
 <summary>2021_02_21</summary>
 
 * User's Guide
-  - [[Windows Install Guide -2021]]
+  - [[Windows Install Guide - copy 2021]]
   - [[macOS Install Guide]]
   - [[Linux Install Guide]]
 * Developer's Guide
