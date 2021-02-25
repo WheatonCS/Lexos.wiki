@@ -1,0 +1,92 @@
+# Windows Manual Installation Guide
+
+#### (for current development Master branch)
+
+## Overview:
+
+1. [About *Lexos*](#about-lexos)
+2. [Installing Python and Anaconda](#installing-anaconda) <!--3. [Installing Additional Packages](#installing-packages)-->
+3. [Downloading and Extracting _Lexos_](#downloading-lexos)
+4. [Starting and Launching _Lexos_](#starting-lexos)
+5. [Quitting Lexos](#quitting-lexos)
+
+### <a name='about-lexos'></a> About _Lexos_
+
+_Lexos_ is an integrated workflow of tools to facilitate computational text analysis, presented in a web-based interface. Lexos is written primarily in Python 3.6 using the [*Flask*](http://flask.pocoo.org/) microframework, based on Werkzeug and Jinja 2. A heavy dose of Javascript and CSS is included on the front-end. We increasingly incorporate the wiz from [*D3.js*](http://d3js.org/) in our visualizations and the power in the [*scikit-learn*](http://scikit-learn.org/stable/) modules for text and statistical processing.
+
+### <a name='installing-anaconda'></a>Installing Python and Anaconda
+
+If you do not already have Python v3.6 installed on your computer, we recommend installing it through the free Anaconda distribution.[[1](#n1)] If you already have Python, Anaconda will run alongside your current installation.
+
+1. Visit the Anaconda downloads page on the web: [https://www.anaconda.com/download/](https://www.anaconda.com/download/). Locate the **Windows symbol** on the screen (the window); click on this **Windows** link to get to **Anaconda 5.2 For Windows Graphical Installer**.
+     ![](User-Guide/installation-guide-images/windows_option.png)
+2. Download the **Python 3.6 version 64-Bit** by clicking on the green Download button. 
+     ![](User-Guide/installation-guide-images/windows_python.png)
+> If you have an older computer, you may have to use the Windows 32-bit version, in which case, you should click the smaller link below. If you are unsure whether your computer is running a 32-bit or a 64-bit version of Windows, follow the instructions at [https://support.microsoft.com/en-us/kb/827218](https://support.microsoft.com/en-us/kb/827218).
+
+3. Double-click the installer application icon (it will be called something like `Anaconda3-5.2.0-Windows-x86_64.exe`) and follow the instructions on the screen.
+    
+> *Note: The installation location is not important; however, make sure that 
+> you check the option to `Add Anaconda to my PATH environment variable` (make sure both boxes are checked). This will ensure 
+> that Windows knows that you want to use the Anaconda distribution of Python 
+> when you launch _Lexos_. This is especially important if you already have a 
+> different version of Python installed.*
+    
+
+     
+When the process is complete, select **Finish** to finish the installation of Anaconda.
+
+You should now verify that we have installed it correctly. To do this, follow the instructions below:
+
+1. Open a Windows Anaconda Prompt. If you are unfamiliar with how to access the Anaconda Prompt, hit [WindowsKey] + [S] to bring up the search box and type `Anaconda Prompt` into the text field. Then hit the `Enter` key. A black Anaconda Prompt window should appear.
+2. Type `python -V` (capital V) and hit the `Enter` key.
+
+You should see a response that looks like: `Python 3.6.4 :: Anaconda,Inc`. If you do not see `:: Anaconda,Inc` then you did not update your PATH variable during the Anaconda installation. We recommend that you uninstall Anaconda and try to install it again, following the instructions above. To uninstall Anaconda, go to your computer's Control Panel, choose `Add or Remove Programs` or `Uninstall a program` and then select `Python 3.6 (Anaconda)`.
+
+>Note: If any odd errors occur ensure your Command Prompt is displaying something like `C:\Users\YOUR_NAME>` as your location, otherwise exit and open a new Windows Anaconda Prompt.
+
+### <a name='downloading-lexos'></a> Downloading and Extracting _Lexos_
+
+To download _Lexos_, enter [https://github.com/WheatonCS/Lexos](https://github.com/WheatonCS/Lexos) in your browser's address bar.
+This will take you to the current version of Lexos:
+
+![](User-Guide/installation-guide-images/download.png)
+
+Under the clone or download, download the zip file.
+
+Once the _Lexos_ zip archive has downloaded, right-click on the icon and click on **Show in Folder** to get to the file location. Right-click on the file icon and select **Extract All...**. Choose where you would like to install _Lexos_. If you wish, you may change the name of the extracted folder from `Lexos-master` to `Lexos`. In the instructions below, we will assume that you did this and that you extracted the `Lexos` folder to the Desktop.
+
+### <a name='starting-lexos'></a> Starting and Launching _Lexos_
+
+Return to the Anaconda Prompt window or open a new one by typing `[WindowsKey] + [S]` to bring up the search box, and then type `Anaconda Prompt`. In most cases, the Anaconda Prompt window will open in your computer's user account directory. It will show your location by displaying something like `C:\Users\YOUR_NAME>`. If the Anaconda prompt says something else, you may need to navigate to this folder. For help with navigation in the Windows Command Prompt, check out this article by Wikihow: [http://www.wikihow.com/Change-Directories-in-Command-Prompt](http://www.wikihow.com/Change-Directories-in-Command-Prompt) (skip to Part 2: Changing the Directory).
+
+Now navigate to the `Lexos` folder by typing `cd Desktop\Lexos` and hit the `Enter` key. If you encounter an error, make sure that you are starting in your user account folder, that the Lexos folder is on the Desktop, and that it is called `Lexos`. The Anaconda Prompt should now display `C:\Users\YOUR_NAME\Desktop\Lexos>`. If not, close this Anaconda Prompt window and open a new one.
+
+**Important:** The Lexos Bootstrap Consensus Tree tool uses the Python sckit-bio package, which requires Microsoft Visual C++. If you downloaded the version with Lexos Bootstrap Consensus Tree tool, please follow the instructions [here](https://github.com/WheatonCS/Lexos/wiki/How-to-Install-scikit-bio-on-Windows) for installing Visual C++ and `scikit-bio` before proceeding. If you wish to use _Lexos_ without Bootstrap Consensus Trees, make sure that you have downloaded that version of _Lexos_. You can then continue to the next step.
+
+Type `pip install -r requirements.txt` and hit the `Enter` key. This is a one time requirement to update the additional packages needed to run _Lexos_. When the update is completed you should see a message on your terminal window.
+
+Now navigate to the `static` folder by typing `cd Desktop/Lexos/lexos/static` and hit the `Enter` key. Type `npm install` and hit `Enter` key. If you do not have `npm` installed follow the instructions [here](https://www.npmjs.com/get-npm) (you may need to restart your computer after installation). This will install the final requirement to run _Lexos_.
+
+Type `python run.py` and hit the `Enter` key. This will start _Lexos_. It may take a minute to see a response the first time you run the command because Python has to reconfigure some of the project files for your computer. But shortly after you should see the following:
+
+```
+Restarting with stat
+Debugger is active!
+Debugger PIN: 236-087-009
+Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+```
+
+**Important:** Keep the `python run.py` command running while you use _Lexos_. You may minimize the Command Prompt window, **but do not close it**.
+
+Once you see the message above, you are ready to launch _Lexos_. Go to a web browser and enter `localhost:5000` in the address bar. We recommend using either Firefox or Chrome (other browsers are not supported and may not work with _Lexos_). You will soon see the _Lexos_ upload page. For information about using _Lexos_, click the "Gear" icon at the top right of the screen.
+
+**Note:** Because your computer is acting as both the web server and the user of _Lexos_, you may need to hit the **Reset** button in the top right corner of the **Upload** page to make sure files from any previous sessions are purged.
+
+### <a name='quitting-lexos'></a> Quitting _Lexos_
+
+To quit _Lexos_ simply close your browser window and close the Command Prompt window running `python run.py`.
+
+*Last edited: August 24, 2018* by Scott Kleinman
+
+<a name='n1'></a>[1] [Anaconda](https://docs.continuum.io/anaconda/) is a free distribution of the Python programming language for large-scale data processing, predictive analytics, and scientific computing, that aims to simplify package management and deployment. As of August 2017, Anaconda includes 720+ of the most popular Python packages, including most of the packages needed for *Lexos*.
