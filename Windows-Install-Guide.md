@@ -16,7 +16,8 @@ _Lexos_ is an integrated workflow of tools to facilitate computational text anal
 
 ### <a name='installing-anaconda'></a>Installing Python and Anaconda
 
-If you do not already have Python v3.6 installed on your computer, we recommend installing it through the free Anaconda distribution.[[1](#n1)] If you already have Python, Anaconda will run alongside your current installation.
+We will be using the most recent version of Python from the Anaconda distribution, currently that is Python 3.8.5.<br>
+If you do not already have Python v3.8.5 installed on your computer, we recommend installing it through the free Anaconda distribution.[[1](#n1)] If you already have Python, Anaconda will run alongside your current installation.
 
 1. Visit the Anaconda downloads page on the web: [https://www.anaconda.com/download/](https://www.anaconda.com/download/). Locate the **Windows symbol** on the screen (the window); click on this **Windows** link to get to **Anaconda 5.2 For Windows Graphical Installer**.
      ![](User-Guide/installation-guide-images/windows_option.png)
@@ -26,7 +27,7 @@ If you do not already have Python v3.6 installed on your computer, we recommend 
 
 3. Double-click the installer application icon (it will be called something like `Anaconda3-5.2.0-Windows-x86_64.exe`) and follow the instructions on the screen.
     
-> *Note: The installation location is not important; however, make sure that 
+> *Note: The installation location is not important; however, if you want to set Anaconda as your default Python version
 > you check the option to `Add Anaconda to my PATH environment variable` (make sure both boxes are checked). This will ensure 
 > that Windows knows that you want to use the Anaconda distribution of Python 
 > when you launch _Lexos_. This is especially important if you already have a 
@@ -41,7 +42,10 @@ You should now verify that we have installed it correctly. To do this, follow th
 1. Open a Windows Anaconda Prompt. If you are unfamiliar with how to access the Anaconda Prompt, hit [WindowsKey] + [S] to bring up the search box and type `Anaconda Prompt` into the text field. Then hit the `Enter` key. A black Anaconda Prompt window should appear.
 2. Type `python -V` (capital V) and hit the `Enter` key.
 
-You should see a response that looks like: `Python 3.6.4 :: Anaconda,Inc`. If you do not see `:: Anaconda,Inc` then you did not update your PATH variable during the Anaconda installation. We recommend that you uninstall Anaconda and try to install it again, following the instructions above. To uninstall Anaconda, go to your computer's Control Panel, choose `Add or Remove Programs` or `Uninstall a program` and then select `Python 3.6 (Anaconda)`.
+You should see a response that looks like: `Python 3.8.5`.
+
+If you want to set Anaconda as your default Python version, open up a windows terminal and repeat step 2.<br>
+You should see a response that looks like: `Python 3.8.5 :: Anaconda,Inc`. If you do not see `:: Anaconda,Inc` then you did not update your PATH variable during the Anaconda installation. We recommend that you uninstall Anaconda and try to install it again, following the instructions above. To uninstall Anaconda, go to your computer's Control Panel, choose `Add or Remove Programs` or `Uninstall a program` and then select `Python 3.8 (Anaconda)`.
 
 >Note: If any odd errors occur ensure your Command Prompt is displaying something like `C:\Users\YOUR_NAME>` as your location, otherwise exit and open a new Windows Anaconda Prompt.
 
