@@ -60,9 +60,13 @@ Now navigate to the `Lexos` folder by typing `cd Desktop/Lexos` and hit the `Ent
 
 Type `pip install -r requirements.txt` and hit the `Enter` key. This is a one time requirement to update the additional packages needed to run _Lexos_. When the update is completed you should see a message on your terminal window.
 
-**Note:** The Lexos Bootstrap Consensus Tree tool is still in Beta. If run encounter an error installing `biopython` or `scikit-bio`, download the version of _Lexos_ without this tool and try again.
+Now navigate to the `static` folder by typing `cd Desktop/Lexos/lexos/frontend` and hit the `Enter` key. Type `npm install` and hit `Enter` key. If you do not have `npm` installed follow the instructions [here](https://www.npmjs.com/get-npm) (you may need to restart your computer after installation).
+Before _Lexos_ is ready to run you need to install the following libraries using conda:
+1. Install biopython: `conda install -c anaconda biopython`
+2. Install colorlover: `conda install -c conda-forge colorlover`
+3. Install natsort: `conda install -c anaconda natsort`
 
-Now navigate to the `static` folder by typing `cd Desktop/Lexos/lexos/static` and hit the `Enter` key. Type `npm install` and hit `Enter` key. If you do not have `npm` installed follow the instructions [here](https://www.npmjs.com/get-npm) (you may need to restart your computer after installation). This will install the final requirement to run _Lexos_.
+This will install the final requirement to run _Lexos_.
 
 Type `python run.py` and hit the `Enter` key. This will start _Lexos_. It may take a minute to see a response the first time you run the command because Python has to reconfigure some of the project files for your computer. But shortly after you should see the following:
 
