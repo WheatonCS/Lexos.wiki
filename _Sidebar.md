@@ -15,7 +15,7 @@
   - [[Lexos Server Deployment Guide]]
   - [[How to Install scikit-bio on Windows]]
   - [[Ajax and jQuery]]
-  - [[Archiving Guide]]
+  - [[Wiki Archiving Guide]]
 * Proposals
   - [[Ribbon Diagram]]
   - [[Ribbon Diagrams and Document Location Mapping]]
