@@ -2,73 +2,22 @@
 
 For groups working on Lexos, before editing documentation, you first want to archive the current Lexos Wiki.
 
-### Creating a new new section under Archives
+### Cloning the Wiki
 
-Click the edit sidebar icon, and scroll to the bottom of the code where you should see:
-`<!-- Post New Sections Above -->`
-<br>Copy this code:
-```Markdown
-<li><details close>
-<summary>YYYY_MM_DD</summary>
+You will want to clone the wiki to your local machine. 
 
-<!-- here -->
-</details></li>
-```
-And paste it above that line.
-<br>
-Where you see the `<!-- here -->` comment, paste the entire wiki up until the Archiving section.
+Open up git bash and change directories to a folder you want to store the Lexos wiki temporarily.
 
-This should create another section like this:
-<ul>
-<li><details close>
-<summary>YYYY_MM_DD</summary>
+Then you will want to use the command ```git clone https://github.com/WheatonCS/Lexos.wiki.git``` to clone the wiki to your current working directory.
 
-* User's Guide
-  - [[Windows Install Guide]]
-  - [[macOS Install Guide]]
-  - [[Linux Install Guide]]
-* Developer's Guide
-  - [[Lexos Bootcamp]]
-  - [[Git Basic]]
-  - [[Git on Pycharm]]
-  - [[Python Tutorial]]
-  - [[Python Coding Style Guide]]
-  - [[Back End Developer's Guide]]
-  - [[The Lexos 4 Frontend]]
-  - [[Javascript Library Maintenance]]
-  - [[In the Margins Content Guide]]
-  - [[Lexos Server Deployment Guide]]
-  - [[How to Install scikit-bio on Windows]]
-* Proposals
-  - [[Ribbon Diagram]]
-  - [[Ribbon Diagrams and Document Location Mapping]]
-  - [[UI Development Priorities]]
-<!-- here -->
-</details></li>
-</ul>
+### Archiving
 
-NOTE: There should be a newline between `<summary>YYYY_MM_DD</summary>` and the start of the wiki code.
-<br>
-Also make sure to replace YYYY_MM_DD with the current date.
+Open the lexos.wiki folder on your machine, you will want to create a zip of all of the markdown files.
 
-### Editing the documentation
-When you're ready to start editing documentation, find the current version of the file.
-<br>
-Add -YYYY_MM_DD to the end of the file, it should look like: `Windows Install Guide-2021_02_22`.
-<br><br>
-Update this name change in the Archive section you just made, and create a new page with original name.
-<br>
-For this example we would add a new page called `Windows Install Guide`
-<br><br>
-If you have done this correctly, your archive should look like this:
-<ul>
-<li><details close>
-<summary>2021_02_22</summary>
+![](Archives/images/archiving1.png)
 
-* User's Guide
-  - [[Windows Install Guide-2021_02_22]]
-  - [[macOS Install Guide]]
-  - etc
-</details></li>
-</ul>
-And the current version listed on the sidebar should be your edited version.
+Title the zip with the current date in ```YYYY_MM_DD``` format, ie: ```2021_03_06```.
+
+Move your new zipped folder to the Archives folder.
+
+In git bash change your directory to your clone of the wiki, commit, and push your changes.
