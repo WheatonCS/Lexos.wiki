@@ -19,10 +19,8 @@ _Lexos_ is an integrated workflow of tools to facilitate computational text anal
 We will be using the most recent version of Python from the Anaconda distribution, currently that is Python 3.8.5.<br>
 If you do not already have Python v3.8.5 installed on your computer, we recommend installing it through the free Anaconda distribution.[[1](#n1)] If you already have Python, Anaconda will run alongside your current installation.
 
-1. Visit the Anaconda downloads page on the web: [https://www.anaconda.com/download/](https://www.anaconda.com/download/). Locate the **Windows symbol** on the screen (the window); click on this **Windows** link to get to **Anaconda 5.2 For Windows Graphical Installer**.
-     ![](User-Guide/installation-guide-images/windows_option.png)
-2. Download the **Python 3.6 version 64-Bit** by clicking on the green Download button. 
-     ![](User-Guide/installation-guide-images/windows_python.png)
+1. Visit the Anaconda downloads page on the web: [https://www.anaconda.com/download/](https://www.anaconda.com/download/). Scroll to the bottom and find the section labeled **Anaconda Installers**.
+2. Download the **Python 3.8 version 64-Bit** by clicking on the green Download button. 
 > If you have an older computer, you may have to use the Windows 32-bit version, in which case, you should click the smaller link below. If you are unsure whether your computer is running a 32-bit or a 64-bit version of Windows, follow the instructions at [https://support.microsoft.com/en-us/kb/827218](https://support.microsoft.com/en-us/kb/827218).
 
 3. Double-click the installer application icon (it will be called something like `Anaconda3-5.2.0-Windows-x86_64.exe`) and follow the instructions on the screen.
@@ -34,7 +32,7 @@ If you do not already have Python v3.8.5 installed on your computer, we recommen
 > different version of Python installed.*
     
 
-     
+    
 When the process is complete, select **Finish** to finish the installation of Anaconda.
 
 You should now verify that we have installed it correctly. To do this, follow the instructions below:
@@ -43,9 +41,6 @@ You should now verify that we have installed it correctly. To do this, follow th
 2. Type `python -V` (capital V) and hit the `Enter` key.
 
 You should see a response that looks like: `Python 3.8.5`.
-
-If you want to set Anaconda as your default Python version, open up a windows terminal and repeat step 2.<br>
-You should see a response that looks like: `Python 3.8.5 :: Anaconda,Inc`. If you do not see `:: Anaconda,Inc` then you did not update your PATH variable during the Anaconda installation. We recommend that you uninstall Anaconda and try to install it again, following the instructions above. To uninstall Anaconda, go to your computer's Control Panel, choose `Add or Remove Programs` or `Uninstall a program` and then select `Python 3.8 (Anaconda)`.
 
 >Note: If any odd errors occur ensure your Command Prompt is displaying something like `C:\Users\YOUR_NAME>` as your location, otherwise exit and open a new Windows Anaconda Prompt.
 
@@ -66,11 +61,13 @@ Return to the Anaconda Prompt window or open a new one by typing `[WindowsKey] +
 
 Now navigate to the `Lexos` folder by typing `cd Desktop\Lexos` and hit the `Enter` key. If you encounter an error, make sure that you are starting in your user account folder, that the Lexos folder is on the Desktop, and that it is called `Lexos`. The Anaconda Prompt should now display `C:\Users\YOUR_NAME\Desktop\Lexos>`. If not, close this Anaconda Prompt window and open a new one.
 
-**Important:** The Lexos Bootstrap Consensus Tree tool uses the Python sckit-bio package, which requires Microsoft Visual C++. If you downloaded the version with Lexos Bootstrap Consensus Tree tool, please follow the instructions [here](https://github.com/WheatonCS/Lexos/wiki/How-to-Install-scikit-bio-on-Windows) for installing Visual C++ and `scikit-bio` before proceeding. If you wish to use _Lexos_ without Bootstrap Consensus Trees, make sure that you have downloaded that version of _Lexos_. You can then continue to the next step.
+**Important:** The Lexos Bootstrap Consensus Tree tool uses the Python sckit-bio package, which requires Microsoft Visual C++. **If** you downloaded the version with Lexos Bootstrap Consensus Tree tool, please follow the instructions [here](https://github.com/WheatonCS/Lexos/wiki/How-to-Install-scikit-bio-on-Windows) for installing Visual C++ and `scikit-bio` before proceeding. If you wish to use _Lexos_ without Bootstrap Consensus Trees, make sure that you have downloaded that version of _Lexos_. You can then continue to the next step.
 
 Type `pip install -r requirements.txt` and hit the `Enter` key. This is a one time requirement to update the additional packages needed to run _Lexos_. When the update is completed you should see a message on your terminal window.
 
-Now navigate to the `static` folder by typing `cd Desktop/Lexos/lexos/static` and hit the `Enter` key. Type `npm install` and hit `Enter` key. If you do not have `npm` installed follow the instructions [here](https://www.npmjs.com/get-npm) (you may need to restart your computer after installation). This will install the final requirement to run _Lexos_.
+Now navigate to the `frontend` folder by typing `cd Desktop/Lexos/lexos/static` and hit the `Enter` key. Type `npm install` and hit `Enter` key. If you do not have `npm` installed follow the instructions [here](https://www.npmjs.com/get-npm) to download npm and Node.js
+<br>After the installation if `npm install` yields the error `npm is not recognized as an internal or external command`, restart your computer.
+<br>This will install the final requirement to run _Lexos_.
 
 Type `python run.py` and hit the `Enter` key. This will start _Lexos_. It may take a minute to see a response the first time you run the command because Python has to reconfigure some of the project files for your computer. But shortly after you should see the following:
 
