@@ -65,6 +65,7 @@ git push --tags origin 3.1_bugfix
 
 ## The Flask Session
 
+You can get the full documentation for Flask [here](https://flask.palletsprojects.com/en/1.1.x/) .
 When Lexos is first run, Flask establishes a session cookie to handle information about the user's workspace. This cookie holds values that can be accessed from both the front end and the back end by means of the `session` variable. Lexos uses the `session` cookie for the following purposes:
 
 - To cache user's options and other information.
