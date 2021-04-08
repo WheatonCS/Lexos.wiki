@@ -65,7 +65,7 @@ Now navigate to the `Lexos` folder by typing `cd Desktop\Lexos` and hit the `Ent
 
 Type `pip install -r requirements.txt` and hit the `Enter` key. This is a one time requirement to update the additional packages needed to run _Lexos_. When the update is completed you should see a message on your terminal window.
 
-Now navigate to the `frontend` folder by typing `cd Desktop/Lexos/lexos/static` and hit the `Enter` key. Type `npm install` and hit `Enter` key. If you do not have `npm` installed follow the instructions [here](https://www.npmjs.com/get-npm) to download npm and Node.js
+Now navigate to the `frontend` folder by typing `cd Desktop/Lexos/lexos/frontend` and hit the `Enter` key. Type `npm install` and hit `Enter` key. If you do not have `npm` installed follow the instructions [here](https://www.npmjs.com/get-npm) to download npm and Node.js
 <br>After the installation if `npm install` yields the error `npm is not recognized as an internal or external command`, restart your computer.
 <br>This will install the final requirement to run _Lexos_.
 
