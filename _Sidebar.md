@@ -16,6 +16,7 @@
   - [[How to Install scikit-bio on Windows]]
   - [[Ajax and jQuery]]
   - [[Wiki Archiving Guide]]
+  - [[Unit Testing Guide]]
 * Proposals
   - [[Ribbon Diagram]]
   - [[Ribbon Diagrams and Document Location Mapping]]
