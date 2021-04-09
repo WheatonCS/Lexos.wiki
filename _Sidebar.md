@@ -17,6 +17,7 @@
   - [[Ajax and jQuery]]
   - [[Wiki Archiving Guide]]
   - [[Unit Testing Guide]]
+  - [[Repo Administration Guide]]
 * Proposals
   - [[Ribbon Diagram]]
   - [[Ribbon Diagrams and Document Location Mapping]]
