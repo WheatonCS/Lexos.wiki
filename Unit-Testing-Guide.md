@@ -20,7 +20,7 @@ This would then alert the programmers that the functionality of handle_gutenberg
 
 After navigating to your branch on the GitHub, you should see either a red :x:, or a :heavy_check_mark:
 
-![](images/UnitTest/ut1.png)
+![](images/UnitTest/ut1.PNG)
 
 In this case, we have a red x, meaning we are failing at least one of our tests.
 
