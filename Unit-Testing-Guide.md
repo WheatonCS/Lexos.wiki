@@ -17,3 +17,53 @@ If a programmer edits the handle_gutenberg function to return a ```False``` inst
 This would then alert the programmers that the functionality of handle_gutenberg was modified.
 
 ### Checking if your branch is passing the unit-tests
+
+After navigating to your branch on the GitHub, you should see either a red :x:, or a :heavy_check_mark:
+
+![](images/UnitTest/ut1.png)
+
+In this case, we have a red x, meaning we are failing at least one of our tests.
+
+When you click on the symbol shown, you will open a menu showing various tests.
+
+![](images/UnitTest/ut2.png)
+
+The first option, Travis CI, houses our unit tests.
+The other options have to do with code coverage, which is a measurement of how many lines of code our unit tests are actually testing.
+
+If you'd like to learn more about this code coverage [[Repo Administration Guide]].
+
+Click on the details section of Travis CI and you will be presented with a table that should look like this:
+
+![](images/UnitTest/ut3.png)
+
+The first row shows our Python continuous integration test, you'll want to click the blue value in the first column.
+
+You'll be presented a log file containing lots of useful information for Repo Administration.
+
+Scroll down until you find the section labeled ```test session starts```
+
+![](images/UnitTest/ut4.png)
+
+You can see visually, that every unit test passed except for 1 red F in our unit tests for testing ```general_functions.py```.
+
+At the bottom half of the image, we can see the specific test that failed, ```test_image``` in the ```TestExtractDocxContent``` unit testing class.
+
+### Fixing our Unit Tests
+
+You will want to familiarize yourself with what function has been modified.
+
+In our case, we can see the unit test is failing when we are calling the ```extract_docx_content``` function.
+
+![](images/UnitTest/ut5.png)
+
+When unit tests are failing, the functionality of your function has been modified.
+
+Figure out why it is failing, and make sure to check everything that is dependent on your function to be working as intended.
+You can do this by highlighting a function's name, right clicking and navigating to ```find usages```.
+
+```Make sure to communicate with the team/individual who pushed the commit that broke the unit tests```.
+
+It is up to you and the programmer how to proceed, figure out if the programmer broke or fixed certain functionalities, and proceed to update the unit tests / fix the feature accordingly.
+
+
