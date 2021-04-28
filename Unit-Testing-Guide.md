@@ -24,7 +24,7 @@ After navigating to your branch on the GitHub, you should see either a :x:, or a
 
 In this case, we have a red x, meaning we are failing at least one of our continuous integration tests.
 
-When you click on the symbol shown, you will open a menu showing various tests.
+When you click on the symbol shown, you will open a menu showing various tests:
 
 ![](images/UnitTest/ut2.PNG)
 
