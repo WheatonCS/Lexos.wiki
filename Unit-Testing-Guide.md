@@ -18,11 +18,11 @@ This would then alert the programmers that the functionality of handle_gutenberg
 
 ### Checking if your branch is passing the unit-tests
 
-After navigating to your branch on the GitHub, you should see either a red :x:, or a :heavy_check_mark:
+After navigating to your branch on the GitHub, you should see either a :x:, or a :heavy_check_mark:
 
 ![](images/UnitTest/ut1.PNG)
 
-In this case, we have a red x, meaning we are failing at least one of our tests.
+In this case, we have a red x, meaning we are failing at least one of our continuous integration tests.
 
 When you click on the symbol shown, you will open a menu showing various tests.
 
@@ -31,9 +31,11 @@ When you click on the symbol shown, you will open a menu showing various tests.
 The first option, Travis CI, houses our unit tests.
 The other options have to do with code coverage, which is a measurement of how many lines of code our unit tests are actually testing.
 
-If you'd like to learn more about this code coverage [[Repo Administration Guide]].
+> NOTE: If you have a green check mark next to Travis CI, then your unit tests are passing.
 
-Click on the details section of Travis CI and you will be presented with a table that should look like this:
+If you'd like to learn more about code coverage see [[Repo Administration Guide]].
+
+Click on the details section of Travis CI and you will be presented with a table that looks like this:
 
 ![](images/UnitTest/ut3.PNG)
 
@@ -49,6 +51,8 @@ You can see visually, that every unit test passed except for 1 red F in our unit
 
 At the bottom half of the image, we can see the specific test that failed, ```test_image``` in the ```TestExtractDocxContent``` unit testing class.
 
+> NOTE: Your Travis CI may have failed because of flake8 or other tests failing, if that is the case, there will be no ```FAILURES``` section.
+
 ### Fixing our Unit Tests
 
 You will want to familiarize yourself with what function has been modified.
@@ -62,8 +66,8 @@ When unit tests are failing, the functionality of your function has been modifie
 Figure out why it is failing, and make sure to check everything that is dependent on your function to be working as intended.
 You can do this by highlighting a function's name, right clicking and navigating to ```find usages```.
 
-```Make sure to communicate with the team/individual who pushed the commit that broke the unit tests```.
+> NOTE: Make sure to communicate with the team/individual who pushed the commit that broke the unit tests.
 
-It is up to you and the programmer how to proceed, figure out if the programmer broke or fixed certain functionalities, and proceed to update the unit tests / fix the feature accordingly.
+It is up to you and the programmer how to proceed, figure out if the programmer broke or fixed certain functionalities, then update the unit tests / fix the feature accordingly.
 
 
