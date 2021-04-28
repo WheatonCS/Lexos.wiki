@@ -1,6 +1,6 @@
 ## Lexos Unit Testing Guide
 
-A unit-test is a way of testing a unit - the smallest piece of code that can be logically isolated in a system.
+A unit test is a way of testing a unit - the smallest piece of code that can be logically isolated in a system.
 
 For Lexos, these units are our functions. 
 
@@ -16,7 +16,7 @@ If a programmer edits the handle_gutenberg function to return a ```False``` inst
 
 This would then alert the programmers that the functionality of handle_gutenberg was modified.
 
-### Checking if your branch is passing the unit-tests
+### Checking if your branch is passing the unit tests
 
 After navigating to your branch on the GitHub, you should see either a :x:, or a :heavy_check_mark:
 
