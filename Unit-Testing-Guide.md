@@ -26,7 +26,7 @@ In this case, we have a red x, meaning we are failing at least one of our tests.
 
 When you click on the symbol shown, you will open a menu showing various tests.
 
-![](images/UnitTest/ut2.png)
+![](images/UnitTest/ut2.PNG)
 
 The first option, Travis CI, houses our unit tests.
 The other options have to do with code coverage, which is a measurement of how many lines of code our unit tests are actually testing.
@@ -35,7 +35,7 @@ If you'd like to learn more about this code coverage [[Repo Administration Guide
 
 Click on the details section of Travis CI and you will be presented with a table that should look like this:
 
-![](images/UnitTest/ut3.png)
+![](images/UnitTest/ut3.PNG)
 
 The first row shows our Python continuous integration test, you'll want to click the blue value in the first column.
 
@@ -43,7 +43,7 @@ You'll be presented a log file containing lots of useful information for Repo Ad
 
 Scroll down until you find the section labeled ```test session starts```
 
-![](images/UnitTest/ut4.png)
+![](images/UnitTest/ut4.PNG)
 
 You can see visually, that every unit test passed except for 1 red F in our unit tests for testing ```general_functions.py```.
 
@@ -55,7 +55,7 @@ You will want to familiarize yourself with what function has been modified.
 
 In our case, we can see the unit test is failing when we are calling the ```extract_docx_content``` function.
 
-![](images/UnitTest/ut5.png)
+![](images/UnitTest/ut5.PNG)
 
 When unit tests are failing, the functionality of your function has been modified.
 
