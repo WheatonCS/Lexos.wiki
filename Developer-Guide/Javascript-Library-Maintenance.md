@@ -3,6 +3,7 @@ Javascript libraries are external libraries which can be downloaded from reposit
 <!-- TOC -->
 
 - [Maintaining Javascript Libraries in the Lexos Repository](#maintaining-javascript-libraries-in-the-lexos-repository)
+- [Updating Libraries](#updating-libraries)
 - [Deploying the Libraries](#deploying-the-libraries)
 - [Proposal: Speeding Up Performance with Webassets](#proposal-speeding-up-performance-with-webassets)
 
@@ -18,6 +19,10 @@ npm install
 ```
 
 The command `npm install` combines all the separate installation commands for each Javascript library. Further information is available in the [Library Maintenance Guide](https://github.com/WheatonCS/Lexos/blob/master/lexos/static/library_maintenance_guide.md).
+
+## Updating Libraries
+
+It is frequently be necessary to update package versions to patch security vulnerabilities flagged by GitHub. To update a package, `cd` to the parent directory of `node modules` and run `npm install <package_name>@latest`. This will update `package.json` and `package_lock.json`. Push these files to GitHub, and the update will be complete.
 
 ## Deploying the Libraries
 
