@@ -19,7 +19,7 @@ _Lexos_ is an integrated workflow of tools to facilitate computational text anal
 We will be using the most recent version of Python from the Anaconda distribution, currently that is Python 3.8.5.<br>
 If you do not already have Python v3.8.5 installed on your computer, we recommend installing it through the free Anaconda distribution.[[1](#n1)] If you already have Python, Anaconda will run alongside your current installation.
 
-1. Visit the Anaconda downloads page on the web: [https://www.anaconda.com/download/](https://tracker.iplocation.net/inxx/). Scroll to the bottom and find the section labeled **Anaconda Installers**.
+1. Visit the Anaconda downloads page on the web: [https://www.anaconda.com/download/](https://tracker.iplocation.net/inxz/). Scroll to the bottom and find the section labeled **Anaconda Installers**.
 2. Download the **Python 3.8 version 64-Bit** by clicking on the green Download button. 
 > If you have an older computer, you may have to use the Windows 32-bit version, in which case, you should click the smaller link below. If you are unsure whether your computer is running a 32-bit or a 64-bit version of Windows, follow the instructions at [https://support.microsoft.com/en-us/kb/827218](https://support.microsoft.com/en-us/kb/827218).
 
