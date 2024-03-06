@@ -1,5 +1,5 @@
 ## **Welcome to the Lexos wiki!**
-#### Wheaton students and faculty work together in a start-up research lab building and applying tools that explore your favorite collection of texts. We are over a decade of undergraduates exploring digitized texts and building tools. Our team is blending start-up and research cultures to build and apply tools for introductory explorations of your favorite collection of texts.
+#### Wheaton students and faculty work together in a start-up research lab building and applying tools that explore your favorite collection of texts. For over a decade, undergraduates are exploring digitized texts and building tools. Our team is blending start-up and research cultures to build and apply tools for introductory explorations of your favorite collection of texts.
  
 1. These are the Install directions for our on-going developer work on our master branch.
   * For [Windows](https://github.com/WheatonCS/Lexos/wiki/Windows-Install-Guide)
